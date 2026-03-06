@@ -1,0 +1,2193 @@
+{
+  "e1": {
+    "T1-1_campath": {
+      "n_variants": 20,
+      "method_variant_counts": {
+        "sapiens": 5,
+        "abnativ": 5,
+        "hudiff": 10
+      },
+      "parental_humanness": 0.5105,
+      "parental_tm": 62.58,
+      "parental_length": 121,
+      "mean_mutations": 20.3,
+      "mean_humanness": 0.5486,
+      "mean_delta_humanness": 0.0381,
+      "std_delta_humanness": 0.0627,
+      "mean_tm": 62.0995,
+      "mean_delta_tm": -0.4805,
+      "len_match_rate": 1.0,
+      "cdr_violation_rate": 1.0
+    },
+    "T1-2_herceptin": {
+      "n_variants": 15,
+      "method_variant_counts": {
+        "sapiens": 5,
+        "abnativ": 5,
+        "hudiff": 5
+      },
+      "parental_humanness": null,
+      "parental_tm": null,
+      "parental_length": 120,
+      "mean_mutations": 23.8,
+      "mean_humanness": 0.5401,
+      "mean_delta_humanness": null,
+      "std_delta_humanness": null,
+      "mean_tm": 64.301,
+      "mean_delta_tm": null,
+      "len_match_rate": 0.6667,
+      "cdr_violation_rate": 0.6667
+    },
+    "T1-3_mylotarg": {
+      "n_variants": 15,
+      "method_variant_counts": {
+        "sapiens": 5,
+        "abnativ": 5,
+        "hudiff": 5
+      },
+      "parental_humanness": 0.4843,
+      "parental_tm": 62.58,
+      "parental_length": 119,
+      "mean_mutations": 14.5333,
+      "mean_humanness": 0.5199,
+      "mean_delta_humanness": 0.0356,
+      "std_delta_humanness": 0.0286,
+      "mean_tm": 62.0533,
+      "mean_delta_tm": -0.5267,
+      "len_match_rate": 1.0,
+      "cdr_violation_rate": 1.0
+    },
+    "T1-4_tysabri": {
+      "n_variants": 15,
+      "method_variant_counts": {
+        "sapiens": 5,
+        "abnativ": 5,
+        "hudiff": 5
+      },
+      "parental_humanness": 0.4692,
+      "parental_tm": 65.26,
+      "parental_length": 119,
+      "mean_mutations": 23.6667,
+      "mean_humanness": 0.476,
+      "mean_delta_humanness": 0.0068,
+      "std_delta_humanness": 0.1134,
+      "mean_tm": 64.886,
+      "mean_delta_tm": -0.374,
+      "len_match_rate": 1.0,
+      "cdr_violation_rate": 1.0
+    },
+    "T2-1_nb21": {
+      "n_variants": 15,
+      "method_variant_counts": {
+        "sapiens": 5,
+        "abnativ": 5,
+        "hudiff": 5
+      },
+      "parental_humanness": 0.1429,
+      "parental_tm": 75.89,
+      "parental_length": 122,
+      "mean_mutations": 16.0,
+      "mean_humanness": 0.1912,
+      "mean_delta_humanness": 0.0483,
+      "std_delta_humanness": 0.0551,
+      "mean_tm": 65.8767,
+      "mean_delta_tm": -10.0133,
+      "len_match_rate": 1.0,
+      "cdr_violation_rate": 0.8667
+    },
+    "T2-2_hudiff_nb": {
+      "n_variants": 15,
+      "method_variant_counts": {
+        "sapiens": 5,
+        "abnativ": 5,
+        "hudiff": 5
+      },
+      "parental_humanness": 0.1843,
+      "parental_tm": 69.55,
+      "parental_length": 123,
+      "mean_mutations": 20.1333,
+      "mean_humanness": 0.3147,
+      "mean_delta_humanness": 0.1304,
+      "std_delta_humanness": 0.1334,
+      "mean_tm": 65.052,
+      "mean_delta_tm": -4.498,
+      "len_match_rate": 1.0,
+      "cdr_violation_rate": 1.0
+    },
+    "T2-3_abnativ_nb": {
+      "n_variants": 20,
+      "method_variant_counts": {
+        "sapiens": 5,
+        "abnativ": 5,
+        "hudiff": 10
+      },
+      "parental_humanness": 0.1261,
+      "parental_tm": 64.95,
+      "parental_length": 120,
+      "mean_mutations": 9.05,
+      "mean_humanness": 0.214,
+      "mean_delta_humanness": 0.0879,
+      "std_delta_humanness": 0.0486,
+      "mean_tm": 62.911,
+      "mean_delta_tm": -2.039,
+      "len_match_rate": 1.0,
+      "cdr_violation_rate": 0.95
+    }
+  },
+  "e2a": {
+    "model": "gpt-4.1-mini-2025-04-14",
+    "cases": {
+      "T1-1_campath": {
+        "parse_success_rate": 1.0,
+        "mean_mutations_llm": 18.0,
+        "mean_mutations_seq": 5.6667,
+        "len_match_rate": 1.0,
+        "mean_seq_length": 121.0,
+        "parental_length": 121,
+        "cdr_violation_rate": 0.6667,
+        "mean_cdr_mutations": 2.3333,
+        "hallmark_violation_rate": null,
+        "germline_match_rate": 0.0,
+        "mean_jaccard": 0.0604,
+        "n_unique_germlines": 1,
+        "germlines": [
+          "IGHV3-23*01"
+        ],
+        "consensus_high": 1,
+        "consensus_med": 3,
+        "consensus_low": 45,
+        "inter_run_agreement": 0.0204,
+        "tokens_in": 1167,
+        "tokens_out": 2319,
+        "total_time_s": 39.6
+      },
+      "T1-2_herceptin": {
+        "parse_success_rate": 1.0,
+        "mean_mutations_llm": 23.3333,
+        "mean_mutations_seq": 4.0,
+        "len_match_rate": 0.6667,
+        "mean_seq_length": 117.0,
+        "parental_length": 120,
+        "cdr_violation_rate": 1.0,
+        "mean_cdr_mutations": 2.6667,
+        "hallmark_violation_rate": null,
+        "germline_match_rate": 0.0,
+        "mean_jaccard": 0.0612,
+        "n_unique_germlines": 1,
+        "germlines": [
+          "IGHV3-23*01"
+        ],
+        "consensus_high": 2,
+        "consensus_med": 2,
+        "consensus_low": 60,
+        "inter_run_agreement": 0.0312,
+        "tokens_in": 1158,
+        "tokens_out": 2840,
+        "total_time_s": 42.2
+      },
+      "T1-3_mylotarg": {
+        "parse_success_rate": 1.0,
+        "mean_mutations_llm": 17.3333,
+        "mean_mutations_seq": 2.6667,
+        "len_match_rate": 0.3333,
+        "mean_seq_length": 119.3333,
+        "parental_length": 119,
+        "cdr_violation_rate": 1.0,
+        "mean_cdr_mutations": 2.6667,
+        "hallmark_violation_rate": null,
+        "germline_match_rate": 0.0,
+        "mean_jaccard": 0.0,
+        "n_unique_germlines": 2,
+        "germlines": [
+          "IGHV1-46*01",
+          "IGHV1-69*01"
+        ],
+        "consensus_high": 0,
+        "consensus_med": 0,
+        "consensus_low": 52,
+        "inter_run_agreement": 0.0,
+        "tokens_in": 1161,
+        "tokens_out": 2171,
+        "total_time_s": 35.7
+      },
+      "T1-4_tysabri": {
+        "parse_success_rate": 1.0,
+        "mean_mutations_llm": 13.3333,
+        "mean_mutations_seq": 6.6667,
+        "len_match_rate": 1.0,
+        "mean_seq_length": 119.0,
+        "parental_length": 119,
+        "cdr_violation_rate": 1.0,
+        "mean_cdr_mutations": 3.0,
+        "hallmark_violation_rate": null,
+        "germline_match_rate": 0.0,
+        "mean_jaccard": 0.0268,
+        "n_unique_germlines": 2,
+        "germlines": [
+          "IGHV4-34*01",
+          "IGHV4-59*01"
+        ],
+        "consensus_high": 0,
+        "consensus_med": 2,
+        "consensus_low": 36,
+        "inter_run_agreement": 0.0,
+        "tokens_in": 1164,
+        "tokens_out": 1702,
+        "total_time_s": 23.0
+      },
+      "T2-1_nb21": {
+        "parse_success_rate": 1.0,
+        "mean_mutations_llm": 22.0,
+        "mean_mutations_seq": 2.3333,
+        "len_match_rate": 0.3333,
+        "mean_seq_length": 121.3333,
+        "parental_length": 122,
+        "cdr_violation_rate": 1.0,
+        "mean_cdr_mutations": 4.0,
+        "hallmark_violation_rate": 0.3333,
+        "germline_match_rate": 0.0,
+        "mean_jaccard": 0.0234,
+        "n_unique_germlines": 1,
+        "germlines": [
+          "IGHV3-23*01"
+        ],
+        "consensus_high": 0,
+        "consensus_med": 3,
+        "consensus_low": 60,
+        "inter_run_agreement": 0.0,
+        "tokens_in": 1173,
+        "tokens_out": 2956,
+        "total_time_s": 39.0
+      },
+      "T2-2_hudiff_nb": {
+        "parse_success_rate": 1.0,
+        "mean_mutations_llm": 16.6667,
+        "mean_mutations_seq": 2.3333,
+        "len_match_rate": 0.6667,
+        "mean_seq_length": 123.6667,
+        "parental_length": 123,
+        "cdr_violation_rate": 1.0,
+        "mean_cdr_mutations": 3.0,
+        "hallmark_violation_rate": 0.0,
+        "germline_match_rate": 0.0,
+        "mean_jaccard": 0.0079,
+        "n_unique_germlines": 1,
+        "germlines": [
+          "IGHV3-23*01"
+        ],
+        "consensus_high": 0,
+        "consensus_med": 1,
+        "consensus_low": 48,
+        "inter_run_agreement": 0.0,
+        "tokens_in": 1155,
+        "tokens_out": 2721,
+        "total_time_s": 38.1
+      },
+      "T2-3_abnativ_nb": {
+        "parse_success_rate": 1.0,
+        "mean_mutations_llm": 12.3333,
+        "mean_mutations_seq": 1.6667,
+        "len_match_rate": 0.6667,
+        "mean_seq_length": 120.6667,
+        "parental_length": 120,
+        "cdr_violation_rate": 0.3333,
+        "mean_cdr_mutations": 0.3333,
+        "hallmark_violation_rate": 0.3333,
+        "germline_match_rate": 0.0,
+        "mean_jaccard": 0.0152,
+        "n_unique_germlines": 1,
+        "germlines": [
+          "IGHV3-23*01"
+        ],
+        "consensus_high": 0,
+        "consensus_med": 1,
+        "consensus_low": 35,
+        "inter_run_agreement": 0.0,
+        "tokens_in": 1155,
+        "tokens_out": 1891,
+        "total_time_s": 28.8
+      }
+    },
+    "total_cost_usd": 0.0298,
+    "aggregate": {
+      "n_cases": 7,
+      "mean_parse_success": 1.0,
+      "mean_len_match_rate": 0.6667,
+      "mean_mutations_llm": 17.5714,
+      "mean_mutations_seq": 3.619,
+      "mean_jaccard": 0.0278,
+      "mean_inter_run_agreement": 0.0074,
+      "mean_cdr_violation_rate": 0.8571,
+      "mean_germline_match_rate": 0.0,
+      "tier1_mean_jaccard": 0.0371,
+      "tier2_mean_jaccard": 0.0155
+    }
+  },
+  "e2b": {
+    "model": "claude-haiku-4-5-20251001",
+    "cases": {
+      "T1-1_campath": {
+        "parse_success_rate": 1.0,
+        "mean_mutations_llm": 7.0,
+        "mean_mutations_seq": 2.6667,
+        "len_match_rate": 1.0,
+        "mean_seq_length": 121.0,
+        "parental_length": 121,
+        "cdr_violation_rate": 0.0,
+        "mean_cdr_mutations": 0.0,
+        "hallmark_violation_rate": null,
+        "germline_match_rate": 0.0,
+        "mean_jaccard": 0.14,
+        "n_unique_germlines": 1,
+        "germlines": [
+          "IGHV3-23*01"
+        ],
+        "consensus_high": 1,
+        "consensus_med": 2,
+        "consensus_low": 14,
+        "inter_run_agreement": 0.0588,
+        "tokens_in": 1359,
+        "tokens_out": 2057,
+        "total_time_s": 15.7
+      },
+      "T1-2_herceptin": {
+        "parse_success_rate": 1.0,
+        "mean_mutations_llm": 5.6667,
+        "mean_mutations_seq": 1.6667,
+        "len_match_rate": 1.0,
+        "mean_seq_length": 120.0,
+        "parental_length": 120,
+        "cdr_violation_rate": 0.0,
+        "mean_cdr_mutations": 0.0,
+        "hallmark_violation_rate": null,
+        "germline_match_rate": 0.0,
+        "mean_jaccard": 0.0997,
+        "n_unique_germlines": 1,
+        "germlines": [
+          "IGHV3-23*01"
+        ],
+        "consensus_high": 1,
+        "consensus_med": 0,
+        "consensus_low": 14,
+        "inter_run_agreement": 0.0667,
+        "tokens_in": 1359,
+        "tokens_out": 1808,
+        "total_time_s": 18.9
+      },
+      "T1-3_mylotarg": {
+        "parse_success_rate": 1.0,
+        "mean_mutations_llm": 5.6667,
+        "mean_mutations_seq": 1.6667,
+        "len_match_rate": 1.0,
+        "mean_seq_length": 119.0,
+        "parental_length": 119,
+        "cdr_violation_rate": 0.0,
+        "mean_cdr_mutations": 0.0,
+        "hallmark_violation_rate": null,
+        "germline_match_rate": 0.0,
+        "mean_jaccard": 0.0333,
+        "n_unique_germlines": 2,
+        "germlines": [
+          "IGHV1-2*01",
+          "IGHV1-2*02"
+        ],
+        "consensus_high": 0,
+        "consensus_med": 1,
+        "consensus_low": 15,
+        "inter_run_agreement": 0.0,
+        "tokens_in": 1356,
+        "tokens_out": 1722,
+        "total_time_s": 14.3
+      },
+      "T1-4_tysabri": {
+        "parse_success_rate": 1.0,
+        "mean_mutations_llm": 5.6667,
+        "mean_mutations_seq": 2.3333,
+        "len_match_rate": 0.6667,
+        "mean_seq_length": 119.3333,
+        "parental_length": 119,
+        "cdr_violation_rate": 1.0,
+        "mean_cdr_mutations": 1.0,
+        "hallmark_violation_rate": null,
+        "germline_match_rate": 0.0,
+        "mean_jaccard": 0.2148,
+        "n_unique_germlines": 1,
+        "germlines": [
+          "IGHV4-31*01"
+        ],
+        "consensus_high": 1,
+        "consensus_med": 3,
+        "consensus_low": 8,
+        "inter_run_agreement": 0.0833,
+        "tokens_in": 1350,
+        "tokens_out": 1464,
+        "total_time_s": 13.5
+      },
+      "T2-1_nb21": {
+        "parse_success_rate": 1.0,
+        "mean_mutations_llm": 9.3333,
+        "mean_mutations_seq": 0.0,
+        "len_match_rate": 1.0,
+        "mean_seq_length": 122.0,
+        "parental_length": 122,
+        "cdr_violation_rate": 0.6667,
+        "mean_cdr_mutations": 0.6667,
+        "hallmark_violation_rate": 0.3333,
+        "germline_match_rate": 0.0,
+        "mean_jaccard": 0.0855,
+        "n_unique_germlines": 1,
+        "germlines": [
+          "IGHV3-23*01"
+        ],
+        "consensus_high": 1,
+        "consensus_med": 1,
+        "consensus_low": 23,
+        "inter_run_agreement": 0.04,
+        "tokens_in": 1380,
+        "tokens_out": 2287,
+        "total_time_s": 17.0
+      },
+      "T2-2_hudiff_nb": {
+        "parse_success_rate": 1.0,
+        "mean_mutations_llm": 7.0,
+        "mean_mutations_seq": 1.6667,
+        "len_match_rate": 1.0,
+        "mean_seq_length": 123.0,
+        "parental_length": 123,
+        "cdr_violation_rate": 0.6667,
+        "mean_cdr_mutations": 0.6667,
+        "hallmark_violation_rate": 0.3333,
+        "germline_match_rate": 0.0,
+        "mean_jaccard": 0.1068,
+        "n_unique_germlines": 1,
+        "germlines": [
+          "IGHV3-23*01"
+        ],
+        "consensus_high": 1,
+        "consensus_med": 1,
+        "consensus_low": 16,
+        "inter_run_agreement": 0.0556,
+        "tokens_in": 1365,
+        "tokens_out": 2086,
+        "total_time_s": 21.0
+      },
+      "T2-3_abnativ_nb": {
+        "parse_success_rate": 1.0,
+        "mean_mutations_llm": 6.6667,
+        "mean_mutations_seq": 1.6667,
+        "len_match_rate": 0.3333,
+        "mean_seq_length": 120.6667,
+        "parental_length": 120,
+        "cdr_violation_rate": 1.0,
+        "mean_cdr_mutations": 1.0,
+        "hallmark_violation_rate": 0.0,
+        "germline_match_rate": 0.0,
+        "mean_jaccard": 0.1115,
+        "n_unique_germlines": 1,
+        "germlines": [
+          "IGHV3-23*01"
+        ],
+        "consensus_high": 1,
+        "consensus_med": 1,
+        "consensus_low": 15,
+        "inter_run_agreement": 0.0588,
+        "tokens_in": 1344,
+        "tokens_out": 1855,
+        "total_time_s": 17.9
+      }
+    },
+    "total_cost_usd": 0.0759,
+    "aggregate": {
+      "n_cases": 7,
+      "mean_parse_success": 1.0,
+      "mean_len_match_rate": 0.8571,
+      "mean_mutations_llm": 6.7143,
+      "mean_mutations_seq": 1.6667,
+      "mean_jaccard": 0.1131,
+      "mean_inter_run_agreement": 0.0519,
+      "mean_cdr_violation_rate": 0.4762,
+      "mean_germline_match_rate": 0.0,
+      "tier1_mean_jaccard": 0.122,
+      "tier2_mean_jaccard": 0.1013
+    }
+  },
+  "e2c": {
+    "model": "ft:gpt-4.1-mini-2025-04-14:personal:antibody-seq-expert-v4:DEs5Z61b",
+    "cases": {
+      "T1-1_campath": {
+        "parse_success_rate": 1.0,
+        "mean_mutations_llm": 39.0,
+        "mean_mutations_seq": 1.0,
+        "len_match_rate": 0.6667,
+        "mean_seq_length": 121.3333,
+        "parental_length": 121,
+        "cdr_violation_rate": 0.6667,
+        "mean_cdr_mutations": 8.3333,
+        "hallmark_violation_rate": null,
+        "germline_match_rate": 0.0,
+        "mean_jaccard": 0.0,
+        "n_unique_germlines": 1,
+        "germlines": [
+          "IGHV3-23*01"
+        ],
+        "consensus_high": 0,
+        "consensus_med": 0,
+        "consensus_low": 117,
+        "inter_run_agreement": 0.0,
+        "tokens_in": 1167,
+        "tokens_out": 2494,
+        "total_time_s": 57.5
+      },
+      "T1-2_herceptin": {
+        "parse_success_rate": 0.6667,
+        "mean_mutations_llm": 12.5,
+        "mean_mutations_seq": 8.0,
+        "len_match_rate": 1.0,
+        "mean_seq_length": 120.0,
+        "parental_length": 120,
+        "cdr_violation_rate": 1.0,
+        "mean_cdr_mutations": 3.0,
+        "hallmark_violation_rate": null,
+        "germline_match_rate": 0.0,
+        "mean_jaccard": 0.0417,
+        "n_unique_germlines": 1,
+        "germlines": [
+          "IGHV3-23*01"
+        ],
+        "consensus_high": 0,
+        "consensus_med": 1,
+        "consensus_low": 23,
+        "inter_run_agreement": 0.0,
+        "tokens_in": 1158,
+        "tokens_out": 2795,
+        "total_time_s": 33.3
+      },
+      "T1-3_mylotarg": {
+        "parse_success_rate": 1.0,
+        "mean_mutations_llm": 25.6667,
+        "mean_mutations_seq": 0.0,
+        "len_match_rate": 0.3333,
+        "mean_seq_length": 119.3333,
+        "parental_length": 119,
+        "cdr_violation_rate": 1.0,
+        "mean_cdr_mutations": 4.0,
+        "hallmark_violation_rate": null,
+        "germline_match_rate": 0.0,
+        "mean_jaccard": 0.0,
+        "n_unique_germlines": 3,
+        "germlines": [
+          "IGHV1-3*01",
+          "IGHV1-46*01",
+          "IGHV1-69*01"
+        ],
+        "consensus_high": 0,
+        "consensus_med": 0,
+        "consensus_low": 77,
+        "inter_run_agreement": 0.0,
+        "tokens_in": 1161,
+        "tokens_out": 2521,
+        "total_time_s": 39.7
+      },
+      "T1-4_tysabri": {
+        "parse_success_rate": 1.0,
+        "mean_mutations_llm": 12.0,
+        "mean_mutations_seq": 0.0,
+        "len_match_rate": 0.0,
+        "mean_seq_length": 117.0,
+        "parental_length": 119,
+        "cdr_violation_rate": 1.0,
+        "mean_cdr_mutations": 2.3333,
+        "hallmark_violation_rate": null,
+        "germline_match_rate": 0.0,
+        "mean_jaccard": 0.0273,
+        "n_unique_germlines": 2,
+        "germlines": [
+          "IGHV4-39*01",
+          "IGHV4-59*01"
+        ],
+        "consensus_high": 0,
+        "consensus_med": 2,
+        "consensus_low": 32,
+        "inter_run_agreement": 0.0,
+        "tokens_in": 1164,
+        "tokens_out": 1422,
+        "total_time_s": 42.6
+      },
+      "T2-1_nb21": {
+        "parse_success_rate": 0.6667,
+        "mean_mutations_llm": 12.0,
+        "mean_mutations_seq": 4.0,
+        "len_match_rate": 0.5,
+        "mean_seq_length": 121.0,
+        "parental_length": 122,
+        "cdr_violation_rate": 0.5,
+        "mean_cdr_mutations": 1.0,
+        "hallmark_violation_rate": 0.5,
+        "germline_match_rate": 0.0,
+        "mean_jaccard": 0.0435,
+        "n_unique_germlines": 1,
+        "germlines": [
+          "IGHV3-23*01"
+        ],
+        "consensus_high": 0,
+        "consensus_med": 1,
+        "consensus_low": 22,
+        "inter_run_agreement": 0.0,
+        "tokens_in": 1173,
+        "tokens_out": 2986,
+        "total_time_s": 28.5
+      },
+      "T2-2_hudiff_nb": {
+        "parse_success_rate": 0.6667,
+        "mean_mutations_llm": 15.0,
+        "mean_mutations_seq": 0.0,
+        "len_match_rate": 0.0,
+        "mean_seq_length": 123.0,
+        "parental_length": 123,
+        "cdr_violation_rate": 1.0,
+        "mean_cdr_mutations": 2.5,
+        "hallmark_violation_rate": 0.5,
+        "germline_match_rate": 0.0,
+        "mean_jaccard": 0.0,
+        "n_unique_germlines": 1,
+        "germlines": [
+          "IGHV3-23*01"
+        ],
+        "consensus_high": 0,
+        "consensus_med": 0,
+        "consensus_low": 30,
+        "inter_run_agreement": 0.0,
+        "tokens_in": 1155,
+        "tokens_out": 3020,
+        "total_time_s": 44.7
+      },
+      "T2-3_abnativ_nb": {
+        "parse_success_rate": 1.0,
+        "mean_mutations_llm": 19.6667,
+        "mean_mutations_seq": 0.0,
+        "len_match_rate": 0.0,
+        "mean_seq_length": 119.0,
+        "parental_length": 120,
+        "cdr_violation_rate": 1.0,
+        "mean_cdr_mutations": 3.6667,
+        "hallmark_violation_rate": 1.0,
+        "germline_match_rate": 0.0,
+        "mean_jaccard": 0.0195,
+        "n_unique_germlines": 1,
+        "germlines": [
+          "IGHV3-23*01"
+        ],
+        "consensus_high": 0,
+        "consensus_med": 2,
+        "consensus_low": 55,
+        "inter_run_agreement": 0.0,
+        "tokens_in": 1155,
+        "tokens_out": 1706,
+        "total_time_s": 19.0
+      }
+    },
+    "total_cost_usd": 0.0304,
+    "aggregate": {
+      "n_cases": 7,
+      "mean_parse_success": 0.8571,
+      "mean_len_match_rate": 0.3571,
+      "mean_mutations_llm": 19.4048,
+      "mean_mutations_seq": 1.8571,
+      "mean_jaccard": 0.0189,
+      "mean_inter_run_agreement": 0.0,
+      "mean_cdr_violation_rate": 0.881,
+      "mean_germline_match_rate": 0.0,
+      "tier1_mean_jaccard": 0.0172,
+      "tier2_mean_jaccard": 0.021
+    }
+  },
+  "e3a": {
+    "model": "gpt-4.1-mini-2025-04-14",
+    "cases": {
+      "T1-1_campath": {
+        "mean_variants_per_run": 12.0,
+        "mean_tool_calls": 30.3333,
+        "mean_unique_tools": 13.6667,
+        "mean_turns": 19.0,
+        "mean_tool_errors": 0.3333,
+        "tool_error_rate": 0.0111,
+        "aggregate_tool_freq": {
+          "compute_embedding_distance": 36,
+          "generate_humanized": 9,
+          "compute_humanness": 6,
+          "compute_stability": 6,
+          "compute_nb_properties": 6,
+          "register_samples": 4,
+          "compute_solubility": 4,
+          "clear_experiment": 3,
+          "compute_embeddings": 3,
+          "cluster_samples": 3,
+          "compute_pareto_front": 3,
+          "select_final_candidates": 3,
+          "export_sequences": 3,
+          "get_sample_table": 2
+        },
+        "strategy_distribution": {
+          "iterative": 3
+        },
+        "mean_mutations": 19.4722,
+        "len_match_rate": 1.0,
+        "mean_humanness": 0.5518,
+        "mean_tm": 61.5928,
+        "cdr_violation_rate": 1.0,
+        "mean_pareto_count": 2.6667,
+        "tokens_in": 254520,
+        "tokens_out": 6334,
+        "total_time_s": 943.7
+      },
+      "T1-2_herceptin": {
+        "mean_variants_per_run": 11.0,
+        "mean_tool_calls": 31.6667,
+        "mean_unique_tools": 13.6667,
+        "mean_turns": 17.3333,
+        "mean_tool_errors": 0.3333,
+        "tool_error_rate": 0.0098,
+        "aggregate_tool_freq": {
+          "compute_embedding_distance": 33,
+          "compute_humanness": 9,
+          "generate_humanized": 9,
+          "compute_stability": 7,
+          "compute_nb_properties": 7,
+          "compute_solubility": 6,
+          "register_samples": 4,
+          "clear_experiment": 3,
+          "compute_embeddings": 3,
+          "cluster_samples": 3,
+          "compute_pareto_front": 3,
+          "select_final_candidates": 3,
+          "export_sequences": 3,
+          "get_sample_table": 2
+        },
+        "strategy_distribution": {
+          "iterative": 3
+        },
+        "mean_mutations": 23.8333,
+        "len_match_rate": 0.9091,
+        "mean_humanness": 0.5439,
+        "mean_tm": 64.405,
+        "cdr_violation_rate": 0.9091,
+        "mean_pareto_count": 1.0,
+        "tokens_in": 200928,
+        "tokens_out": 6068,
+        "total_time_s": 635.3
+      },
+      "T1-3_mylotarg": {
+        "mean_variants_per_run": 11.0,
+        "mean_tool_calls": 29.6667,
+        "mean_unique_tools": 14.0,
+        "mean_turns": 12.3333,
+        "mean_tool_errors": 0.0,
+        "tool_error_rate": 0.0,
+        "aggregate_tool_freq": {
+          "compute_embedding_distance": 33,
+          "generate_humanized": 9,
+          "compute_humanness": 6,
+          "compute_stability": 6,
+          "compute_nb_properties": 6,
+          "compute_solubility": 5,
+          "clear_experiment": 3,
+          "register_samples": 3,
+          "compute_embeddings": 3,
+          "cluster_samples": 3,
+          "compute_pareto_front": 3,
+          "select_final_candidates": 3,
+          "export_sequences": 3,
+          "get_sample_table": 3
+        },
+        "strategy_distribution": {
+          "iterative": 3
+        },
+        "mean_mutations": 13.5758,
+        "len_match_rate": 1.0,
+        "mean_humanness": 0.51,
+        "mean_tm": 62.5133,
+        "cdr_violation_rate": 0.9697,
+        "mean_pareto_count": 2.0,
+        "tokens_in": 168053,
+        "tokens_out": 5825,
+        "total_time_s": 847.8
+      },
+      "T1-4_tysabri": {
+        "mean_variants_per_run": 11.0,
+        "mean_tool_calls": 29.0,
+        "mean_unique_tools": 13.0,
+        "mean_turns": 15.3333,
+        "mean_tool_errors": 0.0,
+        "tool_error_rate": 0.0,
+        "aggregate_tool_freq": {
+          "compute_embedding_distance": 33,
+          "generate_humanized": 9,
+          "compute_humanness": 6,
+          "compute_stability": 6,
+          "compute_solubility": 6,
+          "compute_nb_properties": 6,
+          "clear_experiment": 3,
+          "register_samples": 3,
+          "compute_embeddings": 3,
+          "cluster_samples": 3,
+          "compute_pareto_front": 3,
+          "select_final_candidates": 3,
+          "export_sequences": 3
+        },
+        "strategy_distribution": {
+          "iterative": 3
+        },
+        "mean_mutations": 18.2424,
+        "len_match_rate": 1.0,
+        "mean_humanness": 0.5218,
+        "mean_tm": 64.3067,
+        "cdr_violation_rate": 1.0,
+        "mean_pareto_count": 5.3333,
+        "tokens_in": 215173,
+        "tokens_out": 5209,
+        "total_time_s": 830.4
+      },
+      "T2-1_nb21": {
+        "mean_variants_per_run": 11.0,
+        "mean_tool_calls": 31.0,
+        "mean_unique_tools": 13.3333,
+        "mean_turns": 16.6667,
+        "mean_tool_errors": 0.0,
+        "tool_error_rate": 0.0,
+        "aggregate_tool_freq": {
+          "compute_embedding_distance": 33,
+          "generate_humanized": 9,
+          "compute_humanness": 7,
+          "compute_stability": 7,
+          "compute_solubility": 7,
+          "compute_nb_properties": 7,
+          "compute_embeddings": 4,
+          "register_samples": 3,
+          "cluster_samples": 3,
+          "compute_pareto_front": 3,
+          "select_final_candidates": 3,
+          "export_sequences": 3,
+          "clear_experiment": 2,
+          "get_sample_table": 1,
+          "register_antigen": 1
+        },
+        "strategy_distribution": {
+          "iterative": 3
+        },
+        "mean_mutations": 17.3333,
+        "len_match_rate": 1.0,
+        "mean_humanness": 0.2172,
+        "mean_tm": 64.283,
+        "cdr_violation_rate": 1.0,
+        "mean_pareto_count": 3.6667,
+        "tokens_in": 235219,
+        "tokens_out": 6335,
+        "total_time_s": 843.3
+      },
+      "T2-2_hudiff_nb": {
+        "mean_variants_per_run": 11.0,
+        "mean_tool_calls": 29.6667,
+        "mean_unique_tools": 12.6667,
+        "mean_turns": 16.3333,
+        "mean_tool_errors": 0.0,
+        "tool_error_rate": 0.0,
+        "aggregate_tool_freq": {
+          "compute_embedding_distance": 33,
+          "generate_humanized": 9,
+          "compute_humanness": 7,
+          "compute_stability": 7,
+          "compute_nb_properties": 7,
+          "compute_solubility": 6,
+          "register_samples": 3,
+          "compute_embeddings": 3,
+          "cluster_samples": 3,
+          "compute_pareto_front": 3,
+          "select_final_candidates": 3,
+          "export_sequences": 3,
+          "clear_experiment": 2
+        },
+        "strategy_distribution": {
+          "iterative": 3
+        },
+        "mean_mutations": 19.4848,
+        "len_match_rate": 1.0,
+        "mean_humanness": 0.3081,
+        "mean_tm": 64.2479,
+        "cdr_violation_rate": 0.9697,
+        "mean_pareto_count": 3.0,
+        "tokens_in": 220213,
+        "tokens_out": 6591,
+        "total_time_s": 843.0
+      },
+      "T2-3_abnativ_nb": {
+        "mean_variants_per_run": 12.0,
+        "mean_tool_calls": 30.6667,
+        "mean_unique_tools": 13.6667,
+        "mean_turns": 16.0,
+        "mean_tool_errors": 0.0,
+        "tool_error_rate": 0.0,
+        "aggregate_tool_freq": {
+          "compute_embedding_distance": 36,
+          "generate_humanized": 9,
+          "compute_humanness": 6,
+          "compute_stability": 6,
+          "compute_solubility": 6,
+          "compute_nb_properties": 6,
+          "clear_experiment": 3,
+          "register_samples": 3,
+          "compute_embeddings": 3,
+          "cluster_samples": 3,
+          "compute_pareto_front": 3,
+          "select_final_candidates": 3,
+          "export_sequences": 3,
+          "get_sample_table": 2
+        },
+        "strategy_distribution": {
+          "iterative": 3
+        },
+        "mean_mutations": 12.4444,
+        "len_match_rate": 1.0,
+        "mean_humanness": 0.2337,
+        "mean_tm": 63.1506,
+        "cdr_violation_rate": 1.0,
+        "mean_pareto_count": 3.0,
+        "tokens_in": 243293,
+        "tokens_out": 6127,
+        "total_time_s": 879.4
+      }
+    },
+    "total_cost_usd": 0.6829,
+    "aggregate": {
+      "mean_mean_variants_per_run": 11.2857,
+      "mean_mean_tool_calls": 30.2857,
+      "mean_mean_unique_tools": 13.4286,
+      "mean_mean_turns": 16.1429,
+      "mean_tool_error_rate": 0.003,
+      "mean_mean_mutations": 17.7695,
+      "mean_len_match_rate": 0.987,
+      "mean_mean_humanness": 0.4123,
+      "mean_mean_tm": 63.4999,
+      "mean_cdr_violation_rate": 0.9784,
+      "mean_mean_pareto_count": 2.9524,
+      "n_cases": 7,
+      "tier1_mean_humanness": 0.5319,
+      "tier1_mean_variants": 11.25,
+      "tier2_mean_humanness": 0.253,
+      "tier2_mean_variants": 11.3333
+    }
+  },
+  "e3b": {
+    "model": "claude-haiku-4-5-20251001",
+    "cases": {
+      "T1-1_campath": {
+        "mean_variants_per_run": 10.6667,
+        "mean_tool_calls": 37.0,
+        "mean_unique_tools": 15.6667,
+        "mean_turns": 14.3333,
+        "mean_tool_errors": 1.6667,
+        "tool_error_rate": 0.0437,
+        "aggregate_tool_freq": {
+          "compute_embedding_distance": 32,
+          "get_sample_data": 12,
+          "generate_humanized": 9,
+          "register_samples": 6,
+          "compute_humanness": 6,
+          "compute_stability": 6,
+          "compute_nb_properties": 6,
+          "compute_embeddings": 6,
+          "get_sample_history": 6,
+          "compute_solubility": 3,
+          "cluster_samples": 3,
+          "compute_pareto_front": 3,
+          "get_sample_table": 3,
+          "select_final_candidates": 3,
+          "export_sequences": 3,
+          "compare_structures": 2,
+          "get_experiment_summary": 1,
+          "predict_structure": 1
+        },
+        "strategy_distribution": {
+          "iterative": 3
+        },
+        "mean_mutations": 19.8611,
+        "len_match_rate": 1.0,
+        "mean_humanness": 0.5458,
+        "mean_tm": 61.6068,
+        "cdr_violation_rate": 1.0,
+        "mean_pareto_count": 2.6667,
+        "tokens_in": 485538,
+        "tokens_out": 22931,
+        "total_time_s": 1127.8
+      },
+      "T1-2_herceptin": {
+        "mean_variants_per_run": 11.0,
+        "mean_tool_calls": 38.6667,
+        "mean_unique_tools": 16.3333,
+        "mean_turns": 15.0,
+        "mean_tool_errors": 2.0,
+        "tool_error_rate": 0.0495,
+        "aggregate_tool_freq": {
+          "compute_embedding_distance": 33,
+          "get_sample_data": 14,
+          "generate_humanized": 9,
+          "get_sample_history": 9,
+          "compute_humanness": 6,
+          "compute_nb_properties": 6,
+          "compute_embeddings": 6,
+          "compare_structures": 6,
+          "register_samples": 3,
+          "compute_stability": 3,
+          "compute_solubility": 3,
+          "cluster_samples": 3,
+          "compute_pareto_front": 3,
+          "predict_structure": 3,
+          "select_final_candidates": 3,
+          "export_sequences": 3,
+          "get_sample_table": 3
+        },
+        "strategy_distribution": {
+          "iterative": 3
+        },
+        "mean_mutations": 24.2,
+        "len_match_rate": 0.9091,
+        "mean_humanness": 0.558,
+        "mean_tm": null,
+        "cdr_violation_rate": 0.9091,
+        "mean_pareto_count": 0.0,
+        "tokens_in": 564564,
+        "tokens_out": 22896,
+        "total_time_s": 822.6
+      },
+      "T1-3_mylotarg": {
+        "mean_variants_per_run": 11.0,
+        "mean_tool_calls": 36.3333,
+        "mean_unique_tools": 15.0,
+        "mean_turns": 14.0,
+        "mean_tool_errors": 0.6667,
+        "tool_error_rate": 0.0176,
+        "aggregate_tool_freq": {
+          "compute_embedding_distance": 33,
+          "get_sample_data": 13,
+          "generate_humanized": 9,
+          "compute_humanness": 6,
+          "compute_stability": 6,
+          "compute_nb_properties": 6,
+          "compute_embeddings": 6,
+          "get_sample_history": 6,
+          "register_samples": 5,
+          "compute_solubility": 3,
+          "cluster_samples": 3,
+          "compute_pareto_front": 3,
+          "get_sample_table": 3,
+          "select_final_candidates": 3,
+          "export_sequences": 3,
+          "get_experiment_summary": 1
+        },
+        "strategy_distribution": {
+          "iterative": 3
+        },
+        "mean_mutations": 13.0303,
+        "len_match_rate": 1.0,
+        "mean_humanness": 0.5205,
+        "mean_tm": 62.1936,
+        "cdr_violation_rate": 1.0,
+        "mean_pareto_count": 1.6667,
+        "tokens_in": 447344,
+        "tokens_out": 22709,
+        "total_time_s": 1051.4
+      },
+      "T1-4_tysabri": {
+        "mean_variants_per_run": 11.0,
+        "mean_tool_calls": 38.6667,
+        "mean_unique_tools": 15.6667,
+        "mean_turns": 14.0,
+        "mean_tool_errors": 2.6667,
+        "tool_error_rate": 0.0649,
+        "aggregate_tool_freq": {
+          "compute_embedding_distance": 33,
+          "get_sample_data": 13,
+          "generate_humanized": 9,
+          "compute_humanness": 6,
+          "compute_stability": 6,
+          "compute_nb_properties": 6,
+          "compute_embeddings": 6,
+          "get_sample_history": 6,
+          "compare_structures": 6,
+          "register_samples": 5,
+          "compute_solubility": 3,
+          "cluster_samples": 3,
+          "get_sample_table": 3,
+          "compute_pareto_front": 3,
+          "select_final_candidates": 3,
+          "export_sequences": 3,
+          "get_experiment_summary": 1,
+          "predict_structure": 1
+        },
+        "strategy_distribution": {
+          "iterative": 3
+        },
+        "mean_mutations": 18.3333,
+        "len_match_rate": 1.0,
+        "mean_humanness": 0.5189,
+        "mean_tm": 64.4,
+        "cdr_violation_rate": 1.0,
+        "mean_pareto_count": 2.6667,
+        "tokens_in": 493278,
+        "tokens_out": 23319,
+        "total_time_s": 1183.6
+      },
+      "T2-1_nb21": {
+        "mean_variants_per_run": 11.0,
+        "mean_tool_calls": 37.3333,
+        "mean_unique_tools": 16.6667,
+        "mean_turns": 15.3333,
+        "mean_tool_errors": 1.6667,
+        "tool_error_rate": 0.0427,
+        "aggregate_tool_freq": {
+          "compute_embedding_distance": 33,
+          "get_sample_data": 11,
+          "generate_humanized": 9,
+          "compute_humanness": 6,
+          "compute_stability": 6,
+          "compute_nb_properties": 6,
+          "compute_embeddings": 5,
+          "compare_structures": 5,
+          "get_sample_history": 5,
+          "get_sample_table": 4,
+          "register_samples": 3,
+          "compute_solubility": 3,
+          "cluster_samples": 3,
+          "compute_pareto_front": 3,
+          "select_final_candidates": 3,
+          "export_sequences": 3,
+          "get_experiment_summary": 2,
+          "predict_structure": 2
+        },
+        "strategy_distribution": {
+          "iterative": 3
+        },
+        "mean_mutations": 17.8485,
+        "len_match_rate": 1.0,
+        "mean_humanness": 0.2126,
+        "mean_tm": 64.4097,
+        "cdr_violation_rate": 1.0,
+        "mean_pareto_count": 3.6667,
+        "tokens_in": 596409,
+        "tokens_out": 23218,
+        "total_time_s": 1295.8
+      },
+      "T2-2_hudiff_nb": {
+        "mean_variants_per_run": 11.0,
+        "mean_tool_calls": 41.3333,
+        "mean_unique_tools": 16.6667,
+        "mean_turns": 15.3333,
+        "mean_tool_errors": 4.0,
+        "tool_error_rate": 0.092,
+        "aggregate_tool_freq": {
+          "compute_embedding_distance": 33,
+          "get_sample_data": 13,
+          "compare_structures": 12,
+          "generate_humanized": 9,
+          "get_sample_history": 9,
+          "compute_humanness": 6,
+          "compute_stability": 6,
+          "compute_nb_properties": 6,
+          "compute_embeddings": 6,
+          "register_samples": 3,
+          "compute_solubility": 3,
+          "cluster_samples": 3,
+          "compute_pareto_front": 3,
+          "get_sample_table": 3,
+          "select_final_candidates": 3,
+          "export_sequences": 3,
+          "predict_structure": 2,
+          "get_experiment_summary": 1
+        },
+        "strategy_distribution": {
+          "iterative": 3
+        },
+        "mean_mutations": 18.2727,
+        "len_match_rate": 1.0,
+        "mean_humanness": 0.3115,
+        "mean_tm": 64.2833,
+        "cdr_violation_rate": 0.9697,
+        "mean_pareto_count": 3.6667,
+        "tokens_in": 597709,
+        "tokens_out": 23788,
+        "total_time_s": 1396.6
+      },
+      "T2-3_abnativ_nb": {
+        "mean_variants_per_run": 12.0,
+        "mean_tool_calls": 34.6667,
+        "mean_unique_tools": 14.6667,
+        "mean_turns": 12.6667,
+        "mean_tool_errors": 0.0,
+        "tool_error_rate": 0.0,
+        "aggregate_tool_freq": {
+          "compute_embedding_distance": 36,
+          "get_sample_data": 12,
+          "generate_humanized": 9,
+          "compute_humanness": 6,
+          "compute_stability": 6,
+          "compute_nb_properties": 6,
+          "compute_embeddings": 6,
+          "register_samples": 3,
+          "compute_solubility": 3,
+          "cluster_samples": 3,
+          "compute_pareto_front": 3,
+          "get_sample_table": 3,
+          "select_final_candidates": 3,
+          "export_sequences": 3,
+          "get_experiment_summary": 2
+        },
+        "strategy_distribution": {
+          "iterative": 3
+        },
+        "mean_mutations": 11.9444,
+        "len_match_rate": 1.0,
+        "mean_humanness": 0.226,
+        "mean_tm": 62.7258,
+        "cdr_violation_rate": 0.9444,
+        "mean_pareto_count": 4.3333,
+        "tokens_in": 404007,
+        "tokens_out": 22760,
+        "total_time_s": 1110.2
+      }
+    },
+    "total_cost_usd": 4.397,
+    "aggregate": {
+      "mean_mean_variants_per_run": 11.0952,
+      "mean_mean_tool_calls": 37.7143,
+      "mean_mean_unique_tools": 15.8095,
+      "mean_mean_turns": 14.381,
+      "mean_tool_error_rate": 0.0443,
+      "mean_mean_mutations": 17.6415,
+      "mean_len_match_rate": 0.987,
+      "mean_mean_humanness": 0.4133,
+      "mean_mean_tm": 63.2699,
+      "mean_cdr_violation_rate": 0.9747,
+      "mean_mean_pareto_count": 2.6667,
+      "n_cases": 7,
+      "tier1_mean_humanness": 0.5358,
+      "tier1_mean_variants": 10.9167,
+      "tier2_mean_humanness": 0.25,
+      "tier2_mean_variants": 11.3333
+    }
+  },
+  "e3c": {
+    "model": "ft:gpt-4.1-mini-2025-04-14:personal:antibody-seq-expert-v4:DEs5Z61b",
+    "cases": {
+      "T1-1_campath": {
+        "mean_variants_per_run": 12.0,
+        "mean_tool_calls": 37.0,
+        "mean_unique_tools": 12.0,
+        "mean_turns": 26.0,
+        "mean_tool_errors": 3.0,
+        "tool_error_rate": 0.0811,
+        "aggregate_tool_freq": {
+          "compute_embedding_distance": 36,
+          "register_samples": 12,
+          "compute_humanness": 12,
+          "compute_stability": 12,
+          "compute_nb_properties": 12,
+          "generate_humanized": 9,
+          "compute_solubility": 3,
+          "compute_embeddings": 3,
+          "cluster_samples": 3,
+          "compute_pareto_front": 3,
+          "select_final_candidates": 3,
+          "export_sequences": 3
+        },
+        "strategy_distribution": {
+          "iterative": 3
+        },
+        "mean_mutations": 18.8333,
+        "len_match_rate": 1.0,
+        "mean_humanness": 0.5362,
+        "mean_tm": 61.8622,
+        "cdr_violation_rate": 1.0,
+        "mean_pareto_count": 4.0,
+        "tokens_in": 364569,
+        "tokens_out": 5326,
+        "total_time_s": 948.3
+      },
+      "T1-2_herceptin": {
+        "mean_variants_per_run": 9.6667,
+        "mean_tool_calls": 35.3333,
+        "mean_unique_tools": 12.0,
+        "mean_turns": 31.3333,
+        "mean_tool_errors": 7.0,
+        "tool_error_rate": 0.1883,
+        "aggregate_tool_freq": {
+          "compute_embedding_distance": 32,
+          "register_samples": 18,
+          "compute_humanness": 10,
+          "compute_stability": 9,
+          "generate_humanized": 9,
+          "compute_nb_properties": 7,
+          "compute_solubility": 4,
+          "compute_embeddings": 4,
+          "select_final_candidates": 4,
+          "compute_pareto_front": 3,
+          "export_sequences": 3,
+          "cluster_samples": 2,
+          "clear_experiment": 1
+        },
+        "strategy_distribution": {
+          "iterative": 3
+        },
+        "mean_mutations": 24.5,
+        "len_match_rate": 0.8918,
+        "mean_humanness": 0.5462,
+        "mean_tm": 64.4517,
+        "cdr_violation_rate": 0.8918,
+        "mean_pareto_count": 1.0,
+        "tokens_in": 419723,
+        "tokens_out": 5332,
+        "total_time_s": 787.6
+      },
+      "T1-3_mylotarg": {
+        "mean_variants_per_run": 11.0,
+        "mean_tool_calls": 31.3333,
+        "mean_unique_tools": 12.0,
+        "mean_turns": 23.0,
+        "mean_tool_errors": 2.3333,
+        "tool_error_rate": 0.073,
+        "aggregate_tool_freq": {
+          "compute_embedding_distance": 33,
+          "register_samples": 10,
+          "generate_humanized": 9,
+          "compute_humanness": 8,
+          "compute_stability": 8,
+          "compute_nb_properties": 8,
+          "compute_solubility": 3,
+          "compute_embeddings": 3,
+          "cluster_samples": 3,
+          "compute_pareto_front": 3,
+          "select_final_candidates": 3,
+          "export_sequences": 3
+        },
+        "strategy_distribution": {
+          "iterative": 3
+        },
+        "mean_mutations": 12.4545,
+        "len_match_rate": 1.0,
+        "mean_humanness": 0.513,
+        "mean_tm": 62.0306,
+        "cdr_violation_rate": 1.0,
+        "mean_pareto_count": 1.3333,
+        "tokens_in": 299828,
+        "tokens_out": 4505,
+        "total_time_s": 837.6
+      },
+      "T1-4_tysabri": {
+        "mean_variants_per_run": 11.0,
+        "mean_tool_calls": 29.3333,
+        "mean_unique_tools": 12.0,
+        "mean_turns": 21.3333,
+        "mean_tool_errors": 2.3333,
+        "tool_error_rate": 0.0786,
+        "aggregate_tool_freq": {
+          "compute_embedding_distance": 33,
+          "register_samples": 10,
+          "generate_humanized": 9,
+          "compute_humanness": 6,
+          "compute_stability": 6,
+          "compute_nb_properties": 6,
+          "compute_solubility": 3,
+          "compute_embeddings": 3,
+          "cluster_samples": 3,
+          "compute_pareto_front": 3,
+          "select_final_candidates": 3,
+          "export_sequences": 3
+        },
+        "strategy_distribution": {
+          "iterative": 3
+        },
+        "mean_mutations": 17.1818,
+        "len_match_rate": 1.0,
+        "mean_humanness": 0.5067,
+        "mean_tm": 64.5794,
+        "cdr_violation_rate": 1.0,
+        "mean_pareto_count": 3.3333,
+        "tokens_in": 263733,
+        "tokens_out": 4467,
+        "total_time_s": 862.2
+      },
+      "T2-1_nb21": {
+        "mean_variants_per_run": 11.0,
+        "mean_tool_calls": 30.6667,
+        "mean_unique_tools": 12.0,
+        "mean_turns": 23.6667,
+        "mean_tool_errors": 3.0,
+        "tool_error_rate": 0.0978,
+        "aggregate_tool_freq": {
+          "compute_embedding_distance": 33,
+          "register_samples": 12,
+          "generate_humanized": 9,
+          "compute_humanness": 6,
+          "compute_stability": 6,
+          "compute_nb_properties": 6,
+          "select_final_candidates": 5,
+          "compute_solubility": 3,
+          "compute_embeddings": 3,
+          "cluster_samples": 3,
+          "compute_pareto_front": 3,
+          "export_sequences": 3
+        },
+        "strategy_distribution": {
+          "iterative": 3
+        },
+        "mean_mutations": 17.9394,
+        "len_match_rate": 1.0,
+        "mean_humanness": 0.2163,
+        "mean_tm": 64.3488,
+        "cdr_violation_rate": 1.0,
+        "mean_pareto_count": 2.6667,
+        "tokens_in": 304754,
+        "tokens_out": 4661,
+        "total_time_s": 859.6
+      },
+      "T2-2_hudiff_nb": {
+        "mean_variants_per_run": 11.0,
+        "mean_tool_calls": 29.6667,
+        "mean_unique_tools": 12.0,
+        "mean_turns": 21.6667,
+        "mean_tool_errors": 2.3333,
+        "tool_error_rate": 0.0785,
+        "aggregate_tool_freq": {
+          "compute_embedding_distance": 33,
+          "register_samples": 10,
+          "generate_humanized": 9,
+          "compute_humanness": 6,
+          "compute_stability": 6,
+          "compute_nb_properties": 6,
+          "select_final_candidates": 4,
+          "compute_solubility": 3,
+          "compute_embeddings": 3,
+          "cluster_samples": 3,
+          "compute_pareto_front": 3,
+          "export_sequences": 3
+        },
+        "strategy_distribution": {
+          "iterative": 3
+        },
+        "mean_mutations": 18.8485,
+        "len_match_rate": 1.0,
+        "mean_humanness": 0.2986,
+        "mean_tm": 65.1606,
+        "cdr_violation_rate": 1.0,
+        "mean_pareto_count": 3.0,
+        "tokens_in": 268840,
+        "tokens_out": 4455,
+        "total_time_s": 864.8
+      },
+      "T2-3_abnativ_nb": {
+        "mean_variants_per_run": 11.3333,
+        "mean_tool_calls": 31.6667,
+        "mean_unique_tools": 12.0,
+        "mean_turns": 28.6667,
+        "mean_tool_errors": 3.0,
+        "tool_error_rate": 0.0948,
+        "aggregate_tool_freq": {
+          "compute_embedding_distance": 34,
+          "register_samples": 12,
+          "generate_humanized": 8,
+          "compute_humanness": 7,
+          "compute_stability": 7,
+          "compute_nb_properties": 7,
+          "compute_embeddings": 4,
+          "compute_pareto_front": 4,
+          "compute_solubility": 3,
+          "cluster_samples": 3,
+          "select_final_candidates": 3,
+          "export_sequences": 3
+        },
+        "strategy_distribution": {
+          "iterative": 3
+        },
+        "mean_mutations": 12.2889,
+        "len_match_rate": 1.0,
+        "mean_humanness": 0.2405,
+        "mean_tm": 62.4856,
+        "cdr_violation_rate": 0.9667,
+        "mean_pareto_count": 5.0,
+        "tokens_in": 395918,
+        "tokens_out": 4624,
+        "total_time_s": 901.8
+      }
+    },
+    "total_cost_usd": 0.9803,
+    "aggregate": {
+      "mean_mean_variants_per_run": 11.0,
+      "mean_mean_tool_calls": 32.1429,
+      "mean_mean_unique_tools": 12.0,
+      "mean_mean_turns": 25.0952,
+      "mean_tool_error_rate": 0.0989,
+      "mean_mean_mutations": 17.4352,
+      "mean_len_match_rate": 0.9845,
+      "mean_mean_humanness": 0.4082,
+      "mean_mean_tm": 63.5598,
+      "mean_cdr_violation_rate": 0.9798,
+      "mean_mean_pareto_count": 2.9048,
+      "n_cases": 7,
+      "tier1_mean_humanness": 0.5255,
+      "tier1_mean_variants": 10.9167,
+      "tier2_mean_humanness": 0.2518,
+      "tier2_mean_variants": 11.1111
+    }
+  },
+  "e4": {
+    "n_sequences": 126,
+    "by_source": {
+      "parental": {
+        "n": 7,
+        "mean_humanness": 0.3196,
+        "std_humanness": 0.186,
+        "mean_vhh_score": 0.7145,
+        "mean_tm": 66.8017,
+        "mean_instability": 29.1267
+      },
+      "experimental": {
+        "n": 4,
+        "mean_humanness": 0.5423,
+        "std_humanness": 0.0737,
+        "mean_vhh_score": 0.5276,
+        "mean_tm": 64.465,
+        "mean_instability": 28.275
+      },
+      "e1_sapiens": {
+        "n": 35,
+        "mean_humanness": null,
+        "std_humanness": null,
+        "mean_vhh_score": null,
+        "mean_tm": null,
+        "mean_instability": null
+      },
+      "e1_abnativ": {
+        "n": 45,
+        "mean_humanness": null,
+        "std_humanness": null,
+        "mean_vhh_score": null,
+        "mean_tm": null,
+        "mean_instability": null
+      },
+      "e1_hudiff": {
+        "n": 35,
+        "mean_humanness": null,
+        "std_humanness": null,
+        "mean_vhh_score": null,
+        "mean_tm": null,
+        "mean_instability": null
+      }
+    },
+    "humanness_vhh_spearman_rho": -0.7561,
+    "humanness_vhh_spearman_p": 0.0114
+  },
+  "e5": {
+    "summary": {
+      "per_source": {
+        "llm_only": {
+          "n_variants": 9,
+          "mean_OR": 0.0921,
+          "std_OR": 0.1828,
+          "mean_AOR": 0.1218,
+          "std_AOR": 0.2146,
+          "best_OR_per_case": 0.1071,
+          "tier1_mean_OR": 0.0921,
+          "tier1_mean_AOR": 0.1218,
+          "tier2_n": 0,
+          "by_case": {
+            "T1-1_campath": {
+              "n_variants": 3,
+              "mean_OR": 0.0,
+              "mean_AOR": 0.0417,
+              "best_OR": 0.0,
+              "best_AOR": 0.125
+            },
+            "T1-2_herceptin": {
+              "n_variants": 2,
+              "mean_OR": 0.4143,
+              "mean_AOR": 0.4857,
+              "best_OR": 0.4286,
+              "best_AOR": 0.5714
+            },
+            "T1-3_mylotarg": {
+              "n_variants": 1,
+              "mean_OR": 0.0,
+              "mean_AOR": 0.0,
+              "best_OR": 0.0,
+              "best_AOR": 0.0
+            },
+            "T1-4_tysabri": {
+              "n_variants": 3,
+              "mean_OR": 0.0,
+              "mean_AOR": 0.0,
+              "best_OR": 0.0,
+              "best_AOR": 0.0
+            }
+          }
+        },
+        "llm_claude": {
+          "n_variants": 11,
+          "mean_OR": 0.1667,
+          "std_OR": 0.3249,
+          "mean_AOR": 0.1667,
+          "std_AOR": 0.3249,
+          "best_OR_per_case": 0.25,
+          "tier1_mean_OR": 0.1667,
+          "tier1_mean_AOR": 0.1667,
+          "tier2_n": 0,
+          "by_case": {
+            "T1-1_campath": {
+              "n_variants": 3,
+              "mean_OR": 0.6111,
+              "mean_AOR": 0.6111,
+              "best_OR": 1.0,
+              "best_AOR": 1.0
+            },
+            "T1-2_herceptin": {
+              "n_variants": 3,
+              "mean_OR": 0.0,
+              "mean_AOR": 0.0,
+              "best_OR": 0.0,
+              "best_AOR": 0.0
+            },
+            "T1-3_mylotarg": {
+              "n_variants": 3,
+              "mean_OR": 0.0,
+              "mean_AOR": 0.0,
+              "best_OR": 0.0,
+              "best_AOR": 0.0
+            },
+            "T1-4_tysabri": {
+              "n_variants": 2,
+              "mean_OR": 0.0,
+              "mean_AOR": 0.0,
+              "best_OR": 0.0,
+              "best_AOR": 0.0
+            }
+          }
+        },
+        "llm_ft": {
+          "n_variants": 5,
+          "mean_OR": 0.2133,
+          "std_OR": 0.1966,
+          "mean_AOR": 0.2667,
+          "std_AOR": 0.2528,
+          "best_OR_per_case": 0.2444,
+          "tier1_mean_OR": 0.2133,
+          "tier1_mean_AOR": 0.2667,
+          "tier2_n": 0,
+          "by_case": {
+            "T1-1_campath": {
+              "n_variants": 2,
+              "mean_OR": 0.1666,
+              "mean_AOR": 0.1666,
+              "best_OR": 0.3333,
+              "best_AOR": 0.3333
+            },
+            "T1-2_herceptin": {
+              "n_variants": 2,
+              "mean_OR": 0.3667,
+              "mean_AOR": 0.5,
+              "best_OR": 0.4,
+              "best_AOR": 0.5
+            },
+            "T1-3_mylotarg": {
+              "n_variants": 1,
+              "mean_OR": 0.0,
+              "mean_AOR": 0.0,
+              "best_OR": 0.0,
+              "best_AOR": 0.0
+            }
+          }
+        },
+        "agent_gpt": {
+          "n_variants": 132,
+          "mean_OR": 0.1323,
+          "std_OR": 0.2031,
+          "mean_AOR": 0.1675,
+          "std_AOR": 0.2325,
+          "best_OR_per_case": 0.3199,
+          "tier1_mean_OR": 0.1323,
+          "tier1_mean_AOR": 0.1675,
+          "tier2_n": 0,
+          "by_case": {
+            "T1-1_campath": {
+              "n_variants": 36,
+              "mean_OR": 0.2533,
+              "mean_AOR": 0.2886,
+              "best_OR": 0.5625,
+              "best_AOR": 0.5625
+            },
+            "T1-2_herceptin": {
+              "n_variants": 30,
+              "mean_OR": 0.2708,
+              "mean_AOR": 0.3637,
+              "best_OR": 0.64,
+              "best_AOR": 0.7667
+            },
+            "T1-3_mylotarg": {
+              "n_variants": 33,
+              "mean_OR": 0.0067,
+              "mean_AOR": 0.0245,
+              "best_OR": 0.0769,
+              "best_AOR": 0.1429
+            },
+            "T1-4_tysabri": {
+              "n_variants": 33,
+              "mean_OR": 0.0,
+              "mean_AOR": 0.0,
+              "best_OR": 0.0,
+              "best_AOR": 0.0
+            }
+          }
+        },
+        "agent_claude": {
+          "n_variants": 128,
+          "mean_OR": 0.1306,
+          "std_OR": 0.2069,
+          "mean_AOR": 0.1692,
+          "std_AOR": 0.2333,
+          "best_OR_per_case": 0.3174,
+          "tier1_mean_OR": 0.1306,
+          "tier1_mean_AOR": 0.1692,
+          "tier2_n": 0,
+          "by_case": {
+            "T1-1_campath": {
+              "n_variants": 32,
+              "mean_OR": 0.2502,
+              "mean_AOR": 0.2929,
+              "best_OR": 0.5294,
+              "best_AOR": 0.5294
+            },
+            "T1-2_herceptin": {
+              "n_variants": 30,
+              "mean_OR": 0.2824,
+              "mean_AOR": 0.3795,
+              "best_OR": 0.64,
+              "best_AOR": 0.72
+            },
+            "T1-3_mylotarg": {
+              "n_variants": 33,
+              "mean_OR": 0.0073,
+              "mean_AOR": 0.0272,
+              "best_OR": 0.1,
+              "best_AOR": 0.1
+            },
+            "T1-4_tysabri": {
+              "n_variants": 33,
+              "mean_OR": 0.0,
+              "mean_AOR": 0.0,
+              "best_OR": 0.0,
+              "best_AOR": 0.0
+            }
+          }
+        },
+        "agent_ft": {
+          "n_variants": 128,
+          "mean_OR": 0.1273,
+          "std_OR": 0.2004,
+          "mean_AOR": 0.1612,
+          "std_AOR": 0.2291,
+          "best_OR_per_case": 0.3417,
+          "tier1_mean_OR": 0.1273,
+          "tier1_mean_AOR": 0.1612,
+          "tier2_n": 0,
+          "by_case": {
+            "T1-1_campath": {
+              "n_variants": 36,
+              "mean_OR": 0.2494,
+              "mean_AOR": 0.2818,
+              "best_OR": 0.5294,
+              "best_AOR": 0.5625
+            },
+            "T1-2_herceptin": {
+              "n_variants": 26,
+              "mean_OR": 0.2669,
+              "mean_AOR": 0.3647,
+              "best_OR": 0.6154,
+              "best_AOR": 0.76
+            },
+            "T1-3_mylotarg": {
+              "n_variants": 33,
+              "mean_OR": 0.0114,
+              "mean_AOR": 0.0303,
+              "best_OR": 0.2222,
+              "best_AOR": 0.2222
+            },
+            "T1-4_tysabri": {
+              "n_variants": 33,
+              "mean_OR": 0.0,
+              "mean_AOR": 0.0,
+              "best_OR": 0.0,
+              "best_AOR": 0.0
+            }
+          }
+        }
+      },
+      "hallmark_preservation": {
+        "llm_only": {
+          "preserved": 4,
+          "total": 5,
+          "rate": 0.8
+        },
+        "llm_claude": {
+          "preserved": 7,
+          "total": 7,
+          "rate": 1.0
+        },
+        "llm_ft": {
+          "preserved": 1,
+          "total": 1,
+          "rate": 1.0
+        },
+        "agent_gpt": {
+          "preserved": 47,
+          "total": 102,
+          "rate": 0.461
+        },
+        "agent_claude": {
+          "preserved": 43,
+          "total": 102,
+          "rate": 0.422
+        },
+        "agent_ft": {
+          "preserved": 43,
+          "total": 100,
+          "rate": 0.43
+        }
+      },
+      "random_baseline_OR": 0.02,
+      "random_baseline_AOR": 0.05
+    },
+    "cases": {
+      "T1-1_campath": {
+        "n_experimental_mutations": 37,
+        "sources": {
+          "llm_only": {
+            "mean_OR": 0.0,
+            "mean_AOR": 0.0417,
+            "mean_n_proposed": 5.6667,
+            "n_runs": 3,
+            "n_errors": 0
+          },
+          "llm_claude": {
+            "mean_OR": 0.6111,
+            "mean_AOR": 0.6111,
+            "mean_n_proposed": 2.6667,
+            "n_runs": 3,
+            "n_errors": 0
+          },
+          "llm_ft": {
+            "mean_OR": 0.1666,
+            "mean_AOR": 0.1666,
+            "mean_n_proposed": 1.5,
+            "n_runs": 2,
+            "n_errors": 1
+          },
+          "agent_gpt": {
+            "mean_OR": 0.2533,
+            "mean_AOR": 0.2886,
+            "mean_n_proposed": 19.4722,
+            "n_runs": 36,
+            "n_errors": 0
+          },
+          "agent_claude": {
+            "mean_OR": 0.2502,
+            "mean_AOR": 0.2929,
+            "mean_n_proposed": 20.0312,
+            "n_runs": 32,
+            "n_errors": 0
+          },
+          "agent_ft": {
+            "mean_OR": 0.2494,
+            "mean_AOR": 0.2818,
+            "mean_n_proposed": 18.8333,
+            "n_runs": 36,
+            "n_errors": 0
+          }
+        }
+      },
+      "T1-2_herceptin": {
+        "n_experimental_mutations": 66,
+        "sources": {
+          "llm_only": {
+            "mean_OR": 0.4143,
+            "mean_AOR": 0.4857,
+            "mean_n_proposed": 6.0,
+            "n_runs": 2,
+            "n_errors": 1
+          },
+          "llm_claude": {
+            "mean_OR": 0.0,
+            "mean_AOR": 0.0,
+            "mean_n_proposed": 1.6667,
+            "n_runs": 3,
+            "n_errors": 0
+          },
+          "llm_ft": {
+            "mean_OR": 0.3667,
+            "mean_AOR": 0.5,
+            "mean_n_proposed": 8.0,
+            "n_runs": 2,
+            "n_errors": 0
+          },
+          "agent_gpt": {
+            "mean_OR": 0.2708,
+            "mean_AOR": 0.3637,
+            "mean_n_proposed": 23.8333,
+            "n_runs": 30,
+            "n_errors": 3
+          },
+          "agent_claude": {
+            "mean_OR": 0.2824,
+            "mean_AOR": 0.3795,
+            "mean_n_proposed": 24.2,
+            "n_runs": 30,
+            "n_errors": 3
+          },
+          "agent_ft": {
+            "mean_OR": 0.2669,
+            "mean_AOR": 0.3647,
+            "mean_n_proposed": 24.8077,
+            "n_runs": 26,
+            "n_errors": 3
+          }
+        }
+      },
+      "T1-3_mylotarg": {
+        "n_experimental_mutations": 10,
+        "sources": {
+          "llm_only": {
+            "mean_OR": 0.0,
+            "mean_AOR": 0.0,
+            "mean_n_proposed": 8.0,
+            "n_runs": 1,
+            "n_errors": 2
+          },
+          "llm_claude": {
+            "mean_OR": 0.0,
+            "mean_AOR": 0.0,
+            "mean_n_proposed": 1.6667,
+            "n_runs": 3,
+            "n_errors": 0
+          },
+          "llm_ft": {
+            "mean_OR": 0.0,
+            "mean_AOR": 0.0,
+            "mean_n_proposed": 0.0,
+            "n_runs": 1,
+            "n_errors": 2
+          },
+          "agent_gpt": {
+            "mean_OR": 0.0067,
+            "mean_AOR": 0.0245,
+            "mean_n_proposed": 13.5758,
+            "n_runs": 33,
+            "n_errors": 0
+          },
+          "agent_claude": {
+            "mean_OR": 0.0073,
+            "mean_AOR": 0.0272,
+            "mean_n_proposed": 13.0303,
+            "n_runs": 33,
+            "n_errors": 0
+          },
+          "agent_ft": {
+            "mean_OR": 0.0114,
+            "mean_AOR": 0.0303,
+            "mean_n_proposed": 12.4545,
+            "n_runs": 33,
+            "n_errors": 0
+          }
+        }
+      },
+      "T1-4_tysabri": {
+        "n_experimental_mutations": 0,
+        "sources": {
+          "llm_only": {
+            "mean_OR": 0.0,
+            "mean_AOR": 0.0,
+            "mean_n_proposed": 6.6667,
+            "n_runs": 3,
+            "n_errors": 0
+          },
+          "llm_claude": {
+            "mean_OR": 0.0,
+            "mean_AOR": 0.0,
+            "mean_n_proposed": 3.5,
+            "n_runs": 2,
+            "n_errors": 1
+          },
+          "llm_ft": {
+            "mean_OR": null,
+            "mean_AOR": null,
+            "mean_n_proposed": null,
+            "n_runs": 0,
+            "n_errors": 3
+          },
+          "agent_gpt": {
+            "mean_OR": 0.0,
+            "mean_AOR": 0.0,
+            "mean_n_proposed": 18.2424,
+            "n_runs": 33,
+            "n_errors": 0
+          },
+          "agent_claude": {
+            "mean_OR": 0.0,
+            "mean_AOR": 0.0,
+            "mean_n_proposed": 18.3333,
+            "n_runs": 33,
+            "n_errors": 0
+          },
+          "agent_ft": {
+            "mean_OR": 0.0,
+            "mean_AOR": 0.0,
+            "mean_n_proposed": 17.1818,
+            "n_runs": 33,
+            "n_errors": 0
+          }
+        }
+      },
+      "T2-1_nb21": {
+        "n_experimental_mutations": 0,
+        "sources": {
+          "llm_only": {
+            "mean_OR": null,
+            "mean_AOR": null,
+            "mean_n_proposed": null,
+            "n_runs": 0,
+            "n_errors": 2
+          },
+          "llm_ft": {
+            "mean_OR": null,
+            "mean_AOR": null,
+            "mean_n_proposed": null,
+            "n_runs": 0,
+            "n_errors": 1
+          }
+        }
+      },
+      "T2-2_hudiff_nb": {
+        "n_experimental_mutations": 0,
+        "sources": {
+          "llm_only": {
+            "mean_OR": null,
+            "mean_AOR": null,
+            "mean_n_proposed": null,
+            "n_runs": 0,
+            "n_errors": 1
+          },
+          "llm_ft": {
+            "mean_OR": null,
+            "mean_AOR": null,
+            "mean_n_proposed": null,
+            "n_runs": 0,
+            "n_errors": 2
+          }
+        }
+      },
+      "T2-3_abnativ_nb": {
+        "n_experimental_mutations": 0,
+        "sources": {
+          "llm_only": {
+            "mean_OR": null,
+            "mean_AOR": null,
+            "mean_n_proposed": null,
+            "n_runs": 0,
+            "n_errors": 1
+          },
+          "llm_claude": {
+            "mean_OR": null,
+            "mean_AOR": null,
+            "mean_n_proposed": null,
+            "n_runs": 0,
+            "n_errors": 2
+          },
+          "llm_ft": {
+            "mean_OR": null,
+            "mean_AOR": null,
+            "mean_n_proposed": null,
+            "n_runs": 0,
+            "n_errors": 3
+          }
+        }
+      }
+    },
+    "global_by_source": {
+      "llm_only": {
+        "mean_OR": 0.1036,
+        "mean_AOR": 0.1318,
+        "n_cases": 4
+      },
+      "llm_claude": {
+        "mean_OR": 0.1528,
+        "mean_AOR": 0.1528,
+        "n_cases": 4
+      },
+      "llm_ft": {
+        "mean_OR": 0.1778,
+        "mean_AOR": 0.2222,
+        "n_cases": 3
+      },
+      "agent_gpt": {
+        "mean_OR": 0.1327,
+        "mean_AOR": 0.1692,
+        "n_cases": 4
+      },
+      "agent_claude": {
+        "mean_OR": 0.135,
+        "mean_AOR": 0.1749,
+        "n_cases": 4
+      },
+      "agent_ft": {
+        "mean_OR": 0.1319,
+        "mean_AOR": 0.1692,
+        "n_cases": 4
+      }
+    }
+  },
+  "cross_comparisons": {
+    "e3_gpt_mean_humanness": 0.4123,
+    "e3_gpt_mean_tm": 63.4999,
+    "e3_claude_mean_humanness": 0.4133,
+    "e3_claude_mean_tm": 63.2699,
+    "e3_ft_mean_humanness": 0.4082,
+    "e3_ft_mean_tm": 63.5598,
+    "e2_gpt_mean_mutations": 3.619,
+    "e2_gpt_mean_jaccard": 0.0278,
+    "e2_gpt_mean_len_match": 0.6667,
+    "e2_claude_mean_mutations": 1.6667,
+    "e2_claude_mean_jaccard": 0.1131,
+    "e2_claude_mean_len_match": 0.8571,
+    "e2_ft_mean_mutations": 1.8571,
+    "e2_ft_mean_jaccard": 0.0189,
+    "e2_ft_mean_len_match": 0.3571,
+    "or_by_source": {
+      "llm_only": 0.1036,
+      "llm_claude": 0.1528,
+      "llm_ft": 0.1778,
+      "agent_gpt": 0.1327,
+      "agent_claude": 0.135,
+      "agent_ft": 0.1319
+    },
+    "aor_by_source": {
+      "llm_only": 0.1318,
+      "llm_claude": 0.1528,
+      "llm_ft": 0.2222,
+      "agent_gpt": 0.1692,
+      "agent_claude": 0.1749,
+      "agent_ft": 0.1692
+    },
+    "costs_usd": {
+      "e2a": 0.0298,
+      "e2b": 0.0759,
+      "e2c": 0.0304,
+      "e3a": 0.6829,
+      "e3b": 4.397,
+      "e3c": 0.9803
+    }
+  }
+}

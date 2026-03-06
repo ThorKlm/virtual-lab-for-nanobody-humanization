@@ -1,0 +1,4454 @@
+{
+  "experiment": "E2_llm_only_ablation",
+  "model": "ft:gpt-4.1-mini-2025-04-14:personal:antibody-seq-expert-v4:DEs5Z61b",
+  "provider": "openai",
+  "temperature": 0.7,
+  "runs_per_case": 3,
+  "cases": {
+    "T1-1_campath": {
+      "case_id": "T1-1_campath",
+      "info": {
+        "name": "alemtuzumab (Campath-1H)",
+        "origin": "rat",
+        "vgene": "VH3",
+        "difficulty": "hard",
+        "notes": "39 experimental VH mutations; high ADA despite humanization"
+      },
+      "parental_length": 121,
+      "runs": [
+        {
+          "run": 0,
+          "response": {
+            "germline_vgene": "IGHV3-23*01",
+            "mutations": [
+              {
+                "pos": 6,
+                "from": "E",
+                "to": "V",
+                "rationale": "FR1 consensus"
+              },
+              {
+                "pos": 39,
+                "from": "A",
+                "to": "G",
+                "rationale": "Vernier zone; human germline preference"
+              },
+              {
+                "pos": 71,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 104,
+                "from": "L",
+                "to": "V",
+                "rationale": "FR4 consensus"
+              }
+            ],
+            "humanized_sequence": "EVKLLVSGGGLVQPGGSMRLSCAGSGFTFTDFYMNWIRQPAGKGPEWLGFIRDKAKGYTTEYNPSVKGRFTISRDNTQNMLYLQMNTLRAEDTATYYCAREGHTAAPFDYWGQGSVVTVSS",
+            "confidence": "high",
+            "notes": "Conservative mutations to human VH3-23*01 while preserving CDRs and binding."
+          },
+          "tokens_in": 389,
+          "tokens_out": 202,
+          "time_s": 8.5
+        },
+        {
+          "run": 1,
+          "response": {
+            "germline_vgene": "IGHV3-23*01",
+            "mutations": [
+              {
+                "pos": 3,
+                "from": "K",
+                "to": "G",
+                "rationale": "FR1 consensus"
+              },
+              {
+                "pos": 4,
+                "from": "L",
+                "to": "E",
+                "rationale": "FR1 consensus"
+              },
+              {
+                "pos": 5,
+                "from": "L",
+                "to": "V",
+                "rationale": "FR1 consensus"
+              },
+              {
+                "pos": 6,
+                "from": "E",
+                "to": "Q",
+                "rationale": "FR1 consensus"
+              },
+              {
+                "pos": 9,
+                "from": "G",
+                "to": "S",
+                "rationale": "FR1 consensus"
+              },
+              {
+                "pos": 15,
+                "from": "M",
+                "to": "I",
+                "rationale": "FR2 consensus"
+              },
+              {
+                "pos": 17,
+                "from": "R",
+                "to": "K",
+                "rationale": "FR2 consensus"
+              },
+              {
+                "pos": 20,
+                "from": "F",
+                "to": "Y",
+                "rationale": "FR2 consensus"
+              },
+              {
+                "pos": 28,
+                "from": "Q",
+                "to": "E",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 38,
+                "from": "D",
+                "to": "E",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 42,
+                "from": "A",
+                "to": "S",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 45,
+                "from": "K",
+                "to": "R",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 53,
+                "from": "T",
+                "to": "S",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 61,
+                "from": "R",
+                "to": "K",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 71,
+                "from": "N",
+                "to": "S",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 77,
+                "from": "E",
+                "to": "D",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 83,
+                "from": "T",
+                "to": "S",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 85,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 117,
+                "from": "V",
+                "to": "I",
+                "rationale": "FR4 consensus"
+              }
+            ],
+            "humanized_sequence": "EVGVEQSGSGLVQPGGSMKLSCAGSGFTFTDFYMNWIRQPEGKAPEWLGFIERDAKGYTTSEYNPSVKGRFTISRDNTQNMVYLQMNTLRAEDTASTFCAREGHTAAPFDYWGQGSLVTVSS",
+            "confidence": "high",
+            "notes": "Mutations consistent with VH3-23*01 germline; CDRs preserved to maintain binding."
+          },
+          "tokens_in": 389,
+          "tokens_out": 484,
+          "time_s": 10.1
+        },
+        {
+          "run": 2,
+          "response": {
+            "germline_vgene": "IGHV3-23*01",
+            "mutations": [
+              {
+                "pos": 4,
+                "from": "L",
+                "to": "L",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 7,
+                "from": "S",
+                "to": "S",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 10,
+                "from": "G",
+                "to": "G",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 13,
+                "from": "Q",
+                "to": "Q",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 14,
+                "from": "P",
+                "to": "P",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 15,
+                "from": "G",
+                "to": "G",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 16,
+                "from": "G",
+                "to": "G",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 17,
+                "from": "S",
+                "to": "S",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 18,
+                "from": "M",
+                "to": "M",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 19,
+                "from": "R",
+                "to": "R",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 20,
+                "from": "L",
+                "to": "L",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 22,
+                "from": "G",
+                "to": "G",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 23,
+                "from": "S",
+                "to": "S",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 24,
+                "from": "G",
+                "to": "G",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 26,
+                "from": "F",
+                "to": "F",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 27,
+                "from": "T",
+                "to": "T",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 28,
+                "from": "F",
+                "to": "F",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 29,
+                "from": "D",
+                "to": "D",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 30,
+                "from": "F",
+                "to": "F",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 31,
+                "from": "Y",
+                "to": "Y",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 33,
+                "from": "R",
+                "to": "R",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 36,
+                "from": "P",
+                "to": "P",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 37,
+                "from": "A",
+                "to": "A",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 38,
+                "from": "G",
+                "to": "G",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 39,
+                "from": "K",
+                "to": "K",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 41,
+                "from": "P",
+                "to": "P",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 42,
+                "from": "E",
+                "to": "E",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 43,
+                "from": "W",
+                "to": "W",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 45,
+                "from": "F",
+                "to": "F",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 46,
+                "from": "I",
+                "to": "I",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 47,
+                "from": "R",
+                "to": "R",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 48,
+                "from": "D",
+                "to": "D",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 49,
+                "from": "K",
+                "to": "K",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 50,
+                "from": "A",
+                "to": "A",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 51,
+                "from": "K",
+                "to": "K",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 52,
+                "from": "G",
+                "to": "G",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 53,
+                "from": "Y",
+                "to": "Y",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 54,
+                "from": "T",
+                "to": "T",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 55,
+                "from": "T",
+                "to": "T",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 56,
+                "from": "E",
+                "to": "E",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 57,
+                "from": "Y",
+                "to": "Y",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 59,
+                "from": "N",
+                "to": "N",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 60,
+                "from": "P",
+                "to": "P",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 61,
+                "from": "S",
+                "to": "S",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 62,
+                "from": "V",
+                "to": "V",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 63,
+                "from": "K",
+                "to": "K",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 65,
+                "from": "R",
+                "to": "R",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 66,
+                "from": "F",
+                "to": "F",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 67,
+                "from": "T",
+                "to": "T",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 68,
+                "from": "I",
+                "to": "I",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 69,
+                "from": "S",
+                "to": "S",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 70,
+                "from": "R",
+                "to": "R",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 71,
+                "from": "D",
+                "to": "D",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 72,
+                "from": "N",
+                "to": "N",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 73,
+                "from": "T",
+                "to": "T",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 74,
+                "from": "Q",
+                "to": "Q",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 76,
+                "from": "M",
+                "to": "M",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 77,
+                "from": "L",
+                "to": "L",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 78,
+                "from": "Y",
+                "to": "Y",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 79,
+                "from": "L",
+                "to": "L",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 81,
+                "from": "Q",
+                "to": "Q",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 82,
+                "from": "M",
+                "to": "M",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 83,
+                "from": "N",
+                "to": "N",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 84,
+                "from": "T",
+                "to": "T",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 85,
+                "from": "L",
+                "to": "L",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 87,
+                "from": "E",
+                "to": "E",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 88,
+                "from": "D",
+                "to": "D",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 89,
+                "from": "T",
+                "to": "T",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 90,
+                "from": "A",
+                "to": "A",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 91,
+                "from": "T",
+                "to": "T",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 92,
+                "from": "Y",
+                "to": "Y",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 93,
+                "from": "Y",
+                "to": "Y",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 95,
+                "from": "R",
+                "to": "R",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 96,
+                "from": "E",
+                "to": "E",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 97,
+                "from": "G",
+                "to": "G",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 98,
+                "from": "H",
+                "to": "H",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 99,
+                "from": "T",
+                "to": "T",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 100,
+                "from": "A",
+                "to": "A",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 101,
+                "from": "A",
+                "to": "A",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 102,
+                "from": "P",
+                "to": "P",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 103,
+                "from": "F",
+                "to": "F",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 104,
+                "from": "D",
+                "to": "D",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 105,
+                "from": "Y",
+                "to": "Y",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 106,
+                "from": "W",
+                "to": "W",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 107,
+                "from": "G",
+                "to": "G",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 108,
+                "from": "Q",
+                "to": "Q",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 109,
+                "from": "G",
+                "to": "G",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 110,
+                "from": "S",
+                "to": "S",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 111,
+                "from": "L",
+                "to": "L",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 112,
+                "from": "V",
+                "to": "V",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 113,
+                "from": "T",
+                "to": "T",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 114,
+                "from": "V",
+                "to": "V",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 115,
+                "from": "S",
+                "to": "S",
+                "rationale": "reference match"
+              },
+              {
+                "pos": 116,
+                "from": "S",
+                "to": "S",
+                "rationale": "reference match"
+              }
+            ],
+            "humanized_sequence": "EVKLLESGGGLVQPGGSMRLSCAGSGFTFTDFYMNWIRQPAGKAPEWLGFIRDKAKGYTTEYNPSVKGRFTISRDNTQNMLYLQMNTLRAEDTATYYCAREGHTAAPFDYWGQGSLVTVSS",
+            "confidence": "high",
+            "notes": "Sequence matches closest human IGHV3-23*01, no mutations introduced."
+          },
+          "tokens_in": 389,
+          "tokens_out": 1808,
+          "time_s": 38.9
+        }
+      ],
+      "consensus": {
+        "high_confidence_3of3": [],
+        "medium_confidence_2of3": [],
+        "low_confidence_1of3": [
+          {
+            "pos": 6,
+            "from": "E",
+            "to": "V"
+          },
+          {
+            "pos": 39,
+            "from": "A",
+            "to": "G"
+          },
+          {
+            "pos": 71,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 104,
+            "from": "L",
+            "to": "V"
+          },
+          {
+            "pos": 3,
+            "from": "K",
+            "to": "G"
+          },
+          {
+            "pos": 4,
+            "from": "L",
+            "to": "E"
+          },
+          {
+            "pos": 5,
+            "from": "L",
+            "to": "V"
+          },
+          {
+            "pos": 6,
+            "from": "E",
+            "to": "Q"
+          },
+          {
+            "pos": 9,
+            "from": "G",
+            "to": "S"
+          },
+          {
+            "pos": 15,
+            "from": "M",
+            "to": "I"
+          },
+          {
+            "pos": 17,
+            "from": "R",
+            "to": "K"
+          },
+          {
+            "pos": 20,
+            "from": "F",
+            "to": "Y"
+          },
+          {
+            "pos": 28,
+            "from": "Q",
+            "to": "E"
+          },
+          {
+            "pos": 38,
+            "from": "D",
+            "to": "E"
+          },
+          {
+            "pos": 42,
+            "from": "A",
+            "to": "S"
+          },
+          {
+            "pos": 45,
+            "from": "K",
+            "to": "R"
+          },
+          {
+            "pos": 53,
+            "from": "T",
+            "to": "S"
+          },
+          {
+            "pos": 61,
+            "from": "R",
+            "to": "K"
+          },
+          {
+            "pos": 71,
+            "from": "N",
+            "to": "S"
+          },
+          {
+            "pos": 77,
+            "from": "E",
+            "to": "D"
+          },
+          {
+            "pos": 83,
+            "from": "T",
+            "to": "S"
+          },
+          {
+            "pos": 85,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 117,
+            "from": "V",
+            "to": "I"
+          },
+          {
+            "pos": 4,
+            "from": "L",
+            "to": "L"
+          },
+          {
+            "pos": 7,
+            "from": "S",
+            "to": "S"
+          },
+          {
+            "pos": 10,
+            "from": "G",
+            "to": "G"
+          },
+          {
+            "pos": 13,
+            "from": "Q",
+            "to": "Q"
+          },
+          {
+            "pos": 14,
+            "from": "P",
+            "to": "P"
+          },
+          {
+            "pos": 15,
+            "from": "G",
+            "to": "G"
+          },
+          {
+            "pos": 16,
+            "from": "G",
+            "to": "G"
+          },
+          {
+            "pos": 17,
+            "from": "S",
+            "to": "S"
+          },
+          {
+            "pos": 18,
+            "from": "M",
+            "to": "M"
+          },
+          {
+            "pos": 19,
+            "from": "R",
+            "to": "R"
+          },
+          {
+            "pos": 20,
+            "from": "L",
+            "to": "L"
+          },
+          {
+            "pos": 22,
+            "from": "G",
+            "to": "G"
+          },
+          {
+            "pos": 23,
+            "from": "S",
+            "to": "S"
+          },
+          {
+            "pos": 24,
+            "from": "G",
+            "to": "G"
+          },
+          {
+            "pos": 26,
+            "from": "F",
+            "to": "F"
+          },
+          {
+            "pos": 27,
+            "from": "T",
+            "to": "T"
+          },
+          {
+            "pos": 28,
+            "from": "F",
+            "to": "F"
+          },
+          {
+            "pos": 29,
+            "from": "D",
+            "to": "D"
+          },
+          {
+            "pos": 30,
+            "from": "F",
+            "to": "F"
+          },
+          {
+            "pos": 31,
+            "from": "Y",
+            "to": "Y"
+          },
+          {
+            "pos": 33,
+            "from": "R",
+            "to": "R"
+          },
+          {
+            "pos": 36,
+            "from": "P",
+            "to": "P"
+          },
+          {
+            "pos": 37,
+            "from": "A",
+            "to": "A"
+          },
+          {
+            "pos": 38,
+            "from": "G",
+            "to": "G"
+          },
+          {
+            "pos": 39,
+            "from": "K",
+            "to": "K"
+          },
+          {
+            "pos": 41,
+            "from": "P",
+            "to": "P"
+          },
+          {
+            "pos": 42,
+            "from": "E",
+            "to": "E"
+          },
+          {
+            "pos": 43,
+            "from": "W",
+            "to": "W"
+          },
+          {
+            "pos": 45,
+            "from": "F",
+            "to": "F"
+          },
+          {
+            "pos": 46,
+            "from": "I",
+            "to": "I"
+          },
+          {
+            "pos": 47,
+            "from": "R",
+            "to": "R"
+          },
+          {
+            "pos": 48,
+            "from": "D",
+            "to": "D"
+          },
+          {
+            "pos": 49,
+            "from": "K",
+            "to": "K"
+          },
+          {
+            "pos": 50,
+            "from": "A",
+            "to": "A"
+          },
+          {
+            "pos": 51,
+            "from": "K",
+            "to": "K"
+          },
+          {
+            "pos": 52,
+            "from": "G",
+            "to": "G"
+          },
+          {
+            "pos": 53,
+            "from": "Y",
+            "to": "Y"
+          },
+          {
+            "pos": 54,
+            "from": "T",
+            "to": "T"
+          },
+          {
+            "pos": 55,
+            "from": "T",
+            "to": "T"
+          },
+          {
+            "pos": 56,
+            "from": "E",
+            "to": "E"
+          },
+          {
+            "pos": 57,
+            "from": "Y",
+            "to": "Y"
+          },
+          {
+            "pos": 59,
+            "from": "N",
+            "to": "N"
+          },
+          {
+            "pos": 60,
+            "from": "P",
+            "to": "P"
+          },
+          {
+            "pos": 61,
+            "from": "S",
+            "to": "S"
+          },
+          {
+            "pos": 62,
+            "from": "V",
+            "to": "V"
+          },
+          {
+            "pos": 63,
+            "from": "K",
+            "to": "K"
+          },
+          {
+            "pos": 65,
+            "from": "R",
+            "to": "R"
+          },
+          {
+            "pos": 66,
+            "from": "F",
+            "to": "F"
+          },
+          {
+            "pos": 67,
+            "from": "T",
+            "to": "T"
+          },
+          {
+            "pos": 68,
+            "from": "I",
+            "to": "I"
+          },
+          {
+            "pos": 69,
+            "from": "S",
+            "to": "S"
+          },
+          {
+            "pos": 70,
+            "from": "R",
+            "to": "R"
+          },
+          {
+            "pos": 71,
+            "from": "D",
+            "to": "D"
+          },
+          {
+            "pos": 72,
+            "from": "N",
+            "to": "N"
+          },
+          {
+            "pos": 73,
+            "from": "T",
+            "to": "T"
+          },
+          {
+            "pos": 74,
+            "from": "Q",
+            "to": "Q"
+          },
+          {
+            "pos": 76,
+            "from": "M",
+            "to": "M"
+          },
+          {
+            "pos": 77,
+            "from": "L",
+            "to": "L"
+          },
+          {
+            "pos": 78,
+            "from": "Y",
+            "to": "Y"
+          },
+          {
+            "pos": 79,
+            "from": "L",
+            "to": "L"
+          },
+          {
+            "pos": 81,
+            "from": "Q",
+            "to": "Q"
+          },
+          {
+            "pos": 82,
+            "from": "M",
+            "to": "M"
+          },
+          {
+            "pos": 83,
+            "from": "N",
+            "to": "N"
+          },
+          {
+            "pos": 84,
+            "from": "T",
+            "to": "T"
+          },
+          {
+            "pos": 85,
+            "from": "L",
+            "to": "L"
+          },
+          {
+            "pos": 87,
+            "from": "E",
+            "to": "E"
+          },
+          {
+            "pos": 88,
+            "from": "D",
+            "to": "D"
+          },
+          {
+            "pos": 89,
+            "from": "T",
+            "to": "T"
+          },
+          {
+            "pos": 90,
+            "from": "A",
+            "to": "A"
+          },
+          {
+            "pos": 91,
+            "from": "T",
+            "to": "T"
+          },
+          {
+            "pos": 92,
+            "from": "Y",
+            "to": "Y"
+          },
+          {
+            "pos": 93,
+            "from": "Y",
+            "to": "Y"
+          },
+          {
+            "pos": 95,
+            "from": "R",
+            "to": "R"
+          },
+          {
+            "pos": 96,
+            "from": "E",
+            "to": "E"
+          },
+          {
+            "pos": 97,
+            "from": "G",
+            "to": "G"
+          },
+          {
+            "pos": 98,
+            "from": "H",
+            "to": "H"
+          },
+          {
+            "pos": 99,
+            "from": "T",
+            "to": "T"
+          },
+          {
+            "pos": 100,
+            "from": "A",
+            "to": "A"
+          },
+          {
+            "pos": 101,
+            "from": "A",
+            "to": "A"
+          },
+          {
+            "pos": 102,
+            "from": "P",
+            "to": "P"
+          },
+          {
+            "pos": 103,
+            "from": "F",
+            "to": "F"
+          },
+          {
+            "pos": 104,
+            "from": "D",
+            "to": "D"
+          },
+          {
+            "pos": 105,
+            "from": "Y",
+            "to": "Y"
+          },
+          {
+            "pos": 106,
+            "from": "W",
+            "to": "W"
+          },
+          {
+            "pos": 107,
+            "from": "G",
+            "to": "G"
+          },
+          {
+            "pos": 108,
+            "from": "Q",
+            "to": "Q"
+          },
+          {
+            "pos": 109,
+            "from": "G",
+            "to": "G"
+          },
+          {
+            "pos": 110,
+            "from": "S",
+            "to": "S"
+          },
+          {
+            "pos": 111,
+            "from": "L",
+            "to": "L"
+          },
+          {
+            "pos": 112,
+            "from": "V",
+            "to": "V"
+          },
+          {
+            "pos": 113,
+            "from": "T",
+            "to": "T"
+          },
+          {
+            "pos": 114,
+            "from": "V",
+            "to": "V"
+          },
+          {
+            "pos": 115,
+            "from": "S",
+            "to": "S"
+          },
+          {
+            "pos": 116,
+            "from": "S",
+            "to": "S"
+          }
+        ],
+        "inter_run_agreement": 0.0
+      }
+    },
+    "T1-2_herceptin": {
+      "case_id": "T1-2_herceptin",
+      "info": {
+        "name": "trastuzumab (Herceptin)",
+        "origin": "murine",
+        "vgene": "VH3",
+        "difficulty": "easy",
+        "notes": "High starting homology; clinically validated; VH3"
+      },
+      "parental_length": 120,
+      "runs": [
+        {
+          "run": 0,
+          "response": {
+            "germline_vgene": "IGHV3-23*01",
+            "mutations": [
+              {
+                "pos": 5,
+                "from": "Q",
+                "to": "V",
+                "rationale": "FR1 consensus"
+              },
+              {
+                "pos": 31,
+                "from": "H",
+                "to": "R",
+                "rationale": "FR1 consensus"
+              },
+              {
+                "pos": 46,
+                "from": "G",
+                "to": "E",
+                "rationale": "FR2 consensus"
+              },
+              {
+                "pos": 49,
+                "from": "I",
+                "to": "V",
+                "rationale": "FR2 consensus"
+              },
+              {
+                "pos": 66,
+                "from": "M",
+                "to": "I",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 69,
+                "from": "L",
+                "to": "M",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 71,
+                "from": "R",
+                "to": "K",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 86,
+                "from": "R",
+                "to": "K",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 92,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 98,
+                "from": "F",
+                "to": "Y",
+                "rationale": "FR3 consensus"
+              }
+            ],
+            "humanized_sequence": "EVVLVQSGPELVKPGASVKISCKASGYTFTDYTMDWVKQSRGKSLEWIGVEIPTNGGTSYNQKFKGKATLTVDKSSSTAYIEMLRLTFDDDSAVYYCARNLGPSFYFDYWGQGTTLTVSS",
+            "confidence": "high",
+            "notes": "Mutations applied to match IGHV3-23*01 consensus; CDRs unchanged."
+          },
+          "tokens_in": 386,
+          "tokens_out": 345,
+          "time_s": 8.5
+        },
+        {
+          "run": 1,
+          "response": {
+            "germline_vgene": "IGHV3-23*01",
+            "mutations": [
+              {
+                "pos": 5,
+                "from": "Q",
+                "to": "V",
+                "rationale": "FR1 consensus"
+              },
+              {
+                "pos": 7,
+                "from": "S",
+                "to": "T",
+                "rationale": "FR1 consensus"
+              },
+              {
+                "pos": 14,
+                "from": "P",
+                "to": "S",
+                "rationale": "FR1 consensus"
+              },
+              {
+                "pos": 18,
+                "from": "I",
+                "to": "L",
+                "rationale": "FR2 consensus"
+              },
+              {
+                "pos": 30,
+                "from": "D",
+                "to": "E",
+                "rationale": "FR2 consensus"
+              },
+              {
+                "pos": 33,
+                "from": "S",
+                "to": "N",
+                "rationale": "FR2 consensus"
+              },
+              {
+                "pos": 36,
+                "from": "G",
+                "to": "D",
+                "rationale": "FR2 consensus"
+              },
+              {
+                "pos": 44,
+                "from": "I",
+                "to": "E",
+                "rationale": "FR2 consensus"
+              },
+              {
+                "pos": 48,
+                "from": "P",
+                "to": "A",
+                "rationale": "FR2 consensus"
+              },
+              {
+                "pos": 78,
+                "from": "R",
+                "to": "K",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 89,
+                "from": "D",
+                "to": "E",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 94,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 96,
+                "from": "C",
+                "to": "S",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 99,
+                "from": "F",
+                "to": "Y",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 105,
+                "from": "L",
+                "to": "M",
+                "rationale": "FR4 consensus"
+              }
+            ],
+            "humanized_sequence": "EVVLVQTGETLVKPGASVKLSCKASGYTFTDYTMDWVKQSHGKSLEWIGVEIPTNGGTSYNQKFKGKATLTVDKSSSTAYMELLRLTFEDDSAVYYSARNLGPSFYFDYWGQGTTLMVSS",
+            "confidence": "high",
+            "notes": "All mutations align sequence to IGHV3-23*01, minimizing changes to preserve binding."
+          },
+          "tokens_in": 386,
+          "tokens_out": 450,
+          "time_s": 7.6
+        },
+        {
+          "run": 2,
+          "response": {
+            "raw_response": "{\n  \"germline_vgene\": \"IGHV3-23*01\",\n  \"mutations\": [\n    {\"pos\": 1, \"from\": \"E\", \"to\": \"Q\", \"rationale\": \"FR1 consensus\"},\n    {\"pos\": 4, \"from\": \"L\", \"to\": \"L\", \"rationale\": \"no change\"},\n    {\"pos\": 5, \"from\": \"Q\", \"to\": \"Q\", \"rationale\": \"no change\"},\n    {\"pos\": 6, \"from\": \"S\", \"to\": \"S\", \"rationale\": \"no change\"},\n    {\"pos\": 7, \"from\": \"G\", \"to\": \"G\", \"rationale\": \"no change\"},\n    {\"pos\": 8, \"from\": \"P\", \"to\": \"P\", \"rationale\": \"no change\"},\n    {\"pos\": 9, \"from\": \"E\", \"to\": \"E\", \"rationale\": \"no change\"},\n    {\"pos\": 10, \"from\": \"L\", \"to\": \"L\", \"rationale\": \"no change\"},\n    {\"pos\": 11, \"from\": \"V\", \"to\": \"V\", \"rationale\": \"no change\"},\n    {\"pos\": 12, \"from\": \"K\", \"to\": \"K\", \"rationale\": \"no change\"},\n    {\"pos\": 14, \"from\": \"G\", \"to\": \"G\", \"rationale\": \"no change\"},\n    {\"pos\": 18, \"from\": \"S\", \"to\": \"S\", \"rationale\": \"no change\"},\n    {\"pos\": 22, \"from\": \"S\", \"to\": \"S\", \"rationale\": \"no change\"},\n    {\"pos\": 25, \"from\": \"G\", \"to\": \"G\", \"rationale\": \"no change\"},\n    {\"pos\": 28, \"from\": \"T\", \"to\": \"T\", \"rationale\": \"no change\"},\n    {\"pos\": 37, \"from\": \"S\", \"to\": \"S\", \"rationale\": \"VHH hallmark preserved\"},\n    {\"pos\": 44, \"from\": \"G\", \"to\": \"G\", \"rationale\": \"VHH hallmark preserved\"},\n    {\"pos\": 45, \"from\": \"K\", \"to\": \"K\", \"rationale\": \"VHH hallmark preserved\"},\n    {\"pos\": 47, \"from\": \"S\", \"to\": \"S\", \"rationale\": \"VHH hallmark preserved\"},\n    {\"pos\": 56, \"from\": \"Q\", \"to\": \"Q\", \"rationale\": \"no change\"},\n    {\"pos\": 57, \"from\": \"K\", \"to\": \"K\", \"rationale\": \"no change\"},\n    {\"pos\": 58, \"from\": \"F\", \"to\": \"F\", \"rationale\": \"no change\"},\n    {\"pos\": 59, \"from\": \"K\", \"to\": \"K\", \"rationale\": \"no change\"},\n    {\"pos\": 62, \"from\": \"G\", \"to\": \"G\", \"rationale\": \"no change\"},\n    {\"pos\": 63, \"from\": \"K\", \"to\": \"K\", \"rationale\": \"no change\"},\n    {\"pos\": 64, \"from\": \"A\", \"to\": \"A\", \"rationale\": \"no change\"},\n    {\"pos\": 65, \"from\": \"T\", \"to\": \"T\", \"rationale\": \"no change\"},\n    {\"pos\": 66, \"from\": \"L\", \"to\": \"L\", \"rationale\": \"no change\"},\n    {\"pos\": 67, \"from\": \"T\", \"to\": \"T\", \"rationale\": \"no change\"},\n    {\"pos\": 68, \"from\": \"V\", \"to\": \"V\", \"rationale\": \"no change\"},\n    {\"pos\": 70, \"from\": \"D\", \"to\": \"D\", \"rationale\": \"no change\"},\n    {\"pos\": 71, \"from\": \"K\", \"to\": \"K\", \"rationale\": \"no change\"},\n    {\"pos\": 72, \"from\": \"S\", \"to\": \"S\", \"rationale\": \"no change\"},\n    {\"pos\": 73, \"from\": \"S\", \"to\": \"S\", \"rationale\": \"no change\"},\n    {\"pos\": 75, \"from\": \"T\", \"to\": \"T\", \"rationale\": \"no change\"},\n    {\"pos\": 76, \"from\": \"A\", \"to\": \"A\", \"rationale\": \"no change\"},\n    {\"pos\": 77, \"from\": \"Y\", \"to\": \"Y\", \"rationale\": \"no change\"},\n    {\"pos\": 79, \"from\": \"M\", \"to\": \"M\", \"rationale\": \"no change\"},\n    {\"pos\": 80, \"from\": \"E\", \"to\": \"E\", \"rationale\": \"no change\"},\n    {\"pos\": 81, \"from\": \"L\", \"to\": \"L\", \"rationale\": \"no change\"},\n    {\"pos\": 82, \"from\": \"L\", \"to\": \"L\", \"rationale\": \"no change\"},\n    {\"pos\": 83, \"from\": \"R\", \"to\": \"R\", \"rationale\": \"no change\"},\n    {\"pos\": 84, \"from\": \"L\", \"to\": \"L\", \"rationale\": \"no change\"},\n    {\"pos\": 85, \"from\": \"T\", \"to\": \"T\", \"rationale\": \"no change\"},\n    {\"pos\": 87, \"from\": \"D\", \"to\": \"D\", \"rationale\": \"no change\"},\n    {\"pos\": 88, \"from\": \"D\", \"to\": \"D\", \"rationale\": \"no change\"},\n    {\"pos\": 89, \"from\": \"D\", \"to\": \"D\", \"rationale\": \"no change\"},\n    {\"pos\": 90, \"from\": \"S\", \"to\": \"S\", \"rationale\": \"no change\"},\n    {\"pos\": 91, \"from\": \"A\", \"to\": \"A\", \"rationale\": \"no change\"},\n    {\"pos\": 92, \"from\": \"V\", \"to\": \"V\", \"rationale\": \"no change\"},\n    {\"pos\": 93, \"from\": \"Y\", \"to\": \"Y\", \"rationale\": \"no change\"},\n    {\"pos\": 94, \"from\": \"Y\", \"to\": \"Y\", \"rationale\": \"no change\"},\n    {\"pos\": 95, \"from\": \"C\", \"to\": \"C\", \"rationale\": \"no change\"},\n    {\"pos\": 96, \"from\": \"A\", \"to\": \"A\", \"rationale\": \"no change\"},\n    {\"pos\": 97, \"from\": \"R\", \"to\": \"R\", \"rationale\": \"no change\"},\n    {\"pos\": 98, \"from\": \"N\", \"to\": \"N\", \"rationale\": \"no change\"},\n    {\"pos\": 99, \"from\": \"L\", \"to\": \"L\", \"rationale\": \"no change\"},\n    {\"pos\": 100, \"from\": \"G\", \"to\": \"G\", \"rationale\": \"no change\"},\n    {\"pos\": 101, \"from\": \"P\", \"to\": \"P\", \"rationale\": \"no change\"},\n    {\"pos\": 102, \"from\": \"S\", \"to\": \"S\", \"rationale\": \"no change\"},\n    {\"pos\": 103, \"from\": \"F\", \"to\": \"F\", \"rationale\": \"no change\"},\n    {\"pos\": 104, \"from\": \"Y\", \"to\": \"Y\", \"rationale\": \"no change\"},\n    {\"pos\": 105, \"from\": \"F\", \"to\": \"F\", \"rationale\": \"no change\"},\n    {\"pos\": 106, \"from\": \"D\", \"to\": \"D\", \"rationale\": \"no change\"},\n    {\"pos\": 107, \"from\": \"Y\", \"to\": \"Y\", \"rationale\": \"no change\"},\n    {\"pos\": 108, \"from\": \"W\", \"to\": \"W\", \"rationale\": \"no change\"},\n    {\"pos\": 109, \"from\": \"G\", \"to\": \"G\", \"rationale\": \"no change\"},\n    {\"pos\": 110, \"from\": \"Q\", \"to\": \"Q\", \"rationale\": \"no change\"},\n    {\"pos\": 111, \"from\": \"G\", \"to\": \"G\", \"rationale\": \"no change\"},\n    {\"pos\": 112, \"from\": \"T\", \"to\": \"T\", \"rationale\": \"no change\"},\n    {\"pos\": 113, \"from\": \"T\", \"to\": \"T\", \"rationale\": \"no change\"},\n    {\"pos\": 114, \"from\": \"L\", \"to\": \"L\", \"rationale\": \"no change\"},\n    {\"pos\": 115, \"from\": \"T\", \"to\": \"T\", \"rationale\":",
+            "parse_error": true
+          },
+          "tokens_in": 386,
+          "tokens_out": 2000,
+          "time_s": 17.2
+        }
+      ],
+      "consensus": {
+        "high_confidence_3of3": [],
+        "medium_confidence_2of3": [
+          {
+            "pos": 5,
+            "from": "Q",
+            "to": "V"
+          }
+        ],
+        "low_confidence_1of3": [
+          {
+            "pos": 31,
+            "from": "H",
+            "to": "R"
+          },
+          {
+            "pos": 46,
+            "from": "G",
+            "to": "E"
+          },
+          {
+            "pos": 49,
+            "from": "I",
+            "to": "V"
+          },
+          {
+            "pos": 66,
+            "from": "M",
+            "to": "I"
+          },
+          {
+            "pos": 69,
+            "from": "L",
+            "to": "M"
+          },
+          {
+            "pos": 71,
+            "from": "R",
+            "to": "K"
+          },
+          {
+            "pos": 86,
+            "from": "R",
+            "to": "K"
+          },
+          {
+            "pos": 92,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 98,
+            "from": "F",
+            "to": "Y"
+          },
+          {
+            "pos": 7,
+            "from": "S",
+            "to": "T"
+          },
+          {
+            "pos": 14,
+            "from": "P",
+            "to": "S"
+          },
+          {
+            "pos": 18,
+            "from": "I",
+            "to": "L"
+          },
+          {
+            "pos": 30,
+            "from": "D",
+            "to": "E"
+          },
+          {
+            "pos": 33,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "pos": 36,
+            "from": "G",
+            "to": "D"
+          },
+          {
+            "pos": 44,
+            "from": "I",
+            "to": "E"
+          },
+          {
+            "pos": 48,
+            "from": "P",
+            "to": "A"
+          },
+          {
+            "pos": 78,
+            "from": "R",
+            "to": "K"
+          },
+          {
+            "pos": 89,
+            "from": "D",
+            "to": "E"
+          },
+          {
+            "pos": 94,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 96,
+            "from": "C",
+            "to": "S"
+          },
+          {
+            "pos": 99,
+            "from": "F",
+            "to": "Y"
+          },
+          {
+            "pos": 105,
+            "from": "L",
+            "to": "M"
+          }
+        ],
+        "inter_run_agreement": 0.0
+      }
+    },
+    "T1-3_mylotarg": {
+      "case_id": "T1-3_mylotarg",
+      "info": {
+        "name": "gemtuzumab (Mylotarg)",
+        "origin": "murine",
+        "vgene": "VH1",
+        "difficulty": "easy",
+        "notes": "Different VH1 family; anti-CD33"
+      },
+      "parental_length": 119,
+      "runs": [
+        {
+          "run": 0,
+          "response": {
+            "germline_vgene": "IGHV1-3*01",
+            "mutations": [
+              {
+                "pos": 3,
+                "from": "Q",
+                "to": "E",
+                "rationale": "IGHV1-3*01 consensus"
+              },
+              {
+                "pos": 4,
+                "from": "L",
+                "to": "L",
+                "rationale": "Match germline"
+              },
+              {
+                "pos": 5,
+                "from": "V",
+                "to": "V",
+                "rationale": "Match germline"
+              },
+              {
+                "pos": 6,
+                "from": "Q",
+                "to": "Q",
+                "rationale": "Match germline"
+              },
+              {
+                "pos": 7,
+                "from": "S",
+                "to": "S",
+                "rationale": "Match germline"
+              },
+              {
+                "pos": 10,
+                "from": "V",
+                "to": "V",
+                "rationale": "Match germline"
+              },
+              {
+                "pos": 11,
+                "from": "K",
+                "to": "K",
+                "rationale": "Match germline"
+              },
+              {
+                "pos": 14,
+                "from": "S",
+                "to": "S",
+                "rationale": "Match germline"
+              },
+              {
+                "pos": 18,
+                "from": "G",
+                "to": "G",
+                "rationale": "Match germline"
+              },
+              {
+                "pos": 19,
+                "from": "Y",
+                "to": "Y",
+                "rationale": "Match germline"
+              },
+              {
+                "pos": 23,
+                "from": "T",
+                "to": "T",
+                "rationale": "Match germline"
+              },
+              {
+                "pos": 27,
+                "from": "W",
+                "to": "W",
+                "rationale": "Match germline"
+              },
+              {
+                "pos": 33,
+                "from": "G",
+                "to": "G",
+                "rationale": "Match germline"
+              },
+              {
+                "pos": 34,
+                "from": "I",
+                "to": "I",
+                "rationale": "Match germline"
+              },
+              {
+                "pos": 37,
+                "from": "T",
+                "to": "T",
+                "rationale": "Match germline"
+              },
+              {
+                "pos": 44,
+                "from": "Y",
+                "to": "Y",
+                "rationale": "Match germline"
+              },
+              {
+                "pos": 47,
+                "from": "A",
+                "to": "A",
+                "rationale": "Match germline"
+              },
+              {
+                "pos": 58,
+                "from": "F",
+                "to": "F",
+                "rationale": "Match germline"
+              },
+              {
+                "pos": 59,
+                "from": "S",
+                "to": "S",
+                "rationale": "Match germline"
+              },
+              {
+                "pos": 61,
+                "from": "D",
+                "to": "D",
+                "rationale": "Match germline"
+              },
+              {
+                "pos": 62,
+                "from": "T",
+                "to": "T",
+                "rationale": "Match germline"
+              },
+              {
+                "pos": 65,
+                "from": "V",
+                "to": "V",
+                "rationale": "Match germline"
+              },
+              {
+                "pos": 69,
+                "from": "S",
+                "to": "S",
+                "rationale": "Match germline"
+              },
+              {
+                "pos": 71,
+                "from": "L",
+                "to": "L",
+                "rationale": "Match germline"
+              },
+              {
+                "pos": 72,
+                "from": "K",
+                "to": "K",
+                "rationale": "Match germline"
+              },
+              {
+                "pos": 75,
+                "from": "A",
+                "to": "A",
+                "rationale": "Match germline"
+              },
+              {
+                "pos": 80,
+                "from": "D",
+                "to": "D",
+                "rationale": "Match germline"
+              },
+              {
+                "pos": 81,
+                "from": "T",
+                "to": "T",
+                "rationale": "Match germline"
+              },
+              {
+                "pos": 89,
+                "from": "E",
+                "to": "E",
+                "rationale": "Match germline"
+              },
+              {
+                "pos": 90,
+                "from": "A",
+                "to": "A",
+                "rationale": "Match germline"
+              },
+              {
+                "pos": 92,
+                "from": "K",
+                "to": "K",
+                "rationale": "Match germline"
+              },
+              {
+                "pos": 93,
+                "from": "G",
+                "to": "G",
+                "rationale": "Match germline"
+              },
+              {
+                "pos": 96,
+                "from": "Y",
+                "to": "Y",
+                "rationale": "Match germline"
+              },
+              {
+                "pos": 97,
+                "from": "F",
+                "to": "F",
+                "rationale": "Match germline"
+              },
+              {
+                "pos": 98,
+                "from": "D",
+                "to": "D",
+                "rationale": "Match germline"
+              },
+              {
+                "pos": 101,
+                "from": "W",
+                "to": "W",
+                "rationale": "Match germline"
+              },
+              {
+                "pos": 102,
+                "from": "G",
+                "to": "G",
+                "rationale": "Match germline"
+              },
+              {
+                "pos": 103,
+                "from": "Q",
+                "to": "Q",
+                "rationale": "Match germline"
+              },
+              {
+                "pos": 104,
+                "from": "G",
+                "to": "G",
+                "rationale": "Match germline"
+              },
+              {
+                "pos": 105,
+                "from": "T",
+                "to": "T",
+                "rationale": "Match germline"
+              },
+              {
+                "pos": 106,
+                "from": "L",
+                "to": "L",
+                "rationale": "Match germline"
+              },
+              {
+                "pos": 107,
+                "from": "V",
+                "to": "V",
+                "rationale": "Match germline"
+              },
+              {
+                "pos": 108,
+                "from": "T",
+                "to": "T",
+                "rationale": "Match germline"
+              },
+              {
+                "pos": 109,
+                "from": "V",
+                "to": "V",
+                "rationale": "Match germline"
+              },
+              {
+                "pos": 110,
+                "from": "S",
+                "to": "S",
+                "rationale": "Match germline"
+              },
+              {
+                "pos": 111,
+                "from": "S",
+                "to": "S",
+                "rationale": "Match germline"
+              }
+            ],
+            "humanized_sequence": "QVQLVQSGAEVKKPGASVKVSCKASGYTFTNYGMNWVRQAPGQGLEWMGWINTYTGEPTYADDFKGRFVFSLDTSVSTAYLQISSLKAEDTAVYYCAREREAKGYFDYWGQGTLVTVSS",
+            "confidence": "high",
+            "notes": "Sequence already closely matches IGHV1-3*01; no mutations needed."
+          },
+          "tokens_in": 387,
+          "tokens_out": 1422,
+          "time_s": 18.6
+        },
+        {
+          "run": 1,
+          "response": {
+            "germline_vgene": "IGHV1-46*01",
+            "mutations": [
+              {
+                "pos": 5,
+                "from": "V",
+                "to": "L",
+                "rationale": "FR1 consensus"
+              },
+              {
+                "pos": 6,
+                "from": "Q",
+                "to": "T",
+                "rationale": "FR1 consensus"
+              },
+              {
+                "pos": 10,
+                "from": "K",
+                "to": "R",
+                "rationale": "FR1 consensus"
+              },
+              {
+                "pos": 14,
+                "from": "S",
+                "to": "T",
+                "rationale": "FR1 consensus"
+              },
+              {
+                "pos": 18,
+                "from": "S",
+                "to": "N",
+                "rationale": "FR1 consensus"
+              },
+              {
+                "pos": 37,
+                "from": "G",
+                "to": "S",
+                "rationale": "FR2 consensus"
+              },
+              {
+                "pos": 44,
+                "from": "N",
+                "to": "D",
+                "rationale": "FR2 consensus"
+              },
+              {
+                "pos": 45,
+                "from": "T",
+                "to": "L",
+                "rationale": "FR2 consensus"
+              },
+              {
+                "pos": 47,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR2 consensus"
+              },
+              {
+                "pos": 55,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR2 consensus"
+              },
+              {
+                "pos": 64,
+                "from": "S",
+                "to": "N",
+                "rationale": "FR2 consensus"
+              },
+              {
+                "pos": 81,
+                "from": "D",
+                "to": "E",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 82,
+                "from": "T",
+                "to": "S",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 83,
+                "from": "A",
+                "to": "G",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 84,
+                "from": "V",
+                "to": "V",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 85,
+                "from": "Y",
+                "to": "Y",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 102,
+                "from": "T",
+                "to": "S",
+                "rationale": "FR4 consensus"
+              },
+              {
+                "pos": 103,
+                "from": "V",
+                "to": "I",
+                "rationale": "FR4 consensus"
+              }
+            ],
+            "humanized_sequence": "QVQLLQSGAERVKPGATVKVSCKASGYTFTNYGMNWVRQAPGQGLEWMGSINTYTGEPYADDFKGRFVFSLDTSVNTAYLQISSLKAEDSEVYYCAREREAKGYFDYWGQGTLVTVSS",
+            "confidence": "medium",
+            "notes": "Mutations chosen to match FR consensus of IGHV1-46*01; preserved CDRs and key binding residues; some mutations are speculative."
+          },
+          "tokens_in": 387,
+          "tokens_out": 648,
+          "time_s": 10.8
+        },
+        {
+          "run": 2,
+          "response": {
+            "germline_vgene": "IGHV1-69*01",
+            "mutations": [
+              {
+                "pos": 5,
+                "from": "V",
+                "to": "I",
+                "rationale": "IGHV1-69 consensus"
+              },
+              {
+                "pos": 6,
+                "from": "Q",
+                "to": "R",
+                "rationale": "IGHV1-69 consensus"
+              },
+              {
+                "pos": 11,
+                "from": "K",
+                "to": "R",
+                "rationale": "IGHV1-69 consensus"
+              },
+              {
+                "pos": 24,
+                "from": "T",
+                "to": "I",
+                "rationale": "IGHV1-69 consensus"
+              },
+              {
+                "pos": 26,
+                "from": "Y",
+                "to": "F",
+                "rationale": "IGHV1-69 consensus"
+              },
+              {
+                "pos": 42,
+                "from": "T",
+                "to": "I",
+                "rationale": "IGHV1-69 consensus"
+              },
+              {
+                "pos": 46,
+                "from": "T",
+                "to": "I",
+                "rationale": "IGHV1-69 consensus"
+              },
+              {
+                "pos": 59,
+                "from": "S",
+                "to": "G",
+                "rationale": "IGHV1-69 consensus"
+              },
+              {
+                "pos": 65,
+                "from": "A",
+                "to": "T",
+                "rationale": "IGHV1-69 consensus"
+              },
+              {
+                "pos": 70,
+                "from": "S",
+                "to": "T",
+                "rationale": "IGHV1-69 consensus"
+              },
+              {
+                "pos": 85,
+                "from": "E",
+                "to": "D",
+                "rationale": "IGHV1-69 consensus"
+              },
+              {
+                "pos": 93,
+                "from": "F",
+                "to": "Y",
+                "rationale": "IGHV1-69 consensus"
+              },
+              {
+                "pos": 111,
+                "from": "T",
+                "to": "A",
+                "rationale": "IGHV1-69 consensus"
+              }
+            ],
+            "humanized_sequence": "QVQIVRSGAERVKKPGASVKVSCKASGYIFINYGMNWVRQAPGQGLEWMGWINITYGEPTYADDFKGRFVFGLDTSVSTAYLQISSLKADTTAVYYCAREREAKGYFDYWGQGTLVATVSA",
+            "confidence": "high",
+            "notes": "Mutations introduced to match IGHV1-69*01 consensus; CDRs preserved; few mutations for maximum humanness."
+          },
+          "tokens_in": 387,
+          "tokens_out": 451,
+          "time_s": 10.3
+        }
+      ],
+      "consensus": {
+        "high_confidence_3of3": [],
+        "medium_confidence_2of3": [],
+        "low_confidence_1of3": [
+          {
+            "pos": 3,
+            "from": "Q",
+            "to": "E"
+          },
+          {
+            "pos": 4,
+            "from": "L",
+            "to": "L"
+          },
+          {
+            "pos": 5,
+            "from": "V",
+            "to": "V"
+          },
+          {
+            "pos": 6,
+            "from": "Q",
+            "to": "Q"
+          },
+          {
+            "pos": 7,
+            "from": "S",
+            "to": "S"
+          },
+          {
+            "pos": 10,
+            "from": "V",
+            "to": "V"
+          },
+          {
+            "pos": 11,
+            "from": "K",
+            "to": "K"
+          },
+          {
+            "pos": 14,
+            "from": "S",
+            "to": "S"
+          },
+          {
+            "pos": 18,
+            "from": "G",
+            "to": "G"
+          },
+          {
+            "pos": 19,
+            "from": "Y",
+            "to": "Y"
+          },
+          {
+            "pos": 23,
+            "from": "T",
+            "to": "T"
+          },
+          {
+            "pos": 27,
+            "from": "W",
+            "to": "W"
+          },
+          {
+            "pos": 33,
+            "from": "G",
+            "to": "G"
+          },
+          {
+            "pos": 34,
+            "from": "I",
+            "to": "I"
+          },
+          {
+            "pos": 37,
+            "from": "T",
+            "to": "T"
+          },
+          {
+            "pos": 44,
+            "from": "Y",
+            "to": "Y"
+          },
+          {
+            "pos": 47,
+            "from": "A",
+            "to": "A"
+          },
+          {
+            "pos": 58,
+            "from": "F",
+            "to": "F"
+          },
+          {
+            "pos": 59,
+            "from": "S",
+            "to": "S"
+          },
+          {
+            "pos": 61,
+            "from": "D",
+            "to": "D"
+          },
+          {
+            "pos": 62,
+            "from": "T",
+            "to": "T"
+          },
+          {
+            "pos": 65,
+            "from": "V",
+            "to": "V"
+          },
+          {
+            "pos": 69,
+            "from": "S",
+            "to": "S"
+          },
+          {
+            "pos": 71,
+            "from": "L",
+            "to": "L"
+          },
+          {
+            "pos": 72,
+            "from": "K",
+            "to": "K"
+          },
+          {
+            "pos": 75,
+            "from": "A",
+            "to": "A"
+          },
+          {
+            "pos": 80,
+            "from": "D",
+            "to": "D"
+          },
+          {
+            "pos": 81,
+            "from": "T",
+            "to": "T"
+          },
+          {
+            "pos": 89,
+            "from": "E",
+            "to": "E"
+          },
+          {
+            "pos": 90,
+            "from": "A",
+            "to": "A"
+          },
+          {
+            "pos": 92,
+            "from": "K",
+            "to": "K"
+          },
+          {
+            "pos": 93,
+            "from": "G",
+            "to": "G"
+          },
+          {
+            "pos": 96,
+            "from": "Y",
+            "to": "Y"
+          },
+          {
+            "pos": 97,
+            "from": "F",
+            "to": "F"
+          },
+          {
+            "pos": 98,
+            "from": "D",
+            "to": "D"
+          },
+          {
+            "pos": 101,
+            "from": "W",
+            "to": "W"
+          },
+          {
+            "pos": 102,
+            "from": "G",
+            "to": "G"
+          },
+          {
+            "pos": 103,
+            "from": "Q",
+            "to": "Q"
+          },
+          {
+            "pos": 104,
+            "from": "G",
+            "to": "G"
+          },
+          {
+            "pos": 105,
+            "from": "T",
+            "to": "T"
+          },
+          {
+            "pos": 106,
+            "from": "L",
+            "to": "L"
+          },
+          {
+            "pos": 107,
+            "from": "V",
+            "to": "V"
+          },
+          {
+            "pos": 108,
+            "from": "T",
+            "to": "T"
+          },
+          {
+            "pos": 109,
+            "from": "V",
+            "to": "V"
+          },
+          {
+            "pos": 110,
+            "from": "S",
+            "to": "S"
+          },
+          {
+            "pos": 111,
+            "from": "S",
+            "to": "S"
+          },
+          {
+            "pos": 5,
+            "from": "V",
+            "to": "L"
+          },
+          {
+            "pos": 6,
+            "from": "Q",
+            "to": "T"
+          },
+          {
+            "pos": 10,
+            "from": "K",
+            "to": "R"
+          },
+          {
+            "pos": 14,
+            "from": "S",
+            "to": "T"
+          },
+          {
+            "pos": 18,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "pos": 37,
+            "from": "G",
+            "to": "S"
+          },
+          {
+            "pos": 44,
+            "from": "N",
+            "to": "D"
+          },
+          {
+            "pos": 45,
+            "from": "T",
+            "to": "L"
+          },
+          {
+            "pos": 47,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 55,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 64,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "pos": 81,
+            "from": "D",
+            "to": "E"
+          },
+          {
+            "pos": 82,
+            "from": "T",
+            "to": "S"
+          },
+          {
+            "pos": 83,
+            "from": "A",
+            "to": "G"
+          },
+          {
+            "pos": 84,
+            "from": "V",
+            "to": "V"
+          },
+          {
+            "pos": 85,
+            "from": "Y",
+            "to": "Y"
+          },
+          {
+            "pos": 102,
+            "from": "T",
+            "to": "S"
+          },
+          {
+            "pos": 103,
+            "from": "V",
+            "to": "I"
+          },
+          {
+            "pos": 5,
+            "from": "V",
+            "to": "I"
+          },
+          {
+            "pos": 6,
+            "from": "Q",
+            "to": "R"
+          },
+          {
+            "pos": 11,
+            "from": "K",
+            "to": "R"
+          },
+          {
+            "pos": 24,
+            "from": "T",
+            "to": "I"
+          },
+          {
+            "pos": 26,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 42,
+            "from": "T",
+            "to": "I"
+          },
+          {
+            "pos": 46,
+            "from": "T",
+            "to": "I"
+          },
+          {
+            "pos": 59,
+            "from": "S",
+            "to": "G"
+          },
+          {
+            "pos": 65,
+            "from": "A",
+            "to": "T"
+          },
+          {
+            "pos": 70,
+            "from": "S",
+            "to": "T"
+          },
+          {
+            "pos": 85,
+            "from": "E",
+            "to": "D"
+          },
+          {
+            "pos": 93,
+            "from": "F",
+            "to": "Y"
+          },
+          {
+            "pos": 111,
+            "from": "T",
+            "to": "A"
+          }
+        ],
+        "inter_run_agreement": 0.0
+      }
+    },
+    "T1-4_tysabri": {
+      "case_id": "T1-4_tysabri",
+      "info": {
+        "name": "natalizumab (Tysabri)",
+        "origin": "murine",
+        "vgene": "VH4",
+        "difficulty": "medium",
+        "notes": "VH4 family; anti-alpha4-integrin"
+      },
+      "parental_length": 119,
+      "runs": [
+        {
+          "run": 0,
+          "response": {
+            "germline_vgene": "IGHV4-59*01",
+            "mutations": [
+              {
+                "pos": 3,
+                "from": "Q",
+                "to": "E",
+                "rationale": "FR1 consensus"
+              },
+              {
+                "pos": 7,
+                "from": "G",
+                "to": "S",
+                "rationale": "FR1 consensus"
+              },
+              {
+                "pos": 10,
+                "from": "K",
+                "to": "R",
+                "rationale": "FR1 consensus"
+              },
+              {
+                "pos": 15,
+                "from": "S",
+                "to": "N",
+                "rationale": "FR1 consensus"
+              },
+              {
+                "pos": 16,
+                "from": "V",
+                "to": "I",
+                "rationale": "FR1 consensus"
+              },
+              {
+                "pos": 18,
+                "from": "S",
+                "to": "T",
+                "rationale": "FR1 consensus"
+              },
+              {
+                "pos": 39,
+                "from": "I",
+                "to": "V",
+                "rationale": "FR2 consensus"
+              },
+              {
+                "pos": 52,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR2 consensus"
+              },
+              {
+                "pos": 68,
+                "from": "T",
+                "to": "A",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 80,
+                "from": "L",
+                "to": "M",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 83,
+                "from": "E",
+                "to": "D",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 98,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR4 consensus"
+              },
+              {
+                "pos": 107,
+                "from": "D",
+                "to": "E",
+                "rationale": "FR4 consensus"
+              },
+              {
+                "pos": 110,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR4 consensus"
+              },
+              {
+                "pos": 112,
+                "from": "G",
+                "to": "S",
+                "rationale": "FR4 consensus"
+              }
+            ],
+            "humanized_sequence": "QVEIVQSGAERVKPNNTKITCKASGYTFTDYWMQWVRQAPGQGLEWVGEIFPGSGSTYFNEKFKGRVTITADKSASTAYMELSSLRMEDTAVYYCARYDYDHYCLDYWGQSTVTVSS",
+            "confidence": "high",
+            "notes": "Mutations follow VH4-59*01 consensus; CDRs preserved; conservative changes only."
+          },
+          "tokens_in": 388,
+          "tokens_out": 554,
+          "time_s": 8.6
+        },
+        {
+          "run": 1,
+          "response": {
+            "germline_vgene": "IGHV4-39*01",
+            "mutations": [
+              {
+                "pos": 3,
+                "from": "Q",
+                "to": "E",
+                "rationale": "FR1 consensus"
+              },
+              {
+                "pos": 14,
+                "from": "P",
+                "to": "S",
+                "rationale": "FR1 consensus"
+              },
+              {
+                "pos": 21,
+                "from": "K",
+                "to": "N",
+                "rationale": "FR1 consensus"
+              },
+              {
+                "pos": 38,
+                "from": "I",
+                "to": "S",
+                "rationale": "FR2 consensus"
+              },
+              {
+                "pos": 45,
+                "from": "P",
+                "to": "Q",
+                "rationale": "FR2 consensus"
+              },
+              {
+                "pos": 71,
+                "from": "M",
+                "to": "L",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 85,
+                "from": "D",
+                "to": "E",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 101,
+                "from": "L",
+                "to": "V",
+                "rationale": "FR4 consensus"
+              },
+              {
+                "pos": 107,
+                "from": "T",
+                "to": "S",
+                "rationale": "FR4 consensus"
+              }
+            ],
+            "humanized_sequence": "EVQLVQSGAESKKSGSSVNSCKASGYTFTDYWMQWVRQASGQGLEWIGQIYPGSGSTYYNEKFKGRVTITADKSTSTAYLESLRSEDTAVEYCARYDYDHYCLDYWGQGTLVSVSS",
+            "confidence": "high",
+            "notes": "Mutations follow VH4-39*01 consensus with minimal changes to preserve binding."
+          },
+          "tokens_in": 388,
+          "tokens_out": 382,
+          "time_s": 27.8
+        },
+        {
+          "run": 2,
+          "response": {
+            "germline_vgene": "IGHV4-59*01",
+            "mutations": [
+              {
+                "pos": 5,
+                "from": "V",
+                "to": "E",
+                "rationale": "FR1 consensus residue"
+              },
+              {
+                "pos": 10,
+                "from": "K",
+                "to": "R",
+                "rationale": "FR1 consensus residue"
+              },
+              {
+                "pos": 24,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR2 consensus residue"
+              },
+              {
+                "pos": 30,
+                "from": "W",
+                "to": "F",
+                "rationale": "FR2 consensus residue"
+              },
+              {
+                "pos": 53,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR3 consensus residue"
+              },
+              {
+                "pos": 54,
+                "from": "P",
+                "to": "L",
+                "rationale": "FR3 consensus residue"
+              },
+              {
+                "pos": 58,
+                "from": "G",
+                "to": "S",
+                "rationale": "FR3 consensus residue"
+              },
+              {
+                "pos": 59,
+                "from": "S",
+                "to": "N",
+                "rationale": "FR3 consensus residue"
+              },
+              {
+                "pos": 76,
+                "from": "E",
+                "to": "D",
+                "rationale": "FR3 consensus residue"
+              },
+              {
+                "pos": 80,
+                "from": "D",
+                "to": "N",
+                "rationale": "FR3 consensus residue"
+              },
+              {
+                "pos": 89,
+                "from": "D",
+                "to": "N",
+                "rationale": "FR3 consensus residue"
+              },
+              {
+                "pos": 109,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR4 consensus residue"
+              }
+            ],
+            "humanized_sequence": "QVQLEQSGAERVKPGSSVKVSCKASGYTFTDYWMQWVRQAPGQGLEWIGEIFPLSNtyyNEKFKGRVTITADKSTSTAYMELSSLRSEDTAVYFCARYDYDHYCLDYWGQGTLVTVSS",
+            "confidence": "medium",
+            "notes": "Mutations introduce VH4-59*01 consensus residues while preserving CDRs; some changes speculative due to limited context."
+          },
+          "tokens_in": 388,
+          "tokens_out": 486,
+          "time_s": 6.2
+        }
+      ],
+      "consensus": {
+        "high_confidence_3of3": [],
+        "medium_confidence_2of3": [
+          {
+            "pos": 3,
+            "from": "Q",
+            "to": "E"
+          },
+          {
+            "pos": 10,
+            "from": "K",
+            "to": "R"
+          }
+        ],
+        "low_confidence_1of3": [
+          {
+            "pos": 7,
+            "from": "G",
+            "to": "S"
+          },
+          {
+            "pos": 15,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "pos": 16,
+            "from": "V",
+            "to": "I"
+          },
+          {
+            "pos": 18,
+            "from": "S",
+            "to": "T"
+          },
+          {
+            "pos": 39,
+            "from": "I",
+            "to": "V"
+          },
+          {
+            "pos": 52,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 68,
+            "from": "T",
+            "to": "A"
+          },
+          {
+            "pos": 80,
+            "from": "L",
+            "to": "M"
+          },
+          {
+            "pos": 83,
+            "from": "E",
+            "to": "D"
+          },
+          {
+            "pos": 98,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 107,
+            "from": "D",
+            "to": "E"
+          },
+          {
+            "pos": 110,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 112,
+            "from": "G",
+            "to": "S"
+          },
+          {
+            "pos": 14,
+            "from": "P",
+            "to": "S"
+          },
+          {
+            "pos": 21,
+            "from": "K",
+            "to": "N"
+          },
+          {
+            "pos": 38,
+            "from": "I",
+            "to": "S"
+          },
+          {
+            "pos": 45,
+            "from": "P",
+            "to": "Q"
+          },
+          {
+            "pos": 71,
+            "from": "M",
+            "to": "L"
+          },
+          {
+            "pos": 85,
+            "from": "D",
+            "to": "E"
+          },
+          {
+            "pos": 101,
+            "from": "L",
+            "to": "V"
+          },
+          {
+            "pos": 107,
+            "from": "T",
+            "to": "S"
+          },
+          {
+            "pos": 5,
+            "from": "V",
+            "to": "E"
+          },
+          {
+            "pos": 24,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 30,
+            "from": "W",
+            "to": "F"
+          },
+          {
+            "pos": 53,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 54,
+            "from": "P",
+            "to": "L"
+          },
+          {
+            "pos": 58,
+            "from": "G",
+            "to": "S"
+          },
+          {
+            "pos": 59,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "pos": 76,
+            "from": "E",
+            "to": "D"
+          },
+          {
+            "pos": 80,
+            "from": "D",
+            "to": "N"
+          },
+          {
+            "pos": 89,
+            "from": "D",
+            "to": "N"
+          },
+          {
+            "pos": 109,
+            "from": "Y",
+            "to": "F"
+          }
+        ],
+        "inter_run_agreement": 0.0
+      }
+    },
+    "T2-1_nb21": {
+      "case_id": "T2-1_nb21",
+      "info": {
+        "name": "Nb21 anti-SARS-CoV-2 RBD",
+        "source": "Llamanade (Sang et al. 2022)",
+        "ground_truth": "Llamanade-humanized, neutralization retained",
+        "target_antigen": "SARS-CoV-2 RBD"
+      },
+      "parental_length": 122,
+      "runs": [
+        {
+          "run": 0,
+          "response": {
+            "germline_vgene": "IGHV3-23*01",
+            "mutations": [
+              {
+                "pos": 4,
+                "from": "L",
+                "to": "I",
+                "rationale": "FR1 consensus and human germline"
+              },
+              {
+                "pos": 10,
+                "from": "L",
+                "to": "I",
+                "rationale": "FR1 consensus and human germline"
+              },
+              {
+                "pos": 37,
+                "from": "G",
+                "to": "A",
+                "rationale": "Preserve VHH hallmark residues"
+              },
+              {
+                "pos": 44,
+                "from": "R",
+                "to": "K",
+                "rationale": "Preserve VHH hallmark residues"
+              },
+              {
+                "pos": 45,
+                "from": "E",
+                "to": "D",
+                "rationale": "Preserve VHH hallmark residues"
+              },
+              {
+                "pos": 47,
+                "from": "F",
+                "to": "Y",
+                "rationale": "Preserve VHH hallmark residues"
+              },
+              {
+                "pos": 70,
+                "from": "L",
+                "to": "V",
+                "rationale": "FR3 consensus and human germline"
+              },
+              {
+                "pos": 93,
+                "from": "A",
+                "to": "G",
+                "rationale": "FR4 consensus and human germline"
+              },
+              {
+                "pos": 94,
+                "from": "T",
+                "to": "S",
+                "rationale": "FR4 consensus and human germline"
+              }
+            ],
+            "humanized_sequence": "QVQIVESGGGIQAGGSLRLSCAASGRTFSEYAMGWFRQAPGKEREFVSAINWSAGKTYYADSVKGRFTISRDNAKNTVYVQMNSLKPEDTGVYCTAEYCGSGYYRSNDYWGQGTQVTVSS",
+            "confidence": "high",
+            "notes": "Conserved VHH hallmark residues at 37, 44, 45, 47; minimal mutations to maximize human germline similarity; conservative approach to preserve function."
+          },
+          "tokens_in": 391,
+          "tokens_out": 434,
+          "time_s": 5.5
+        },
+        {
+          "run": 1,
+          "response": {
+            "germline_vgene": "IGHV3-23*01",
+            "mutations": [
+              {
+                "pos": 4,
+                "from": "L",
+                "to": "I",
+                "rationale": "FR1 consensus"
+              },
+              {
+                "pos": 6,
+                "from": "E",
+                "to": "D",
+                "rationale": "FR1 consensus"
+              },
+              {
+                "pos": 14,
+                "from": "G",
+                "to": "S",
+                "rationale": "FR1 consensus"
+              },
+              {
+                "pos": 18,
+                "from": "R",
+                "to": "K",
+                "rationale": "FR1 consensus"
+              },
+              {
+                "pos": 31,
+                "from": "E",
+                "to": "D",
+                "rationale": "FR2 consensus"
+              },
+              {
+                "pos": 39,
+                "from": "N",
+                "to": "S",
+                "rationale": "FR2 consensus"
+              },
+              {
+                "pos": 48,
+                "from": "N",
+                "to": "S",
+                "rationale": "FR2 consensus"
+              },
+              {
+                "pos": 62,
+                "from": "D",
+                "to": "E",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 64,
+                "from": "N",
+                "to": "S",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 68,
+                "from": "L",
+                "to": "I",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 72,
+                "from": "S",
+                "to": "T",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 88,
+                "from": "T",
+                "to": "A",
+                "rationale": "FR4 consensus"
+              },
+              {
+                "pos": 91,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR4 consensus"
+              },
+              {
+                "pos": 99,
+                "from": "E",
+                "to": "D",
+                "rationale": "FR4 consensus"
+              },
+              {
+                "pos": 114,
+                "from": "N",
+                "to": "S",
+                "rationale": "FR4 consensus"
+              }
+            ],
+            "humanized_sequence": "QVIIDESGGGLVQAGGSLKLSCAASGRTFSEYAMGWFRQAPGKEREFVSAISWSGGRTYYADSVKGRFTISRDNAKETVYLQMNSLKPIETAVYYCTAEYCGSGYYRSNDYWGQGTQVTVSS",
+            "confidence": "medium",
+            "notes": "Conservative humanizing mutations in framework; preserved VHH hallmarks and CDRs."
+          },
+          "tokens_in": 391,
+          "tokens_out": 552,
+          "time_s": 5.3
+        },
+        {
+          "run": 2,
+          "response": {
+            "raw_response": "{\"germline_vgene\":\"IGHV3-23*01\",\"mutations\":[{\"pos\":3,\"from\":\"Q\",\"to\":\"V\",\"rationale\":\"FR1 consensus\"},{\"pos\":4,\"from\":\"L\",\"to\":\"E\",\"rationale\":\"FR1 consensus\"},{\"pos\":5,\"from\":\"V\",\"to\":\"E\",\"rationale\":\"FR1 consensus\"},{\"pos\":7,\"from\":\"S\",\"to\":\"G\",\"rationale\":\"FR1 consensus\"},{\"pos\":8,\"from\":\"G\",\"to\":\"S\",\"rationale\":\"FR1 consensus\"},{\"pos\":9,\"from\":\"G\",\"to\":\"G\",\"rationale\":\"FR1 consensus\"},{\"pos\":10,\"from\":\"G\",\"to\":\"L\",\"rationale\":\"FR1 consensus\"},{\"pos\":11,\"from\":\"L\",\"to\":\"V\",\"rationale\":\"FR1 consensus\"},{\"pos\":12,\"from\":\"V\",\"to\":\"Q\",\"rationale\":\"FR1 consensus\"},{\"pos\":14,\"from\":\"G\",\"to\":\"R\",\"rationale\":\"FR1 consensus\"},{\"pos\":15,\"from\":\"G\",\"to\":\"A\",\"rationale\":\"FR1 consensus\"},{\"pos\":16,\"from\":\"S\",\"to\":\"G\",\"rationale\":\"FR1 consensus\"},{\"pos\":18,\"from\":\"L\",\"to\":\"S\",\"rationale\":\"FR1 consensus\"},{\"pos\":24,\"from\":\"G\",\"to\":\"W\",\"rationale\":\"FR1 consensus\"},{\"pos\":25,\"from\":\"R\",\"to\":\"R\",\"rationale\":\"FR1 consensus\"},{\"pos\":26,\"from\":\"T\",\"to\":\"T\",\"rationale\":\"FR1 consensus\"},{\"pos\":27,\"from\":\"F\",\"to\":\"F\",\"rationale\":\"FR1 consensus\"},{\"pos\":28,\"from\":\"S\",\"to\":\"S\",\"rationale\":\"FR1 consensus\"},{\"pos\":29,\"from\":\"E\",\"to\":\"E\",\"rationale\":\"FR1 consensus\"},{\"pos\":30,\"from\":\"Y\",\"to\":\"Y\",\"rationale\":\"FR1 consensus\"},{\"pos\":31,\"from\":\"A\",\"to\":\"A\",\"rationale\":\"FR1 consensus\"},{\"pos\":33,\"from\":\"G\",\"to\":\"W\",\"rationale\":\"FR1 consensus\"},{\"pos\":34,\"from\":\"W\",\"to\":\"F\",\"rationale\":\"FR1 consensus\"},{\"pos\":35,\"from\":\"F\",\"to\":\"R\",\"rationale\":\"FR1 consensus\"},{\"pos\":37,\"from\":\"R\",\"to\":\"R\",\"rationale\":\"preserve VHH hallmark\"},{\"pos\":38,\"from\":\"Q\",\"to\":\"Q\",\"rationale\":\"FR2 consensus\"},{\"pos\":39,\"from\":\"A\",\"to\":\"A\",\"rationale\":\"FR2 consensus\"},{\"pos\":40,\"from\":\"P\",\"to\":\"P\",\"rationale\":\"FR2 consensus\"},{\"pos\":41,\"from\":\"G\",\"to\":\"G\",\"rationale\":\"FR2 consensus\"},{\"pos\":42,\"from\":\"K\",\"to\":\"K\",\"rationale\":\"FR2 consensus\"},{\"pos\":43,\"from\":\"E\",\"to\":\"E\",\"rationale\":\"FR2 consensus\"},{\"pos\":44,\"from\":\"R\",\"to\":\"R\",\"rationale\":\"preserve VHH hallmark\"},{\"pos\":45,\"from\":\"E\",\"to\":\"E\",\"rationale\":\"preserve VHH hallmark\"},{\"pos\":46,\"from\":\"F\",\"to\":\"F\",\"rationale\":\"FR2 consensus\"},{\"pos\":47,\"from\":\"V\",\"to\":\"V\",\"rationale\":\"preserve VHH hallmark\"},{\"pos\":49,\"from\":\"S\",\"to\":\"S\",\"rationale\":\"FR2 consensus\"},{\"pos\":50,\"from\":\"A\",\"to\":\"A\",\"rationale\":\"FR2 consensus\"},{\"pos\":52,\"from\":\"N\",\"to\":\"N\",\"rationale\":\"FR2 consensus\"},{\"pos\":53,\"from\":\"W\",\"to\":\"W\",\"rationale\":\"FR2 consensus\"},{\"pos\":54,\"from\":\"S\",\"to\":\"S\",\"rationale\":\"FR2 consensus\"},{\"pos\":55,\"from\":\"G\",\"to\":\"G\",\"rationale\":\"FR2 consensus\"},{\"pos\":56,\"from\":\"G\",\"to\":\"G\",\"rationale\":\"FR2 consensus\"},{\"pos\":57,\"from\":\"R\",\"to\":\"R\",\"rationale\":\"FR2 consensus\"},{\"pos\":58,\"from\":\"T\",\"to\":\"T\",\"rationale\":\"FR2 consensus\"},{\"pos\":59,\"from\":\"Y\",\"to\":\"Y\",\"rationale\":\"FR2 consensus\"},{\"pos\":60,\"from\":\"Y\",\"to\":\"Y\",\"rationale\":\"FR2 consensus\"},{\"pos\":62,\"from\":\"A\",\"to\":\"A\",\"rationale\":\"FR2 consensus\"},{\"pos\":63,\"from\":\"D\",\"to\":\"D\",\"rationale\":\"FR2 consensus\"},{\"pos\":64,\"from\":\"S\",\"to\":\"S\",\"rationale\":\"FR2 consensus\"},{\"pos\":65,\"from\":\"V\",\"to\":\"V\",\"rationale\":\"FR2 consensus\"},{\"pos\":66,\"from\":\"K\",\"to\":\"K\",\"rationale\":\"FR2 consensus\"},{\"pos\":67,\"from\":\"G\",\"to\":\"G\",\"rationale\":\"FR2 consensus\"},{\"pos\":68,\"from\":\"R\",\"to\":\"R\",\"rationale\":\"FR2 consensus\"},{\"pos\":69,\"from\":\"F\",\"to\":\"F\",\"rationale\":\"FR2 consensus\"},{\"pos\":70,\"from\":\"T\",\"to\":\"T\",\"rationale\":\"FR2 consensus\"},{\"pos\":71,\"from\":\"I\",\"to\":\"I\",\"rationale\":\"FR2 consensus\"},{\"pos\":72,\"from\":\"S\",\"to\":\"S\",\"rationale\":\"FR2 consensus\"},{\"pos\":73,\"from\":\"R\",\"to\":\"R\",\"rationale\":\"FR2 consensus\"},{\"pos\":74,\"from\":\"D\",\"to\":\"D\",\"rationale\":\"FR2 consensus\"},{\"pos\":75,\"from\":\"N\",\"to\":\"N\",\"rationale\":\"FR2 consensus\"},{\"pos\":76,\"from\":\"A\",\"to\":\"A\",\"rationale\":\"FR2 consensus\"},{\"pos\":77,\"from\":\"K\",\"to\":\"K\",\"rationale\":\"FR2 consensus\"},{\"pos\":78,\"from\":\"N\",\"to\":\"N\",\"rationale\":\"FR2 consensus\"},{\"pos\":79,\"from\":\"T\",\"to\":\"T\",\"rationale\":\"FR2 consensus\"},{\"pos\":80,\"from\":\"V\",\"to\":\"V\",\"rationale\":\"FR2 consensus\"},{\"pos\":81,\"from\":\"Y\",\"to\":\"Y\",\"rationale\":\"FR2 consensus\"},{\"pos\":82,\"from\":\"L\",\"to\":\"L\",\"rationale\":\"FR2 consensus\"},{\"pos\":83,\"from\":\"Q\",\"to\":\"Q\",\"rationale\":\"FR2 consensus\"},{\"pos\":84,\"from\":\"M\",\"to\":\"M\",\"rationale\":\"FR2 consensus\"},{\"pos\":85,\"from\":\"N\",\"to\":\"N\",\"rationale\":\"FR2 consensus\"},{\"pos\":86,\"from\":\"S\",\"to\":\"S\",\"rationale\":\"FR2 consensus\"},{\"pos\":87,\"from\":\"L\",\"to\":\"L\",\"rationale\":\"FR2 consensus\"},{\"pos\":88,\"from\":\"K\",\"to\":\"K\",\"rationale\":\"FR2 consensus\"},{\"pos\":89,\"from\":\"P\",\"to\":\"P\",\"rationale\":\"FR2 consensus\"},{\"pos\":90,\"from\":\"E\",\"to\":\"E\",\"rationale\":\"FR2 consensus\"},{\"pos\":91,\"from\":\"D\",\"to\":\"D\",\"rationale\":\"FR2 consensus\"},{\"pos\":92,\"from\":\"T\",\"to\":\"T\",\"rationale\":\"FR2 consensus\"},{\"pos\":93,\"from\":\"A\",\"to\":\"A\",\"rationale\":\"FR2 consensus\"},{\"pos\":94,\"from\":\"V\",\"to\":\"V\",\"rationale\":\"FR2 consensus\"},{\"pos\":95,\"from\":\"Y\",\"to\":\"Y\",\"rationale\":\"FR2 consensus\"},{\"pos\":96,\"from\":\"Y\",\"to\":\"Y\",\"rationale\":\"FR2 consensus\"},{\"pos\":97,\"from\":\"C\",\"to\":\"C\",\"rationale\":\"FR2 consensus\"},{\"pos\":98,\"from\":\"T\",\"to\":\"T\",\"rationale\":\"FR2 consensus\"},{\"pos\":99,\"from\":\"A\",\"to\":\"A\",\"rationale\":\"FR2 consensus\"},{\"pos\":100,\"from\":\"E\",\"to\":\"E\",\"rationale\":\"FR2 consensus\"},{\"pos\":101,\"from\":\"Y\",\"to\":\"Y\",\"rationale\":\"FR2 consensus\"},{\"pos\":102,\"from\":\"C\",\"to\":\"C\",\"rationale\":\"FR2 consensus\"},{\"pos\":103,\"from\":\"G\",\"to\":\"G\",\"rationale\":\"FR2 consensus\"},{\"pos\":104,\"from\":\"S\",\"to\":\"S\",\"rationale\":\"FR2 consensus\"},{\"pos\":105,\"from\":\"G\",\"to\":\"G\",\"rationale\":\"FR2 consensus\"},{\"pos\":106,\"from\":\"Y\",\"to\":\"Y\",\"rationale\":\"FR2 consensus\"},{\"pos\":107,\"from\":\"Y\",\"to\":\"Y\",\"rationale\":\"FR2 consensus\"},{\"pos\":108,\"from\":\"R\",\"to\":\"R\",\"rationale\":\"FR2 consensus\"},{\"pos\":109,\"from\":\"S\",\"to\":\"S\",\"rationale\":\"FR2 consensus\"},{\"pos\":110,\"from\":\"N\",\"to\":\"N\",\"rationale\":\"FR2 consensus\"},{\"pos\":111,\"from\":\"D\",\"to\":\"D\",\"rationale\":\"FR2 consensus\"},{\"pos\":112,\"from\":\"Y\",\"to\":\"Y\",\"rationale\":\"FR2 consensus\"},{\"pos\":113,\"from\":\"W\",\"to\":\"W\",\"rationale\":\"FR2 consensus\"},{\"pos\":114,\"from\":\"G\",\"to\":\"G\",\"rationale\":\"FR2 consensus\"},{\"pos\":115,\"from\":\"Q\",\"to\":\"Q\",\"rationale\":\"FR2 consensus\"},{\"pos\":116,\"from\":\"G\",\"to\":\"G\",\"rationale\":\"FR2 consensus\"},{\"pos\":117,\"from\":\"T\",\"to\":\"T\",\"rationale\":\"FR2 consensus\"},{\"pos\":118,\"from\":\"Q\",\"to\":\"Q\",\"rationale\":\"FR2 consensus\"},{\"pos\":119,\"from\":\"V\",\"to\":\"V\",\"rationale\":\"FR",
+            "parse_error": true
+          },
+          "tokens_in": 391,
+          "tokens_out": 2000,
+          "time_s": 17.7
+        }
+      ],
+      "consensus": {
+        "high_confidence_3of3": [],
+        "medium_confidence_2of3": [
+          {
+            "pos": 4,
+            "from": "L",
+            "to": "I"
+          }
+        ],
+        "low_confidence_1of3": [
+          {
+            "pos": 10,
+            "from": "L",
+            "to": "I"
+          },
+          {
+            "pos": 37,
+            "from": "G",
+            "to": "A"
+          },
+          {
+            "pos": 44,
+            "from": "R",
+            "to": "K"
+          },
+          {
+            "pos": 45,
+            "from": "E",
+            "to": "D"
+          },
+          {
+            "pos": 47,
+            "from": "F",
+            "to": "Y"
+          },
+          {
+            "pos": 70,
+            "from": "L",
+            "to": "V"
+          },
+          {
+            "pos": 93,
+            "from": "A",
+            "to": "G"
+          },
+          {
+            "pos": 94,
+            "from": "T",
+            "to": "S"
+          },
+          {
+            "pos": 6,
+            "from": "E",
+            "to": "D"
+          },
+          {
+            "pos": 14,
+            "from": "G",
+            "to": "S"
+          },
+          {
+            "pos": 18,
+            "from": "R",
+            "to": "K"
+          },
+          {
+            "pos": 31,
+            "from": "E",
+            "to": "D"
+          },
+          {
+            "pos": 39,
+            "from": "N",
+            "to": "S"
+          },
+          {
+            "pos": 48,
+            "from": "N",
+            "to": "S"
+          },
+          {
+            "pos": 62,
+            "from": "D",
+            "to": "E"
+          },
+          {
+            "pos": 64,
+            "from": "N",
+            "to": "S"
+          },
+          {
+            "pos": 68,
+            "from": "L",
+            "to": "I"
+          },
+          {
+            "pos": 72,
+            "from": "S",
+            "to": "T"
+          },
+          {
+            "pos": 88,
+            "from": "T",
+            "to": "A"
+          },
+          {
+            "pos": 91,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 99,
+            "from": "E",
+            "to": "D"
+          },
+          {
+            "pos": 114,
+            "from": "N",
+            "to": "S"
+          }
+        ],
+        "inter_run_agreement": 0.0
+      }
+    },
+    "T2-2_hudiff_nb": {
+      "case_id": "T2-2_hudiff_nb",
+      "info": {
+        "name": "Anti-RBD alpaca Nb",
+        "source": "HuDiff-Nb (Ma et al. 2025)",
+        "ground_truth": "BLI Kd: parental 5.47 nM, humanized 2.52 nM",
+        "target_antigen": "SARS-CoV-2 RBD"
+      },
+      "parental_length": 123,
+      "runs": [
+        {
+          "run": 0,
+          "response": {
+            "raw_response": "{\n  \"germline_vgene\": \"IGHV3-23*01\",\n  \"mutations\": [\n    {\"pos\":4,\"from\":\"L\",\"to\":\"L\",\"rationale\":\"Conserved\"},\n    {\"pos\":12,\"from\":\"Q\",\"to\":\"Q\",\"rationale\":\"Conserved\"},\n    {\"pos\":13,\"from\":\"A\",\"to\":\"A\",\"rationale\":\"Conserved\"},\n    {\"pos\":14,\"from\":\"G\",\"to\":\"G\",\"rationale\":\"Conserved\"},\n    {\"pos\":15,\"from\":\"G\",\"to\":\"G\",\"rationale\":\"Conserved\"},\n    {\"pos\":17,\"from\":\"R\",\"to\":\"R\",\"rationale\":\"Conserved\"},\n    {\"pos\":20,\"from\":\"S\",\"to\":\"S\",\"rationale\":\"Conserved\"},\n    {\"pos\":22,\"from\":\"A\",\"to\":\"A\",\"rationale\":\"Conserved\"},\n    {\"pos\":23,\"from\":\"A\",\"to\":\"A\",\"rationale\":\"Conserved\"},\n    {\"pos\":25,\"from\":\"S\",\"to\":\"S\",\"rationale\":\"Conserved\"},\n    {\"pos\":27,\"from\":\"G\",\"to\":\"G\",\"rationale\":\"Conserved\"},\n    {\"pos\":29,\"from\":\"S\",\"to\":\"S\",\"rationale\":\"Conserved\"},\n    {\"pos\":31,\"from\":\"I\",\"to\":\"I\",\"rationale\":\"Conserved\"},\n    {\"pos\":34,\"from\":\"N\",\"to\":\"N\",\"rationale\":\"Conserved\"},\n    {\"pos\":37,\"from\":\"G\",\"to\":\"G\",\"rationale\":\"Nanobody hallmark\"},\n    {\"pos\":44,\"from\":\"A\",\"to\":\"A\",\"rationale\":\"Nanobody hallmark\"},\n    {\"pos\":45,\"from\":\"M\",\"to\":\"M\",\"rationale\":\"Nanobody hallmark\"},\n    {\"pos\":47,\"from\":\"G\",\"to\":\"G\",\"rationale\":\"Nanobody hallmark\"},\n    {\"pos\":49,\"from\":\"W\",\"to\":\"W\",\"rationale\":\"Conserved\"},\n    {\"pos\":50,\"from\":\"Y\",\"to\":\"Y\",\"rationale\":\"Conserved\"},\n    {\"pos\":52,\"from\":\"R\",\"to\":\"R\",\"rationale\":\"Conserved\"},\n    {\"pos\":55,\"from\":\"Q\",\"to\":\"Q\",\"rationale\":\"Conserved\"},\n    {\"pos\":57,\"from\":\"P\",\"to\":\"P\",\"rationale\":\"Conserved\"},\n    {\"pos\":59,\"from\":\"G\",\"to\":\"G\",\"rationale\":\"Conserved\"},\n    {\"pos\":60,\"from\":\"K\",\"to\":\"K\",\"rationale\":\"Conserved\"},\n    {\"pos\":62,\"from\":\"Q\",\"to\":\"Q\",\"rationale\":\"Conserved\"},\n    {\"pos\":63,\"from\":\"R\",\"to\":\"R\",\"rationale\":\"Conserved\"},\n    {\"pos\":64,\"from\":\"E\",\"to\":\"E\",\"rationale\":\"Conserved\"},\n    {\"pos\":65,\"from\":\"L\",\"to\":\"L\",\"rationale\":\"Conserved\"},\n    {\"pos\":66,\"from\":\"V\",\"to\":\"V\",\"rationale\":\"Conserved\"},\n    {\"pos\":69,\"from\":\"I\",\"to\":\"I\",\"rationale\":\"Conserved\"},\n    {\"pos\":70,\"from\":\"T\",\"to\":\"T\",\"rationale\":\"Conserved\"},\n    {\"pos\":71,\"from\":\"S\",\"to\":\"S\",\"rationale\":\"Conserved\"},\n    {\"pos\":73,\"from\":\"V\",\"to\":\"V\",\"rationale\":\"Conserved\"},\n    {\"pos\":74,\"from\":\"G\",\"to\":\"G\",\"rationale\":\"Conserved\"},\n    {\"pos\":75,\"from\":\"S\",\"to\":\"S\",\"rationale\":\"Conserved\"},\n    {\"pos\":76,\"from\":\"T\",\"to\":\"T\",\"rationale\":\"Conserved\"},\n    {\"pos\":77,\"from\":\"N\",\"to\":\"N\",\"rationale\":\"Conserved\"},\n    {\"pos\":79,\"from\":\"Y\",\"to\":\"Y\",\"rationale\":\"Conserved\"},\n    {\"pos\":80,\"from\":\"P\",\"to\":\"P\",\"rationale\":\"Conserved\"},\n    {\"pos\":81,\"from\":\"D\",\"to\":\"D\",\"rationale\":\"Conserved\"},\n    {\"pos\":82,\"from\":\"S\",\"to\":\"S\",\"rationale\":\"Conserved\"},\n    {\"pos\":83,\"from\":\"V\",\"to\":\"V\",\"rationale\":\"Conserved\"},\n    {\"pos\":84,\"from\":\"K\",\"to\":\"K\",\"rationale\":\"Conserved\"},\n    {\"pos\":85,\"from\":\"G\",\"to\":\"G\",\"rationale\":\"Conserved\"},\n    {\"pos\":86,\"from\":\"R\",\"to\":\"R\",\"rationale\":\"Conserved\"},\n    {\"pos\":87,\"from\":\"F\",\"to\":\"F\",\"rationale\":\"Conserved\"},\n    {\"pos\":88,\"from\":\"T\",\"to\":\"T\",\"rationale\":\"Conserved\"},\n    {\"pos\":89,\"from\":\"I\",\"to\":\"I\",\"rationale\":\"Conserved\"},\n    {\"pos\":90,\"from\":\"S\",\"to\":\"S\",\"rationale\":\"Conserved\"},\n    {\"pos\":91,\"from\":\"R\",\"to\":\"R\",\"rationale\":\"Conserved\"},\n    {\"pos\":92,\"from\":\"D\",\"to\":\"D\",\"rationale\":\"Conserved\"},\n    {\"pos\":93,\"from\":\"N\",\"to\":\"N\",\"rationale\":\"Conserved\"},\n    {\"pos\":94,\"from\":\"A\",\"to\":\"A\",\"rationale\":\"Conserved\"},\n    {\"pos\":95,\"from\":\"K\",\"to\":\"K\",\"rationale\":\"Conserved\"},\n    {\"pos\":96,\"from\":\"N\",\"to\":\"N\",\"rationale\":\"Conserved\"},\n    {\"pos\":97,\"from\":\"T\",\"to\":\"T\",\"rationale\":\"Conserved\"},\n    {\"pos\":98,\"from\":\"V\",\"to\":\"V\",\"rationale\":\"Conserved\"},\n    {\"pos\":99,\"from\":\"Y\",\"to\":\"Y\",\"rationale\":\"Conserved\"},\n    {\"pos\":100,\"from\":\"L\",\"to\":\"L\",\"rationale\":\"Conserved\"},\n    {\"pos\":101,\"from\":\"Q\",\"to\":\"Q\",\"rationale\":\"Conserved\"},\n    {\"pos\":102,\"from\":\"M\",\"to\":\"M\",\"rationale\":\"Conserved\"},\n    {\"pos\":103,\"from\":\"N\",\"to\":\"N\",\"rationale\":\"Conserved\"},\n    {\"pos\":104,\"from\":\"S\",\"to\":\"S\",\"rationale\":\"Conserved\"},\n    {\"pos\":105,\"from\":\"L\",\"to\":\"L\",\"rationale\":\"Conserved\"},\n    {\"pos\":106,\"from\":\"K\",\"to\":\"K\",\"rationale\":\"Conserved\"},\n    {\"pos\":107,\"from\":\"P\",\"to\":\"P\",\"rationale\":\"Conserved\"},\n    {\"pos\":108,\"from\":\"E\",\"to\":\"E\",\"rationale\":\"Conserved\"},\n    {\"pos\":109,\"from\":\"D\",\"to\":\"D\",\"rationale\":\"Conserved\"},\n    {\"pos\":110,\"from\":\"T\",\"to\":\"T\",\"rationale\":\"Conserved\"},\n    {\"pos\":111,\"from\":\"A\",\"to\":\"A\",\"rationale\":\"Conserved\"},\n    {\"pos\":112,\"from\":\"V\",\"to\":\"V\",\"rationale\":\"Conserved\"},\n    {\"pos\":113,\"from\":\"Y\",\"to\":\"Y\",\"rationale\":\"Conserved\"},\n    {\"pos\":114,\"from\":\"Y\",\"to\":\"Y\",\"rationale\":\"Conserved\"},\n    {\"pos\":115,\"from\":\"C\",\"to\":\"C\",\"rationale\":\"Conserved\"},\n    {\"pos\":116,\"from\":\"N\",\"to\":\"N\",\"rationale\":\"Conserved\"},\n    {\"pos\":117,\"from\":\"A\",\"to\":\"A\",\"rationale\":\"Conserved\"},\n    {\"pos\":118,\"from\":\"K\",\"to\":\"K\",\"rationale\":\"Conserved\"},\n    {\"pos\":119,\"from\":\"D\",\"to\":\"D\",\"rationale\":\"Conserved\"},\n    {\"pos\":120,\"from\":\"W\",\"to\":\"W\",\"rationale\":\"Conserved\"},\n    {\"pos\":121,\"from\":\"G\",\"to\":\"G\",\"rationale\":\"Conserved\"},\n    {\"pos\":122,\"from\":\"T\",\"to\":\"T\",\"rationale\":\"Conserved\"},\n    {\"pos\":123,\"from\":\"H\",\"to\":\"H\",\"rationale\":\"Conserved\"},\n    {\"pos\":124,\"from\":\"L\",\"to\":\"L\",\"rationale\":\"Conserved\"},\n    {\"pos\":125,\"from\":\"Y\",\"to\":\"Y\",\"rationale\":\"Conserved\"},\n    {\"pos\":126,\"from\":\"E\",\"to\":\"E\",\"rationale\":\"Conserved\"},\n    {\"pos\":127,\"from\":\"Y\",\"to\":\"Y\",\"rationale\":\"Conserved\"},\n    {\"pos\":128,\"from\":\"D\",\"to\":\"D\",\"rationale\":\"Conserved\"},\n    {\"pos\":129,\"from\":\"S\",\"to\":\"S\",\"rationale\":\"Conserved\"},\n    {\"pos\":130,\"from\":\"Y\",\"to\":\"Y\",\"rationale\":\"Conserved\"},\n    {\"pos\":131,\"from\":\"D\",\"to\":\"D\",\"rationale\":\"Conserved\"},\n    {\"pos\":132,\"from\":\"Y\",\"to\":\"Y\",\"rationale\":\"Conserved\"},\n    {\"pos\":133,\"from\":\"W\",\"to\":\"W\",\"rationale\":\"Conserved\"},\n    {\"pos\":134,\"from\":\"G\",\"to\":\"G\",\"rationale\":\"Conserved\"},\n    {\"pos\":135,\"from\":\"Q\",\"to\":\"Q\",\"rationale\":\"Conserved\"},\n    {\"pos\":136,\"from\":\"G\",\"to\":\"G\",\"rationale\":\"Conserved\"},\n    {\"pos\":137,\"from\":\"T\",\"to\":\"T\",\"rationale\":\"Conserved\"},\n    {\"pos\":138,\"from\":\"Q\",\"to\":\"Q\",\"rationale\":\"Conserved\"},\n    {\"pos\":139,\"from\":\"V\",\"to\":\"",
+            "parse_error": true
+          },
+          "tokens_in": 385,
+          "tokens_out": 2000,
+          "time_s": 17.0
+        },
+        {
+          "run": 1,
+          "response": {
+            "germline_vgene": "IGHV3-23*01",
+            "mutations": [
+              {
+                "pos": 5,
+                "from": "L",
+                "to": "V",
+                "rationale": "FR1 consensus"
+              },
+              {
+                "pos": 37,
+                "from": "A",
+                "to": "V",
+                "rationale": "Preserve VHH hallmark residue"
+              },
+              {
+                "pos": 44,
+                "from": "G",
+                "to": "E",
+                "rationale": "Preserve VHH hallmark residue"
+              },
+              {
+                "pos": 45,
+                "from": "W",
+                "to": "L",
+                "rationale": "Preserve VHH hallmark residue"
+              },
+              {
+                "pos": 47,
+                "from": "Y",
+                "to": "F",
+                "rationale": "Preserve VHH hallmark residue"
+              },
+              {
+                "pos": 48,
+                "from": "R",
+                "to": "E",
+                "rationale": "FR2 consensus"
+              },
+              {
+                "pos": 49,
+                "from": "Q",
+                "to": "S",
+                "rationale": "FR2 consensus"
+              },
+              {
+                "pos": 50,
+                "from": "A",
+                "to": "K",
+                "rationale": "FR2 consensus"
+              },
+              {
+                "pos": 53,
+                "from": "T",
+                "to": "I",
+                "rationale": "FR2 consensus"
+              },
+              {
+                "pos": 54,
+                "from": "S",
+                "to": "R",
+                "rationale": "FR2 consensus"
+              },
+              {
+                "pos": 56,
+                "from": "V",
+                "to": "S",
+                "rationale": "FR2 consensus"
+              },
+              {
+                "pos": 66,
+                "from": "R",
+                "to": "K",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 69,
+                "from": "N",
+                "to": "S",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 73,
+                "from": "L",
+                "to": "V",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 79,
+                "from": "E",
+                "to": "D",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 87,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 104,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR4 consensus"
+              }
+            ],
+            "humanized_sequence": "QVQLVESGGGLVQAGGSLRLSCAASGSIFSINAMGWYRVPGKQRELVALITSVGSTNYPDSVKGRFTISRDNAKNTVYLQMNSVKPEDTAVFYFNAKDWGTHLYEYDSYDFWGQGTQVTVSS",
+            "confidence": "high",
+            "notes": "Preserved VHH hallmark residues while maximizing FR mutations to match IGHV3-23*01; avoided CDR mutations to preserve binding."
+          },
+          "tokens_in": 385,
+          "tokens_out": 510,
+          "time_s": 22.9
+        },
+        {
+          "run": 2,
+          "response": {
+            "germline_vgene": "IGHV3-23*01",
+            "mutations": [
+              {
+                "pos": 2,
+                "from": "V",
+                "to": "I",
+                "rationale": "FR1 consensus"
+              },
+              {
+                "pos": 6,
+                "from": "S",
+                "to": "T",
+                "rationale": "FR1 consensus"
+              },
+              {
+                "pos": 11,
+                "from": "L",
+                "to": "T",
+                "rationale": "FR1 consensus"
+              },
+              {
+                "pos": 15,
+                "from": "L",
+                "to": "F",
+                "rationale": "FR2 consensus"
+              },
+              {
+                "pos": 23,
+                "from": "S",
+                "to": "T",
+                "rationale": "FR2 consensus"
+              },
+              {
+                "pos": 48,
+                "from": "I",
+                "to": "V",
+                "rationale": "FR2 consensus"
+              },
+              {
+                "pos": 52,
+                "from": "T",
+                "to": "A",
+                "rationale": "FR2 consensus"
+              },
+              {
+                "pos": 69,
+                "from": "K",
+                "to": "R",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 74,
+                "from": "K",
+                "to": "R",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 78,
+                "from": "D",
+                "to": "E",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 81,
+                "from": "T",
+                "to": "S",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 89,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 113,
+                "from": "T",
+                "to": "A",
+                "rationale": "FR4 consensus"
+              }
+            ],
+            "humanized_sequence": "QIQIVESGGGLTQAGGSLRLSCAASGSIFSINAMGWYRQAPGKQRELVALVTSVGSTNYPDSVKGRFTISRDNAKNRVYLQMNSLERSEDAVYYCNAKDWGTHLYEYDSYDYWGQGTQVATVSS",
+            "confidence": "medium",
+            "notes": "Mutations aimed at aligning frameworks to human IGHV3-23*01; preserved VHH hallmark residues and CDRs; conservative changes to maintain binding."
+          },
+          "tokens_in": 385,
+          "tokens_out": 510,
+          "time_s": 4.8
+        }
+      ],
+      "consensus": {
+        "high_confidence_3of3": [],
+        "medium_confidence_2of3": [],
+        "low_confidence_1of3": [
+          {
+            "pos": 5,
+            "from": "L",
+            "to": "V"
+          },
+          {
+            "pos": 37,
+            "from": "A",
+            "to": "V"
+          },
+          {
+            "pos": 44,
+            "from": "G",
+            "to": "E"
+          },
+          {
+            "pos": 45,
+            "from": "W",
+            "to": "L"
+          },
+          {
+            "pos": 47,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 48,
+            "from": "R",
+            "to": "E"
+          },
+          {
+            "pos": 49,
+            "from": "Q",
+            "to": "S"
+          },
+          {
+            "pos": 50,
+            "from": "A",
+            "to": "K"
+          },
+          {
+            "pos": 53,
+            "from": "T",
+            "to": "I"
+          },
+          {
+            "pos": 54,
+            "from": "S",
+            "to": "R"
+          },
+          {
+            "pos": 56,
+            "from": "V",
+            "to": "S"
+          },
+          {
+            "pos": 66,
+            "from": "R",
+            "to": "K"
+          },
+          {
+            "pos": 69,
+            "from": "N",
+            "to": "S"
+          },
+          {
+            "pos": 73,
+            "from": "L",
+            "to": "V"
+          },
+          {
+            "pos": 79,
+            "from": "E",
+            "to": "D"
+          },
+          {
+            "pos": 87,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 104,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 2,
+            "from": "V",
+            "to": "I"
+          },
+          {
+            "pos": 6,
+            "from": "S",
+            "to": "T"
+          },
+          {
+            "pos": 11,
+            "from": "L",
+            "to": "T"
+          },
+          {
+            "pos": 15,
+            "from": "L",
+            "to": "F"
+          },
+          {
+            "pos": 23,
+            "from": "S",
+            "to": "T"
+          },
+          {
+            "pos": 48,
+            "from": "I",
+            "to": "V"
+          },
+          {
+            "pos": 52,
+            "from": "T",
+            "to": "A"
+          },
+          {
+            "pos": 69,
+            "from": "K",
+            "to": "R"
+          },
+          {
+            "pos": 74,
+            "from": "K",
+            "to": "R"
+          },
+          {
+            "pos": 78,
+            "from": "D",
+            "to": "E"
+          },
+          {
+            "pos": 81,
+            "from": "T",
+            "to": "S"
+          },
+          {
+            "pos": 89,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 113,
+            "from": "T",
+            "to": "A"
+          }
+        ],
+        "inter_run_agreement": 0.0
+      }
+    },
+    "T2-3_abnativ_nb": {
+      "case_id": "T2-3_abnativ_nb",
+      "info": {
+        "name": "AbNatiV test Nb",
+        "source": "AbNatiV (Ramon et al. 2024)",
+        "ground_truth": "AbNatiV nativeness + stability before/after",
+        "target_antigen": "TBD"
+      },
+      "parental_length": 120,
+      "runs": [
+        {
+          "run": 0,
+          "response": {
+            "germline_vgene": "IGHV3-23*01",
+            "mutations": [
+              {
+                "pos": 5,
+                "from": "E",
+                "to": "D",
+                "rationale": "FR1 consensus"
+              },
+              {
+                "pos": 6,
+                "from": "S",
+                "to": "T",
+                "rationale": "FR1 consensus"
+              },
+              {
+                "pos": 9,
+                "from": "G",
+                "to": "S",
+                "rationale": "FR1 consensus"
+              },
+              {
+                "pos": 10,
+                "from": "G",
+                "to": "S",
+                "rationale": "FR1 consensus"
+              },
+              {
+                "pos": 14,
+                "from": "S",
+                "to": "T",
+                "rationale": "FR1 consensus"
+              },
+              {
+                "pos": 21,
+                "from": "M",
+                "to": "N",
+                "rationale": "FR2 consensus"
+              },
+              {
+                "pos": 37,
+                "from": "V",
+                "to": "I",
+                "rationale": "VHH hallmark"
+              },
+              {
+                "pos": 44,
+                "from": "R",
+                "to": "E",
+                "rationale": "VHH hallmark"
+              },
+              {
+                "pos": 45,
+                "from": "Q",
+                "to": "A",
+                "rationale": "VHH hallmark"
+              },
+              {
+                "pos": 47,
+                "from": "A",
+                "to": "G",
+                "rationale": "VHH hallmark"
+              },
+              {
+                "pos": 49,
+                "from": "P",
+                "to": "T",
+                "rationale": "FR2 consensus"
+              },
+              {
+                "pos": 50,
+                "from": "G",
+                "to": "S",
+                "rationale": "FR2 consensus"
+              },
+              {
+                "pos": 53,
+                "from": "S",
+                "to": "T",
+                "rationale": "FR2 consensus"
+              },
+              {
+                "pos": 70,
+                "from": "N",
+                "to": "S",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 71,
+                "from": "S",
+                "to": "T",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 72,
+                "from": "L",
+                "to": "V",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 78,
+                "from": "T",
+                "to": "A",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 84,
+                "from": "D",
+                "to": "E",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 85,
+                "from": "T",
+                "to": "A",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 116,
+                "from": "S",
+                "to": "T",
+                "rationale": "FR4 consensus"
+              }
+            ],
+            "humanized_sequence": "QVDLTESGGSLVQPGGTLRLSCAASGFTFSSYWMYWIRQAAGELEWVSAINTSGGSTYYPDSVKGRFTISRDSSKTTLYLQVNSLRAEATAVYYCARDRGIATGAFDIWGQGTMVTVST",
+            "confidence": "medium",
+            "notes": "Maintained VHH hallmark residues and most Vernier residues; introduced FR mutations to improve humanness while being conservative."
+          },
+          "tokens_in": 385,
+          "tokens_out": 502,
+          "time_s": 3.9
+        },
+        {
+          "run": 1,
+          "response": {
+            "germline_vgene": "IGHV3-23*01",
+            "mutations": [
+              {
+                "pos": 3,
+                "from": "Q",
+                "to": "G",
+                "rationale": "FR1 consensus"
+              },
+              {
+                "pos": 14,
+                "from": "Q",
+                "to": "K",
+                "rationale": "FR1 consensus"
+              },
+              {
+                "pos": 21,
+                "from": "S",
+                "to": "N",
+                "rationale": "FR1 consensus"
+              },
+              {
+                "pos": 38,
+                "from": "W",
+                "to": "Y",
+                "rationale": "FR2 consensus"
+              },
+              {
+                "pos": 45,
+                "from": "T",
+                "to": "V",
+                "rationale": "VHH hallmark"
+              },
+              {
+                "pos": 49,
+                "from": "S",
+                "to": "D",
+                "rationale": "FR2 consensus"
+              },
+              {
+                "pos": 55,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR2 consensus"
+              },
+              {
+                "pos": 68,
+                "from": "N",
+                "to": "S",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 71,
+                "from": "S",
+                "to": "T",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 78,
+                "from": "L",
+                "to": "M",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 88,
+                "from": "D",
+                "to": "E",
+                "rationale": "FR4 consensus"
+              },
+              {
+                "pos": 95,
+                "from": "T",
+                "to": "S",
+                "rationale": "FR4 consensus"
+              }
+            ],
+            "humanized_sequence": "GVKLVESGGGLVKPGGSLRLSCAASGFTFSSYMYWVRQAPGKGLEYVSAINTSGGSTYFPDSVKGRFTISRDSSKNTLYLQMNSMRAEDTAVYYCARDRGIATGAFDIWGQGTMVTVSS",
+            "confidence": "medium",
+            "notes": "Targeted FR residues to match human IGHV3-23*01 and preserved VHH hallmark residues; conservative mutations to maintain binding."
+          },
+          "tokens_in": 385,
+          "tokens_out": 476,
+          "time_s": 4.0
+        },
+        {
+          "run": 2,
+          "response": {
+            "germline_vgene": "IGHV3-23*01",
+            "mutations": [
+              {
+                "pos": 2,
+                "from": "V",
+                "to": "E",
+                "rationale": "FR1 consensus"
+              },
+              {
+                "pos": 3,
+                "from": "Q",
+                "to": "V",
+                "rationale": "FR1 consensus"
+              },
+              {
+                "pos": 5,
+                "from": "V",
+                "to": "I",
+                "rationale": "FR1 consensus"
+              },
+              {
+                "pos": 8,
+                "from": "G",
+                "to": "S",
+                "rationale": "FR1 consensus"
+              },
+              {
+                "pos": 14,
+                "from": "G",
+                "to": "D",
+                "rationale": "FR1 consensus"
+              },
+              {
+                "pos": 22,
+                "from": "S",
+                "to": "N",
+                "rationale": "FR2 consensus"
+              },
+              {
+                "pos": 26,
+                "from": "G",
+                "to": "S",
+                "rationale": "FR2 consensus"
+              },
+              {
+                "pos": 27,
+                "from": "L",
+                "to": "S",
+                "rationale": "FR2 consensus"
+              },
+              {
+                "pos": 35,
+                "from": "S",
+                "to": "T",
+                "rationale": "FR2 consensus"
+              },
+              {
+                "pos": 37,
+                "from": "Y",
+                "to": "F",
+                "rationale": "VHH hallmark"
+              },
+              {
+                "pos": 40,
+                "from": "M",
+                "to": "I",
+                "rationale": "VHH hallmark"
+              },
+              {
+                "pos": 44,
+                "from": "Y",
+                "to": "E",
+                "rationale": "VHH hallmark"
+              },
+              {
+                "pos": 45,
+                "from": "W",
+                "to": "R",
+                "rationale": "VHH hallmark"
+              },
+              {
+                "pos": 47,
+                "from": "V",
+                "to": "G",
+                "rationale": "VHH hallmark"
+              },
+              {
+                "pos": 49,
+                "from": "R",
+                "to": "K",
+                "rationale": "FR2 consensus"
+              },
+              {
+                "pos": 54,
+                "from": "I",
+                "to": "T",
+                "rationale": "FR2 consensus"
+              },
+              {
+                "pos": 56,
+                "from": "N",
+                "to": "D",
+                "rationale": "FR2 consensus"
+              },
+              {
+                "pos": 59,
+                "from": "T",
+                "to": "V",
+                "rationale": "FR2 consensus"
+              },
+              {
+                "pos": 69,
+                "from": "S",
+                "to": "T",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 71,
+                "from": "R",
+                "to": "K",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 74,
+                "from": "N",
+                "to": "S",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 88,
+                "from": "D",
+                "to": "E",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 90,
+                "from": "G",
+                "to": "A",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 100,
+                "from": "I",
+                "to": "V",
+                "rationale": "FR4 consensus"
+              },
+              {
+                "pos": 102,
+                "from": "G",
+                "to": "D",
+                "rationale": "FR4 consensus"
+              },
+              {
+                "pos": 104,
+                "from": "Q",
+                "to": "E",
+                "rationale": "FR4 consensus"
+              },
+              {
+                "pos": 108,
+                "from": "V",
+                "to": "I",
+                "rationale": "FR4 consensus"
+              }
+            ],
+            "humanized_sequence": "EVVQIESSSDLVQPGGSLRLSCAASGFTFSSYWMYWFVQAPGKGLEWVSANTSGGSTYYPDSVKGRFTISRDDSKNTLYLQMNSLRAEDTAVYYCARERGIATGAFDIWGQETMVIVSS",
+            "confidence": "medium",
+            "notes": "Maintained VHH hallmark residues at IMGT 37,44,45,47; targeted IGHV3-23*01 as closest human germline; conserved CDRs; moderate number of mutations for humanness."
+          },
+          "tokens_in": 385,
+          "tokens_out": 728,
+          "time_s": 11.1
+        }
+      ],
+      "consensus": {
+        "high_confidence_3of3": [],
+        "medium_confidence_2of3": [
+          {
+            "pos": 71,
+            "from": "S",
+            "to": "T"
+          },
+          {
+            "pos": 88,
+            "from": "D",
+            "to": "E"
+          }
+        ],
+        "low_confidence_1of3": [
+          {
+            "pos": 5,
+            "from": "E",
+            "to": "D"
+          },
+          {
+            "pos": 6,
+            "from": "S",
+            "to": "T"
+          },
+          {
+            "pos": 9,
+            "from": "G",
+            "to": "S"
+          },
+          {
+            "pos": 10,
+            "from": "G",
+            "to": "S"
+          },
+          {
+            "pos": 14,
+            "from": "S",
+            "to": "T"
+          },
+          {
+            "pos": 21,
+            "from": "M",
+            "to": "N"
+          },
+          {
+            "pos": 37,
+            "from": "V",
+            "to": "I"
+          },
+          {
+            "pos": 44,
+            "from": "R",
+            "to": "E"
+          },
+          {
+            "pos": 45,
+            "from": "Q",
+            "to": "A"
+          },
+          {
+            "pos": 47,
+            "from": "A",
+            "to": "G"
+          },
+          {
+            "pos": 49,
+            "from": "P",
+            "to": "T"
+          },
+          {
+            "pos": 50,
+            "from": "G",
+            "to": "S"
+          },
+          {
+            "pos": 53,
+            "from": "S",
+            "to": "T"
+          },
+          {
+            "pos": 70,
+            "from": "N",
+            "to": "S"
+          },
+          {
+            "pos": 72,
+            "from": "L",
+            "to": "V"
+          },
+          {
+            "pos": 78,
+            "from": "T",
+            "to": "A"
+          },
+          {
+            "pos": 84,
+            "from": "D",
+            "to": "E"
+          },
+          {
+            "pos": 85,
+            "from": "T",
+            "to": "A"
+          },
+          {
+            "pos": 116,
+            "from": "S",
+            "to": "T"
+          },
+          {
+            "pos": 3,
+            "from": "Q",
+            "to": "G"
+          },
+          {
+            "pos": 14,
+            "from": "Q",
+            "to": "K"
+          },
+          {
+            "pos": 21,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "pos": 38,
+            "from": "W",
+            "to": "Y"
+          },
+          {
+            "pos": 45,
+            "from": "T",
+            "to": "V"
+          },
+          {
+            "pos": 49,
+            "from": "S",
+            "to": "D"
+          },
+          {
+            "pos": 55,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 68,
+            "from": "N",
+            "to": "S"
+          },
+          {
+            "pos": 78,
+            "from": "L",
+            "to": "M"
+          },
+          {
+            "pos": 95,
+            "from": "T",
+            "to": "S"
+          },
+          {
+            "pos": 2,
+            "from": "V",
+            "to": "E"
+          },
+          {
+            "pos": 3,
+            "from": "Q",
+            "to": "V"
+          },
+          {
+            "pos": 5,
+            "from": "V",
+            "to": "I"
+          },
+          {
+            "pos": 8,
+            "from": "G",
+            "to": "S"
+          },
+          {
+            "pos": 14,
+            "from": "G",
+            "to": "D"
+          },
+          {
+            "pos": 22,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "pos": 26,
+            "from": "G",
+            "to": "S"
+          },
+          {
+            "pos": 27,
+            "from": "L",
+            "to": "S"
+          },
+          {
+            "pos": 35,
+            "from": "S",
+            "to": "T"
+          },
+          {
+            "pos": 37,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 40,
+            "from": "M",
+            "to": "I"
+          },
+          {
+            "pos": 44,
+            "from": "Y",
+            "to": "E"
+          },
+          {
+            "pos": 45,
+            "from": "W",
+            "to": "R"
+          },
+          {
+            "pos": 47,
+            "from": "V",
+            "to": "G"
+          },
+          {
+            "pos": 49,
+            "from": "R",
+            "to": "K"
+          },
+          {
+            "pos": 54,
+            "from": "I",
+            "to": "T"
+          },
+          {
+            "pos": 56,
+            "from": "N",
+            "to": "D"
+          },
+          {
+            "pos": 59,
+            "from": "T",
+            "to": "V"
+          },
+          {
+            "pos": 69,
+            "from": "S",
+            "to": "T"
+          },
+          {
+            "pos": 71,
+            "from": "R",
+            "to": "K"
+          },
+          {
+            "pos": 74,
+            "from": "N",
+            "to": "S"
+          },
+          {
+            "pos": 90,
+            "from": "G",
+            "to": "A"
+          },
+          {
+            "pos": 100,
+            "from": "I",
+            "to": "V"
+          },
+          {
+            "pos": 102,
+            "from": "G",
+            "to": "D"
+          },
+          {
+            "pos": 104,
+            "from": "Q",
+            "to": "E"
+          },
+          {
+            "pos": 108,
+            "from": "V",
+            "to": "I"
+          }
+        ],
+        "inter_run_agreement": 0.0
+      }
+    }
+  },
+  "total_tokens_in": 8133,
+  "total_tokens_out": 16944,
+  "estimated_cost_usd": 0.0304,
+  "total_time_s": 265.6
+}

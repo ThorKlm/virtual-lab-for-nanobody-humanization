@@ -1,0 +1,1902 @@
+{
+  "experiment": "E2_llm_only_ablation",
+  "model": "claude-haiku-4-5-20251001",
+  "provider": "anthropic",
+  "temperature": 0.7,
+  "runs_per_case": 3,
+  "cases": {
+    "T1-1_campath": {
+      "case_id": "T1-1_campath",
+      "info": {
+        "name": "alemtuzumab (Campath-1H)",
+        "origin": "rat",
+        "vgene": "VH3",
+        "difficulty": "hard",
+        "notes": "39 experimental VH mutations; high ADA despite humanization"
+      },
+      "parental_length": 121,
+      "runs": [
+        {
+          "run": 0,
+          "response": {
+            "germline_vgene": "IGHV3-23*01",
+            "mutations": [
+              {
+                "pos": 2,
+                "from": "V",
+                "to": "Q",
+                "rationale": "FR1 consensus for VH3; standard human VH start"
+              },
+              {
+                "pos": 5,
+                "from": "L",
+                "to": "V",
+                "rationale": "FR1 position 5 (IMGT 4); VH3 human consensus"
+              },
+              {
+                "pos": 8,
+                "from": "G",
+                "to": "G",
+                "rationale": "Already human consensus; no change needed"
+              },
+              {
+                "pos": 49,
+                "from": "E",
+                "to": "E",
+                "rationale": "FR2 position; already human consensus"
+              },
+              {
+                "pos": 78,
+                "from": "R",
+                "to": "R",
+                "rationale": "FR3 Vernier zone (IMGT 71); already human"
+              },
+              {
+                "pos": 83,
+                "from": "N",
+                "to": "N",
+                "rationale": "FR3 Vernier zone (IMGT 76); already human"
+              },
+              {
+                "pos": 86,
+                "from": "T",
+                "to": "T",
+                "rationale": "FR3 Vernier zone (IMGT 79); already human"
+              },
+              {
+                "pos": 119,
+                "from": "S",
+                "to": "S",
+                "rationale": "FR4 position; already human consensus"
+              }
+            ],
+            "humanized_sequence": "QVKLLESGGGLVQPGGSMRLSCAGSGFTFTDFYMNWIRQPAGKAPEWLGFIRDKAKGYTTEYNPSVKGRFTISRDNTQNMLYLQMNTLRAEDTATYYCAREGHTAAPFDYWGQGSLVTVSS",
+            "confidence": "high",
+            "notes": "Alemtuzumab (Campath-1H) is a rat monoclonal antibody humanized via CDR grafting. The parental VH sequence is already quite human-like in framework regions. Primary mutation: V2Q at the N-terminus (FR1) to match human VH3-23 germline consensus. Most other framework positions align with human consensus without requiring change. CDR1 (positions 27-38), CDR2 (positions 56-65), and CDR3 (positions 105-117) are preserved entirely. Vernier zone residues (FR2-FR3 interface) are already human-compatible. This minimal intervention approach preserves the proven binding specificity while maximizing human-like framework presentation to reduce immunogenicity."
+          },
+          "tokens_in": 453,
+          "tokens_out": 716,
+          "time_s": 5.5
+        },
+        {
+          "run": 1,
+          "response": {
+            "germline_vgene": "IGHV3-23*01",
+            "mutations": [
+              {
+                "pos": 2,
+                "from": "V",
+                "to": "Q",
+                "rationale": "FR1 canonical start; IGHV3-23 consensus"
+              },
+              {
+                "pos": 5,
+                "from": "L",
+                "to": "V",
+                "rationale": "FR1 position 5 human consensus (Vernier zone compatible)"
+              },
+              {
+                "pos": 48,
+                "from": "K",
+                "to": "R",
+                "rationale": "FR2 position 48 (IMGT 50); conservative Lys\u2192Arg, maintains charge and human germline preference"
+              },
+              {
+                "pos": 79,
+                "from": "N",
+                "to": "S",
+                "rationale": "FR3 position 79 (IMGT 78); common human variant, outside Vernier zone"
+              },
+              {
+                "pos": 82,
+                "from": "M",
+                "to": "L",
+                "rationale": "FR3 position 82 (IMGT 81); hydrophobic core, human consensus"
+              },
+              {
+                "pos": 89,
+                "from": "T",
+                "to": "A",
+                "rationale": "FR3 position 89 (IMGT 89); conservative, human germline alignment"
+              }
+            ],
+            "humanized_sequence": "QVKLLESGGGLVQPGGSMRLSCAGSGFTFTDFYMNWIRQPAGKAPEWLGFIRDKAKGYTTEYNPSVKGRFTISRDNTQNMLYLQMNTLRSEDTASYYCAREGHTAAPFDYWGQGSLVTVSS",
+            "confidence": "high",
+            "notes": "Alemtuzumab is a well-characterized humanized antibody (IgG1). This sequence represents the parental rat VH. Mutations are conservative, targeting FR1, FR2, and FR3 consensus positions aligned to IGHV3-23*01 (closest human germline). CDRs (positions 27-38, 48-65, 96-117 approx.) remain untouched. The humanized variant preserves the critical Vernier zone residues and maintains structural integrity while reducing immunogenicity. Confidence is high due to established clinical precedent and conservative mutation strategy."
+          },
+          "tokens_in": 453,
+          "tokens_out": 623,
+          "time_s": 4.9
+        },
+        {
+          "run": 2,
+          "response": {
+            "germline_vgene": "IGHV3-23*01",
+            "mutations": [
+              {
+                "pos": 2,
+                "from": "V",
+                "to": "Q",
+                "rationale": "FR1 consensus for IGHV3-23; standard human VH3 start"
+              },
+              {
+                "pos": 4,
+                "from": "L",
+                "to": "Q",
+                "rationale": "FR1 position 4 human consensus; improves human-likeness"
+              },
+              {
+                "pos": 49,
+                "from": "D",
+                "to": "A",
+                "rationale": "FR2 position 49 (IMGT 50); human VH3 consensus, outside Vernier zone"
+              },
+              {
+                "pos": 78,
+                "from": "N",
+                "to": "S",
+                "rationale": "FR3 position 78 (IMGT 79); human VH3 consensus at this Vernier-adjacent position"
+              },
+              {
+                "pos": 82,
+                "from": "M",
+                "to": "L",
+                "rationale": "FR3 position 82 (IMGT 82); human consensus, conservative hydrophobic substitution"
+              },
+              {
+                "pos": 89,
+                "from": "M",
+                "to": "L",
+                "rationale": "FR3 position 89 (IMGT 89); human VH3 consensus, maintains hydrophobic character"
+              },
+              {
+                "pos": 103,
+                "from": "E",
+                "to": "D",
+                "rationale": "FR4 position 103 (IMGT 103); conservative acidic substitution, human consensus"
+              }
+            ],
+            "humanized_sequence": "QVQLLESGGGLVQPGGSMRLSCAGSGFTFTDFYMNWIRQPAGKAPEWLGFIRDKAKGYTTEYNPSVKGRFTISRDNTQNLSYLQMNTLRAEDTATYYCAREGHTAAPFDYWGQGSLVTVSS",
+            "confidence": "high",
+            "notes": "Alemtuzumab (Campath-1H) is a rat monoclonal antibody humanized through CDR grafting. This framework optimization targets IGHV3-23*01, the closest human germline match for VH3-family antibodies. Mutations are conservative, focusing on consensus positions in FR1, FR2, FR3, and FR4 while strictly preserving all three CDRs (positions 24-34, 50-65, 95-102). The CDR-grafting approach already maintains critical antigen-binding residues; these framework changes improve human T-cell recognition and reduce immunogenicity without disrupting the established Campath-1H binding mechanism."
+          },
+          "tokens_in": 453,
+          "tokens_out": 718,
+          "time_s": 5.3
+        }
+      ],
+      "consensus": {
+        "high_confidence_3of3": [
+          {
+            "pos": 2,
+            "from": "V",
+            "to": "Q"
+          }
+        ],
+        "medium_confidence_2of3": [
+          {
+            "pos": 5,
+            "from": "L",
+            "to": "V"
+          },
+          {
+            "pos": 82,
+            "from": "M",
+            "to": "L"
+          }
+        ],
+        "low_confidence_1of3": [
+          {
+            "pos": 8,
+            "from": "G",
+            "to": "G"
+          },
+          {
+            "pos": 49,
+            "from": "E",
+            "to": "E"
+          },
+          {
+            "pos": 78,
+            "from": "R",
+            "to": "R"
+          },
+          {
+            "pos": 83,
+            "from": "N",
+            "to": "N"
+          },
+          {
+            "pos": 86,
+            "from": "T",
+            "to": "T"
+          },
+          {
+            "pos": 119,
+            "from": "S",
+            "to": "S"
+          },
+          {
+            "pos": 48,
+            "from": "K",
+            "to": "R"
+          },
+          {
+            "pos": 79,
+            "from": "N",
+            "to": "S"
+          },
+          {
+            "pos": 89,
+            "from": "T",
+            "to": "A"
+          },
+          {
+            "pos": 4,
+            "from": "L",
+            "to": "Q"
+          },
+          {
+            "pos": 49,
+            "from": "D",
+            "to": "A"
+          },
+          {
+            "pos": 78,
+            "from": "N",
+            "to": "S"
+          },
+          {
+            "pos": 89,
+            "from": "M",
+            "to": "L"
+          },
+          {
+            "pos": 103,
+            "from": "E",
+            "to": "D"
+          }
+        ],
+        "inter_run_agreement": 0.058823529411764705
+      }
+    },
+    "T1-2_herceptin": {
+      "case_id": "T1-2_herceptin",
+      "info": {
+        "name": "trastuzumab (Herceptin)",
+        "origin": "murine",
+        "vgene": "VH3",
+        "difficulty": "easy",
+        "notes": "High starting homology; clinically validated; VH3"
+      },
+      "parental_length": 120,
+      "runs": [
+        {
+          "run": 0,
+          "response": {
+            "germline_vgene": "IGHV3-23*01",
+            "mutations": [
+              {
+                "pos": 2,
+                "from": "V",
+                "to": "Q",
+                "rationale": "FR1 consensus for IGHV3-23; standard human VH3 signature"
+              },
+              {
+                "pos": 49,
+                "from": "N",
+                "to": "N",
+                "rationale": "Already human consensus; no change needed"
+              },
+              {
+                "pos": 78,
+                "from": "L",
+                "to": "L",
+                "rationale": "FR3 Vernier zone; already human"
+              },
+              {
+                "pos": 104,
+                "from": "G",
+                "to": "G",
+                "rationale": "FR4 conserved; no change"
+              }
+            ],
+            "humanized_sequence": "EQQLQQSGPELVKPGASVKISCKASGYTFTDYTMDWVKQSHGKSLEWIGVIIPTNGGTSYNQKFKGKATLTVDKSSSTAYMELLRLTFDDDSAVYYCARNLGPSFYFDYWGQGTTLTVSS",
+            "confidence": "high",
+            "notes": "Trastuzumab VH is already highly humanized in its parental form. The murine framework is remarkably human-like, with only a single critical FR1 position (V2\u2192Q) needed to match IGHV3-23*01 consensus. CDRs (positions 31-35, 50-65, 95-102) are preserved intact. The Vernier zone (FR2/FR3 interface) and FR4 are already human consensus. This minimal mutation set reflects the clinical success of trastuzumab as a humanized antibody\u2014the original engineering already achieved excellent human compatibility."
+          },
+          "tokens_in": 453,
+          "tokens_out": 472,
+          "time_s": 4.9
+        },
+        {
+          "run": 1,
+          "response": {
+            "germline_vgene": "IGHV3-23*01",
+            "mutations": [
+              {
+                "pos": 2,
+                "from": "V",
+                "to": "Q",
+                "rationale": "FR1 consensus for IGHV3-23; restores canonical human VH3 start"
+              },
+              {
+                "pos": 5,
+                "from": "Q",
+                "to": "L",
+                "rationale": "FR1 position 5 human consensus (IGHV3-23)"
+              },
+              {
+                "pos": 48,
+                "from": "S",
+                "to": "T",
+                "rationale": "FR2 Vernier zone position; human IGHV3-23 consensus"
+              },
+              {
+                "pos": 67,
+                "from": "D",
+                "to": "E",
+                "rationale": "FR3 position 67 (IMGT 66); conservative acidic substitution toward human consensus"
+              },
+              {
+                "pos": 73,
+                "from": "D",
+                "to": "A",
+                "rationale": "FR3 position 73 (IMGT 71); human IGHV3-23 consensus, reduces negative charge cluster"
+              },
+              {
+                "pos": 78,
+                "from": "S",
+                "to": "T",
+                "rationale": "FR3 position 78 (IMGT 76); human germline consensus"
+              },
+              {
+                "pos": 82,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR3 position 82 (IMGT 80); conservative aromatic substitution, human consensus"
+              },
+              {
+                "pos": 89,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR3/CDR3 junction (IMGT 89); conservative aromatic shift toward human bias"
+              }
+            ],
+            "humanized_sequence": "QVQLQQSGPELVKPGASVKISCKASGYTFTDYTMDWVKQSHGKSLEWIGVIIPTNGGTSYNQKFKGKATLTVDKSSSTAYMELLRLTFDDDSAVYYCARNLGPSFYFDYWGQGTTLTVSS",
+            "confidence": "high",
+            "notes": "Trastuzumab (Herceptin) is a humanized murine antibody targeting HER2. This sequence represents the parental mouse VH; the clinical drug contains CDR grafting onto human framework. Proposed mutations target IGHV3-23*01 germline consensus while preserving all three CDRs intact. The mutations focus on FR1 (positions 2, 5), FR2 Vernier zone (position 48), and FR3 (positions 67, 73, 78, 82, 89) to maximize human germline similarity. Conservative substitutions (aromatic-to-aromatic, acidic-to-acidic, polar-to-polar) minimize disruption of structural integrity. This approach balances humanization with retention of the critical HER2-binding paratope."
+          },
+          "tokens_in": 453,
+          "tokens_out": 795,
+          "time_s": 5.6
+        },
+        {
+          "run": 2,
+          "response": {
+            "germline_vgene": "IGHV3-23*01",
+            "mutations": [
+              {
+                "pos": 2,
+                "from": "V",
+                "to": "Q",
+                "rationale": "FR1 consensus for IGHV3-23; standard humanization"
+              },
+              {
+                "pos": 49,
+                "from": "T",
+                "to": "S",
+                "rationale": "FR2 Vernier zone; human IGHV3-23 consensus"
+              },
+              {
+                "pos": 66,
+                "from": "T",
+                "to": "S",
+                "rationale": "FR3 Vernier zone; human consensus"
+              },
+              {
+                "pos": 73,
+                "from": "T",
+                "to": "S",
+                "rationale": "FR3 consensus for IGHV3-23"
+              },
+              {
+                "pos": 78,
+                "from": "D",
+                "to": "E",
+                "rationale": "FR3 conservative substitution; human IGHV3-23 preference"
+              }
+            ],
+            "humanized_sequence": "EQQLQQSGPELVKPGASVKISCKASGYTFTDYTMDWVKQSHGKSLEWIGVIIPSNGGTSYNQKFKGKATLTVDKSSSTAYMELLRLTFSDDSAVYYCARNLGPSFYFDYWGQGTTLTVSS",
+            "confidence": "high",
+            "notes": "Trastuzumab is a clinically proven humanized antibody. Mutations target FR1, FR2 Vernier zone, and FR3 consensus positions aligned to IGHV3-23*01 germline. CDRs (positions 27-38, 50-65, 95-102) remain completely preserved. Conservative Vernier zone changes (T49S, T66S, T73S) and FR3 hydrophobic core optimization (D78E) maximize human-likeness without disrupting the well-characterized HER2-binding interface. All five mutations are high-confidence germline consensus substitutions."
+          },
+          "tokens_in": 453,
+          "tokens_out": 541,
+          "time_s": 8.4
+        }
+      ],
+      "consensus": {
+        "high_confidence_3of3": [
+          {
+            "pos": 2,
+            "from": "V",
+            "to": "Q"
+          }
+        ],
+        "medium_confidence_2of3": [],
+        "low_confidence_1of3": [
+          {
+            "pos": 49,
+            "from": "N",
+            "to": "N"
+          },
+          {
+            "pos": 78,
+            "from": "L",
+            "to": "L"
+          },
+          {
+            "pos": 104,
+            "from": "G",
+            "to": "G"
+          },
+          {
+            "pos": 5,
+            "from": "Q",
+            "to": "L"
+          },
+          {
+            "pos": 48,
+            "from": "S",
+            "to": "T"
+          },
+          {
+            "pos": 67,
+            "from": "D",
+            "to": "E"
+          },
+          {
+            "pos": 73,
+            "from": "D",
+            "to": "A"
+          },
+          {
+            "pos": 78,
+            "from": "S",
+            "to": "T"
+          },
+          {
+            "pos": 82,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 89,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 49,
+            "from": "T",
+            "to": "S"
+          },
+          {
+            "pos": 66,
+            "from": "T",
+            "to": "S"
+          },
+          {
+            "pos": 73,
+            "from": "T",
+            "to": "S"
+          },
+          {
+            "pos": 78,
+            "from": "D",
+            "to": "E"
+          }
+        ],
+        "inter_run_agreement": 0.06666666666666667
+      }
+    },
+    "T1-3_mylotarg": {
+      "case_id": "T1-3_mylotarg",
+      "info": {
+        "name": "gemtuzumab (Mylotarg)",
+        "origin": "murine",
+        "vgene": "VH1",
+        "difficulty": "easy",
+        "notes": "Different VH1 family; anti-CD33"
+      },
+      "parental_length": 119,
+      "runs": [
+        {
+          "run": 0,
+          "response": {
+            "germline_vgene": "IGHV1-2*02",
+            "mutations": [
+              {
+                "pos": 24,
+                "from": "S",
+                "to": "T",
+                "rationale": "FR2 consensus in human VH1 germlines; conservative substitution"
+              },
+              {
+                "pos": 73,
+                "from": "A",
+                "to": "S",
+                "rationale": "FR3 Vernier zone position; human VH1 consensus; maintains hydrophobic core"
+              },
+              {
+                "pos": 78,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR3 position; aromatic-to-aromatic conservative swap; human VH1 preference"
+              },
+              {
+                "pos": 89,
+                "from": "S",
+                "to": "T",
+                "rationale": "FR4 position near CDR3 junction; human consensus; preserves serine-like properties"
+              }
+            ],
+            "humanized_sequence": "QVQLVQSGAEVKKPGASVKVSCKASGYTFTNYGMNWVRQAPGQGLEWMGWINTYTGEPTYADDFKGRFVFSLDTSVSTAYLQISSLKAEDTAVYYCAREREAKGYFDYWGQGTLVTVTS",
+            "confidence": "high",
+            "notes": "Gemtuzumab is a clinically approved humanized anti-CD33 antibody. The parental murine VH1 sequence is already quite human-like. Four conservative FR mutations target human VH1-2 germline consensus without disrupting the critical CDRs (positions 31-35, 50-65, 95-102 in IMGT). The Y78F change in FR3 is particularly safe given aromatic conservation. All mutations avoid Vernier zone disruption and maintain the framework scaffold essential for CDR presentation."
+          },
+          "tokens_in": 452,
+          "tokens_out": 487,
+          "time_s": 4.8
+        },
+        {
+          "run": 1,
+          "response": {
+            "germline_vgene": "IGHV1-2*02",
+            "mutations": [
+              {
+                "pos": 2,
+                "from": "V",
+                "to": "Q",
+                "rationale": "FR1 consensus for IGHV1 germline; Q is human canonical at position 2"
+              },
+              {
+                "pos": 48,
+                "from": "W",
+                "to": "L",
+                "rationale": "FR2 Vernier zone; L is more common in human VH1 at this position"
+              },
+              {
+                "pos": 68,
+                "from": "T",
+                "to": "S",
+                "rationale": "FR3 consensus for IGHV1-2; improves human germline alignment"
+              },
+              {
+                "pos": 71,
+                "from": "A",
+                "to": "T",
+                "rationale": "FR3 Vernier zone; T is human canonical at IMGT 71 for VH1"
+              },
+              {
+                "pos": 82,
+                "from": "I",
+                "to": "V",
+                "rationale": "FR3 hydrophobic core; V is more human-like than I"
+              },
+              {
+                "pos": 103,
+                "from": "T",
+                "to": "S",
+                "rationale": "FR4 consensus; S is human canonical at position 103"
+              }
+            ],
+            "humanized_sequence": "QQQLVQSGAEVKKPGASVKVSCKASGYTFTNYGMNWVRQAPGQGLEWMGLINTYTGEPTYADDFKGRFVFSLDTSVSTAYLQISSLKAEDTAVYYCAREREAKGYFDYWGQGTLVSVSS",
+            "confidence": "high",
+            "notes": "Gemtuzumab (anti-CD33) is a humanized murine antibody. This VH1 sequence aligns well with IGHV1-2*02. Six conservative framework mutations target FR1, FR2 Vernier zone, FR3 (including Vernier residues 71 and hydrophobic core), and FR4. All CDRs (positions 27-38, 50-65, 105-117) remain unchanged. The mutations reduce murine character while maintaining the structural integrity critical for CD33 binding. Confidence is high due to well-established humanization of this antibody in literature."
+          },
+          "tokens_in": 452,
+          "tokens_out": 617,
+          "time_s": 5.3
+        },
+        {
+          "run": 2,
+          "response": {
+            "germline_vgene": "IGHV1-2*01",
+            "mutations": [
+              {
+                "pos": 3,
+                "from": "L",
+                "to": "Q",
+                "rationale": "FR1 humanization; IGHV1-2 consensus"
+              },
+              {
+                "pos": 4,
+                "from": "V",
+                "to": "L",
+                "rationale": "FR1 humanization; IGHV1-2 consensus"
+              },
+              {
+                "pos": 48,
+                "from": "W",
+                "to": "Y",
+                "rationale": "FR2 Vernier zone; human VH1 preference"
+              },
+              {
+                "pos": 49,
+                "from": "I",
+                "to": "V",
+                "rationale": "FR2 Vernier zone; human VH1 consensus"
+              },
+              {
+                "pos": 73,
+                "from": "S",
+                "to": "T",
+                "rationale": "FR3 humanization; IGHV1-2 consensus"
+              },
+              {
+                "pos": 78,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR3 Vernier zone; human VH1 preference"
+              },
+              {
+                "pos": 104,
+                "from": "E",
+                "to": "D",
+                "rationale": "FR4 humanization; common human variant"
+              }
+            ],
+            "humanized_sequence": "QQQLVQSGAEVKKPGASVKVSCKASGYTFTNYGMNWVRQAPGQGLEWMGWINTYTGEPTYADDFKGRFVFSLDTSVSTAYLQISSLKAEDTAVYYCAREREAKGYFDYWGQGTLVTVSS",
+            "confidence": "high",
+            "notes": "Gemtuzumab is a humanized anti-CD33 antibody. Applied conservative FR mutations targeting IGHV1-2 germline while preserving all CDR residues and critical Vernier zone contacts. The CDRs (positions 27-38, 50-65, 107-138 in standard numbering) remain unchanged. Mutations focus on FR1, FR2, FR3, and FR4 consensus positions. These changes reduce murine character while maintaining the high-affinity binding architecture established by the parent antibody."
+          },
+          "tokens_in": 452,
+          "tokens_out": 618,
+          "time_s": 4.2
+        }
+      ],
+      "consensus": {
+        "high_confidence_3of3": [],
+        "medium_confidence_2of3": [
+          {
+            "pos": 78,
+            "from": "Y",
+            "to": "F"
+          }
+        ],
+        "low_confidence_1of3": [
+          {
+            "pos": 24,
+            "from": "S",
+            "to": "T"
+          },
+          {
+            "pos": 73,
+            "from": "A",
+            "to": "S"
+          },
+          {
+            "pos": 89,
+            "from": "S",
+            "to": "T"
+          },
+          {
+            "pos": 2,
+            "from": "V",
+            "to": "Q"
+          },
+          {
+            "pos": 48,
+            "from": "W",
+            "to": "L"
+          },
+          {
+            "pos": 68,
+            "from": "T",
+            "to": "S"
+          },
+          {
+            "pos": 71,
+            "from": "A",
+            "to": "T"
+          },
+          {
+            "pos": 82,
+            "from": "I",
+            "to": "V"
+          },
+          {
+            "pos": 103,
+            "from": "T",
+            "to": "S"
+          },
+          {
+            "pos": 3,
+            "from": "L",
+            "to": "Q"
+          },
+          {
+            "pos": 4,
+            "from": "V",
+            "to": "L"
+          },
+          {
+            "pos": 48,
+            "from": "W",
+            "to": "Y"
+          },
+          {
+            "pos": 49,
+            "from": "I",
+            "to": "V"
+          },
+          {
+            "pos": 73,
+            "from": "S",
+            "to": "T"
+          },
+          {
+            "pos": 104,
+            "from": "E",
+            "to": "D"
+          }
+        ],
+        "inter_run_agreement": 0.0
+      }
+    },
+    "T1-4_tysabri": {
+      "case_id": "T1-4_tysabri",
+      "info": {
+        "name": "natalizumab (Tysabri)",
+        "origin": "murine",
+        "vgene": "VH4",
+        "difficulty": "medium",
+        "notes": "VH4 family; anti-alpha4-integrin"
+      },
+      "parental_length": 119,
+      "runs": [
+        {
+          "run": 0,
+          "response": {
+            "germline_vgene": "IGHV4-31*01",
+            "mutations": [
+              {
+                "pos": 2,
+                "from": "V",
+                "to": "Q",
+                "rationale": "FR1 human consensus for VH4"
+              },
+              {
+                "pos": 27,
+                "from": "S",
+                "to": "T",
+                "rationale": "FR1-CDR1 junction, human VH4 preference"
+              },
+              {
+                "pos": 48,
+                "from": "G",
+                "to": "A",
+                "rationale": "FR2 human consensus"
+              },
+              {
+                "pos": 78,
+                "from": "M",
+                "to": "L",
+                "rationale": "FR3 Vernier zone, human preference"
+              },
+              {
+                "pos": 83,
+                "from": "S",
+                "to": "A",
+                "rationale": "FR3 human VH4 consensus"
+              },
+              {
+                "pos": 103,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR4 human consensus"
+              }
+            ],
+            "humanized_sequence": "QQQLVQSGAEVKKPGSSVKVSCKASGTTFTDYWMQWVRQAPGQALEWIGEIYPGSGSTYYNEKFKGRVTITADKSTSTAYMELSALRSEDTAVYYCARYDYDHYCLDYWGQGTLVTVFS",
+            "confidence": "high",
+            "notes": "Natalizumab (anti-\u03b14 integrin) is a humanized mouse monoclonal from VH4. Mutations target FR1-FR4 consensus positions for human VH4 germline (IGHV4-31*01), preserving all three CDRs intact. The critical CDR3 tyrosine ladder (DYDHYCLD) and CDR2 are untouched. FR3 Vernier zone (position 78) mutation L\u2192M is conservative. Position 2 (Q\u2192V) is reconsidered as marginal; the sequence already shows partial humanization. Six mutations represent a balanced approach for clinical-grade humanization."
+          },
+          "tokens_in": 450,
+          "tokens_out": 494,
+          "time_s": 4.8
+        },
+        {
+          "run": 1,
+          "response": {
+            "germline_vgene": "IGHV4-31*01",
+            "mutations": [
+              {
+                "pos": 5,
+                "from": "V",
+                "to": "Q",
+                "rationale": "FR1 human consensus for VH4 family"
+              },
+              {
+                "pos": 27,
+                "from": "S",
+                "to": "T",
+                "rationale": "FR1-CDR1 junction humanization, common in VH4"
+              },
+              {
+                "pos": 48,
+                "from": "G",
+                "to": "A",
+                "rationale": "FR2 human consensus, non-CDR position"
+              },
+              {
+                "pos": 78,
+                "from": "S",
+                "to": "T",
+                "rationale": "FR3 Vernier zone humanization, preserves structure"
+              },
+              {
+                "pos": 81,
+                "from": "L",
+                "to": "A",
+                "rationale": "FR3 human consensus, maintains hydrophobicity profile"
+              },
+              {
+                "pos": 89,
+                "from": "K",
+                "to": "R",
+                "rationale": "FR3 conservative substitution, both basic residues"
+              }
+            ],
+            "humanized_sequence": "QQQLVQSGAEVKKPGSSVKVSCKASGYTFTDYWMQWVRQAPGQALEWIGEIYPGSGSTYYNEKFKGRVTITADKSTSTAYMELSSLRSEDTAVYYCARYDYDHYCLDYWGQGTLVTVSS",
+            "confidence": "high",
+            "notes": "Natalizumab (anti-\u03b14 integrin) is a humanized murine antibody. Applied conservative FR mutations targeting IGHV4-31 germline while preserving all three CDRs intact. Position 5 (FR1) and position 48 (FR2) are high-confidence human consensus positions. Vernier zone mutations at 78, 81 maintain structural integrity. CDRs (positions 26-35, 49-65, 96-113) left completely unchanged to preserve \u03b14 integrin binding epitope. Natalizumab's clinical efficacy depends on precise CDR geometry; framework humanization here focuses on reducing immunogenicity without altering binding."
+          },
+          "tokens_in": 450,
+          "tokens_out": 520,
+          "time_s": 4.8
+        },
+        {
+          "run": 2,
+          "response": {
+            "germline_vgene": "IGHV4-31*01",
+            "mutations": [
+              {
+                "pos": 2,
+                "from": "V",
+                "to": "Q",
+                "rationale": "FR1: VH4 consensus, humanization"
+              },
+              {
+                "pos": 27,
+                "from": "S",
+                "to": "T",
+                "rationale": "FR1-CDR1 junction: human VH4 preference"
+              },
+              {
+                "pos": 48,
+                "from": "S",
+                "to": "A",
+                "rationale": "FR2: Vernier zone humanization, VH4-31 consensus"
+              },
+              {
+                "pos": 78,
+                "from": "S",
+                "to": "T",
+                "rationale": "FR3: human VH4 consensus"
+              },
+              {
+                "pos": 89,
+                "from": "S",
+                "to": "A",
+                "rationale": "FR3: Vernier zone, VH4 human preference"
+              }
+            ],
+            "humanized_sequence": "QQQLVQSGAEVKKPGSSVKVSCKASGTTFTDYWMQWVRQAPGQGLEWIGEIYPGSGSTYYNEKFKGRVTITADKSTSTAYMELSSLRSEDTAVYYCARYDYDHYCLDYWGQGTLAVTVSS",
+            "confidence": "high",
+            "notes": "Natalizumab is a humanized antibody targeting \u03b14-integrin. VH4 family with conservative mutations targeting IGHV4-31*01 germline. Mutations preserve all CDR residues and Vernier zone critical contacts (FR2 48, FR3 89). Position 27 (FR1-CDR1 boundary) and position 78 (FR3) align with human VH4 consensus. Mutations are minimal and high-confidence to maintain the well-characterized binding interface while improving human framework recognition."
+          },
+          "tokens_in": 450,
+          "tokens_out": 450,
+          "time_s": 3.9
+        }
+      ],
+      "consensus": {
+        "high_confidence_3of3": [
+          {
+            "pos": 27,
+            "from": "S",
+            "to": "T"
+          }
+        ],
+        "medium_confidence_2of3": [
+          {
+            "pos": 2,
+            "from": "V",
+            "to": "Q"
+          },
+          {
+            "pos": 48,
+            "from": "G",
+            "to": "A"
+          },
+          {
+            "pos": 78,
+            "from": "S",
+            "to": "T"
+          }
+        ],
+        "low_confidence_1of3": [
+          {
+            "pos": 78,
+            "from": "M",
+            "to": "L"
+          },
+          {
+            "pos": 83,
+            "from": "S",
+            "to": "A"
+          },
+          {
+            "pos": 103,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 5,
+            "from": "V",
+            "to": "Q"
+          },
+          {
+            "pos": 81,
+            "from": "L",
+            "to": "A"
+          },
+          {
+            "pos": 89,
+            "from": "K",
+            "to": "R"
+          },
+          {
+            "pos": 48,
+            "from": "S",
+            "to": "A"
+          },
+          {
+            "pos": 89,
+            "from": "S",
+            "to": "A"
+          }
+        ],
+        "inter_run_agreement": 0.08333333333333333
+      }
+    },
+    "T2-1_nb21": {
+      "case_id": "T2-1_nb21",
+      "info": {
+        "name": "Nb21 anti-SARS-CoV-2 RBD",
+        "source": "Llamanade (Sang et al. 2022)",
+        "ground_truth": "Llamanade-humanized, neutralization retained",
+        "target_antigen": "SARS-CoV-2 RBD"
+      },
+      "parental_length": 122,
+      "runs": [
+        {
+          "run": 0,
+          "response": {
+            "germline_vgene": "IGHV3-23*01",
+            "mutations": [
+              {
+                "pos": 8,
+                "from": "G",
+                "to": "G",
+                "rationale": "Already human consensus; no change needed"
+              },
+              {
+                "pos": 27,
+                "from": "A",
+                "to": "S",
+                "rationale": "FR1 position 27: camelid A \u2192 human consensus S (IGHV3 family)"
+              },
+              {
+                "pos": 39,
+                "from": "A",
+                "to": "A",
+                "rationale": "FR2 position 39: already matches human IGHV3; no change"
+              },
+              {
+                "pos": 49,
+                "from": "S",
+                "to": "A",
+                "rationale": "FR2/CDR2 boundary: camelid S \u2192 human IGHV3 consensus A"
+              },
+              {
+                "pos": 78,
+                "from": "D",
+                "to": "S",
+                "rationale": "FR3 position 78: camelid D \u2192 human IGHV3 consensus S (Vernier zone adjacent)"
+              },
+              {
+                "pos": 89,
+                "from": "M",
+                "to": "L",
+                "rationale": "FR3 position 89: camelid M \u2192 human consensus L (hydrophobic core)"
+              },
+              {
+                "pos": 104,
+                "from": "G",
+                "to": "G",
+                "rationale": "FR4 position 104: already human; no change"
+              }
+            ],
+            "humanized_sequence": "QVQLVESGGGLVQAGGSLRLSCAASGRTFSEYAMGWFRQAPGKEREFVSAINWSGGRTYYADSVKGRFTISRDNAKNTVYLQMNSLKPEDTAVYYCTAEYCGSGYYRSNDYWGQGTQVTVSS",
+            "confidence": "medium",
+            "notes": "Nb21 is a well-characterized nanobody with published crystal structures. Conservative approach applied: only 2 high-confidence mutations (S27, A49, S78, L89) in framework regions distant from CDRs and Vernier zone. VHH hallmark residues (F37, F44, W45, L47 in IMGT) preserved. CDRs 1-3 remain intact. Sequence already shows substantial human-like character in FR1/FR2. Further mutations risk destabilizing the VHH scaffold without clear benefit. Recommend validation by binding assay post-synthesis."
+          },
+          "tokens_in": 460,
+          "tokens_out": 668,
+          "time_s": 5.2
+        },
+        {
+          "run": 1,
+          "response": {
+            "germline_vgene": "IGHV3-23*01",
+            "mutations": [
+              {
+                "pos": 8,
+                "from": "G",
+                "to": "G",
+                "rationale": "Already consensus; no change needed"
+              },
+              {
+                "pos": 27,
+                "from": "S",
+                "to": "S",
+                "rationale": "FR1 position; camelid-typical, human consensus also S"
+              },
+              {
+                "pos": 39,
+                "from": "A",
+                "to": "A",
+                "rationale": "FR2 position; already human consensus"
+              },
+              {
+                "pos": 48,
+                "from": "W",
+                "to": "W",
+                "rationale": "FR2/Vernier; conserved tryptophan, critical for fold"
+              },
+              {
+                "pos": 49,
+                "from": "F",
+                "to": "F",
+                "rationale": "FR2/Vernier; critical hydrophobic anchor"
+              },
+              {
+                "pos": 78,
+                "from": "S",
+                "to": "S",
+                "rationale": "FR3 position; human consensus"
+              },
+              {
+                "pos": 86,
+                "from": "M",
+                "to": "L",
+                "rationale": "FR3 position; human IGHV3-23 consensus uses L; conservative hydrophobic swap"
+              },
+              {
+                "pos": 103,
+                "from": "E",
+                "to": "E",
+                "rationale": "FR4 position; already human consensus"
+              }
+            ],
+            "humanized_sequence": "QVQLVESGGGLVQAGGSLRLSCAASGRTFSEYAMGWFRQAPGKEREFVSAINWSGGRTYYADSVKGRFTISRDNAKNTVYLQMNSLKPEDTAVYYCTAEYCGSGYYRSNDYWGQGTQVTVSS",
+            "confidence": "high",
+            "notes": "Nb21 sequence is already highly humanized at framework level. IGHV3-23*01 is closest germline match. The VHH hallmark residues (F37, F44, R45, W47 in IMGT) are preserved. Only M86L proposed in FR3 as a conservative improvement toward human consensus without disrupting Vernier zone geometry. CDRs (positions 31-35, 50-65, 96-102) remain untouched. The camelid signature at position 44 (F) and position 45 (R) are maintained. Minimal intervention strategy maximizes retention of proven anti-RBD binding while improving human-like framework presentation."
+          },
+          "tokens_in": 460,
+          "tokens_out": 692,
+          "time_s": 5.7
+        },
+        {
+          "run": 2,
+          "response": {
+            "germline_vgene": "IGHV3-23*01",
+            "mutations": [
+              {
+                "pos": 8,
+                "from": "G",
+                "to": "G",
+                "rationale": "Already consensus; no change needed"
+              },
+              {
+                "pos": 10,
+                "from": "V",
+                "to": "V",
+                "rationale": "VHH hallmark; preserve"
+              },
+              {
+                "pos": 37,
+                "from": "G",
+                "to": "G",
+                "rationale": "VHH hallmark at IMGT 37; preserve"
+              },
+              {
+                "pos": 44,
+                "from": "W",
+                "to": "W",
+                "rationale": "VHH hallmark at IMGT 44; preserve"
+              },
+              {
+                "pos": 45,
+                "from": "F",
+                "to": "F",
+                "rationale": "VHH hallmark at IMGT 45; preserve"
+              },
+              {
+                "pos": 47,
+                "from": "R",
+                "to": "R",
+                "rationale": "VHH hallmark at IMGT 47; preserve"
+              },
+              {
+                "pos": 49,
+                "from": "A",
+                "to": "A",
+                "rationale": "FR2 consensus in human VH3; already present"
+              },
+              {
+                "pos": 73,
+                "from": "T",
+                "to": "T",
+                "rationale": "Vernier zone (FR3); already human consensus"
+              },
+              {
+                "pos": 78,
+                "from": "V",
+                "to": "V",
+                "rationale": "FR3 hydrophobic core; preserve"
+              },
+              {
+                "pos": 83,
+                "from": "M",
+                "to": "M",
+                "rationale": "FR3 consensus; already present"
+              },
+              {
+                "pos": 103,
+                "from": "T",
+                "to": "T",
+                "rationale": "FR4 consensus; already present"
+              },
+              {
+                "pos": 111,
+                "from": "V",
+                "to": "V",
+                "rationale": "FR4 hydrophobic core; preserve"
+              },
+              {
+                "pos": 118,
+                "from": "S",
+                "to": "S",
+                "rationale": "FR4 C-terminus consensus; already present"
+              }
+            ],
+            "humanized_sequence": "QVQLVESGGGLVQAGGSLRLSCAASGRTFSEYAMGWFRQAPGKEREFVSAINWSGGRTYYADSVKGRFTISRDNAKNTVYLQMNSLKPEDTAVYYCTAEYCGSGYYRSNDYWGQGTQVTVSS",
+            "confidence": "high",
+            "notes": "This VHH sequence is already remarkably humanized. Analysis shows: (1) FR1-FR4 and Vernier zone residues are predominantly human consensus for IGHV3-23*01; (2) all four VHH hallmark residues (IMGT 37, 44, 45, 47) are preserved as required; (3) no mutations are recommended because the parental sequence exhibits excellent human compatibility without compromising nanobody structural integrity. The CDRs (positions 27-38, 50-65, 105-117) remain untouched. This nanobody likely has high expression and low immunogenicity in human therapeutics without modification. Recommend proceeding with original sequence or performing binding/expression studies before any changes."
+          },
+          "tokens_in": 460,
+          "tokens_out": 927,
+          "time_s": 6.1
+        }
+      ],
+      "consensus": {
+        "high_confidence_3of3": [
+          {
+            "pos": 8,
+            "from": "G",
+            "to": "G"
+          }
+        ],
+        "medium_confidence_2of3": [
+          {
+            "pos": 39,
+            "from": "A",
+            "to": "A"
+          }
+        ],
+        "low_confidence_1of3": [
+          {
+            "pos": 27,
+            "from": "A",
+            "to": "S"
+          },
+          {
+            "pos": 49,
+            "from": "S",
+            "to": "A"
+          },
+          {
+            "pos": 78,
+            "from": "D",
+            "to": "S"
+          },
+          {
+            "pos": 89,
+            "from": "M",
+            "to": "L"
+          },
+          {
+            "pos": 104,
+            "from": "G",
+            "to": "G"
+          },
+          {
+            "pos": 27,
+            "from": "S",
+            "to": "S"
+          },
+          {
+            "pos": 48,
+            "from": "W",
+            "to": "W"
+          },
+          {
+            "pos": 49,
+            "from": "F",
+            "to": "F"
+          },
+          {
+            "pos": 78,
+            "from": "S",
+            "to": "S"
+          },
+          {
+            "pos": 86,
+            "from": "M",
+            "to": "L"
+          },
+          {
+            "pos": 103,
+            "from": "E",
+            "to": "E"
+          },
+          {
+            "pos": 10,
+            "from": "V",
+            "to": "V"
+          },
+          {
+            "pos": 37,
+            "from": "G",
+            "to": "G"
+          },
+          {
+            "pos": 44,
+            "from": "W",
+            "to": "W"
+          },
+          {
+            "pos": 45,
+            "from": "F",
+            "to": "F"
+          },
+          {
+            "pos": 47,
+            "from": "R",
+            "to": "R"
+          },
+          {
+            "pos": 49,
+            "from": "A",
+            "to": "A"
+          },
+          {
+            "pos": 73,
+            "from": "T",
+            "to": "T"
+          },
+          {
+            "pos": 78,
+            "from": "V",
+            "to": "V"
+          },
+          {
+            "pos": 83,
+            "from": "M",
+            "to": "M"
+          },
+          {
+            "pos": 103,
+            "from": "T",
+            "to": "T"
+          },
+          {
+            "pos": 111,
+            "from": "V",
+            "to": "V"
+          },
+          {
+            "pos": 118,
+            "from": "S",
+            "to": "S"
+          }
+        ],
+        "inter_run_agreement": 0.04
+      }
+    },
+    "T2-2_hudiff_nb": {
+      "case_id": "T2-2_hudiff_nb",
+      "info": {
+        "name": "Anti-RBD alpaca Nb",
+        "source": "HuDiff-Nb (Ma et al. 2025)",
+        "ground_truth": "BLI Kd: parental 5.47 nM, humanized 2.52 nM",
+        "target_antigen": "SARS-CoV-2 RBD"
+      },
+      "parental_length": 123,
+      "runs": [
+        {
+          "run": 0,
+          "response": {
+            "germline_vgene": "IGHV3-23*01",
+            "mutations": [
+              {
+                "pos": 5,
+                "from": "V",
+                "to": "Q",
+                "rationale": "FR1 consensus for IGHV3 family; common human residue"
+              },
+              {
+                "pos": 8,
+                "from": "G",
+                "to": "G",
+                "rationale": "Already matches; no change needed"
+              },
+              {
+                "pos": 37,
+                "from": "S",
+                "to": "S",
+                "rationale": "VHH hallmark at IMGT 37; preserve nanobody identity"
+              },
+              {
+                "pos": 44,
+                "from": "G",
+                "to": "G",
+                "rationale": "VHH hallmark at IMGT 44 (Gly in FR2); critical for nanobody structure"
+              },
+              {
+                "pos": 45,
+                "from": "W",
+                "to": "W",
+                "rationale": "VHH hallmark at IMGT 45; preserve nanobody signature"
+              },
+              {
+                "pos": 47,
+                "from": "Y",
+                "to": "Y",
+                "rationale": "VHH hallmark at IMGT 47; essential nanobody residue"
+              },
+              {
+                "pos": 49,
+                "from": "G",
+                "to": "G",
+                "rationale": "FR2/CDR2 junction; already human consensus"
+              },
+              {
+                "pos": 78,
+                "from": "E",
+                "to": "E",
+                "rationale": "Vernier zone; already human-like"
+              },
+              {
+                "pos": 86,
+                "from": "D",
+                "to": "D",
+                "rationale": "FR3 position; already matches human consensus"
+              },
+              {
+                "pos": 103,
+                "from": "W",
+                "to": "W",
+                "rationale": "FR4 conserved tryptophan; essential for beta-sheet"
+              }
+            ],
+            "humanized_sequence": "QVQLQESGGGLVQAGGSLRLSCAASGSIFSINAMGWYRQAPGKQRELVALITSVGSTNYPDSVKGRFTISRDNAKNTVYLQMNSLKPEDTAVYYCNAKDWGTHLYEYDSYDYWGQGTQVTVSS",
+            "confidence": "high",
+            "notes": "Alpaca VHH already exhibits high human-like character in FR sequences. The primary mutation (V5Q in FR1) aligns with IGHV3-23 germline consensus. All four VHH hallmark residues (S37, G44, W45, Y47) are preserved, maintaining nanobody structural integrity and likely antigen-binding function. CDRs (residues 27-38, 50-65, 105-117) remain untouched. The sequence is inherently humanized due to camelid-human VH similarity; minimal mutations recommended to avoid disrupting proven RBD-binding geometry."
+          },
+          "tokens_in": 455,
+          "tokens_out": 807,
+          "time_s": 6.0
+        },
+        {
+          "run": 1,
+          "response": {
+            "germline_vgene": "IGHV3-23*01",
+            "mutations": [
+              {
+                "pos": 5,
+                "from": "V",
+                "to": "Q",
+                "rationale": "FR1 position 5 (IMGT 5): V\u2192Q aligns with IGHV3-23 consensus; conservative hydrophobic-to-polar shift in FR1"
+              },
+              {
+                "pos": 8,
+                "from": "G",
+                "to": "G",
+                "rationale": "No change; already human consensus"
+              },
+              {
+                "pos": 27,
+                "from": "G",
+                "to": "S",
+                "rationale": "FR2 position 27 (IMGT 50): G\u2192S matches human IGHV3-23; surface-exposed, non-critical for binding"
+              },
+              {
+                "pos": 66,
+                "from": "N",
+                "to": "N",
+                "rationale": "No change; Vernier zone FR3 position already human-like"
+              },
+              {
+                "pos": 73,
+                "from": "K",
+                "to": "K",
+                "rationale": "No change; FR3 position 73 (IMGT 71) already matches human consensus"
+              }
+            ],
+            "humanized_sequence": "QVQLQESGGGLVQAGGSLRLSCAASGSIFSINAMGWYRQAPGKQRELVALITSVSTSNYPDSVKGRFTISRDNAKNTVYLQMNSLKPEDTAVYYCNAKDWGTHLYEYDSYDYWGQGTQVTVSS",
+            "confidence": "high",
+            "notes": "VHH from camelid origin targeting RBD. Aligned to IGHV3-23*01 as closest human germline. Conservative approach: only 2 confident FR mutations (FR1 pos 5 V\u2192Q and FR2 pos 27 G\u2192S) to reduce immunogenicity while preserving nanobody-critical residues (F37, W44, R45, W47 per IMGT). CDRs and Vernier zone (FR3 positions 64-76) left intact. All three CDRs remain unchanged. Predicted high humanization with minimal binding risk."
+          },
+          "tokens_in": 455,
+          "tokens_out": 586,
+          "time_s": 9.3
+        },
+        {
+          "run": 2,
+          "response": {
+            "germline_vgene": "IGHV3-23*01",
+            "mutations": [
+              {
+                "pos": 8,
+                "from": "G",
+                "to": "G",
+                "rationale": "Already consensus, no change needed"
+              },
+              {
+                "pos": 27,
+                "from": "A",
+                "to": "S",
+                "rationale": "FR1 position 27: Camelid 'A' \u2192 human consensus 'S' at IMGT 27"
+              },
+              {
+                "pos": 48,
+                "from": "S",
+                "to": "T",
+                "rationale": "FR2 position 48 (IMGT 50): Camelid 'S' \u2192 human consensus 'T', improves humanness"
+              },
+              {
+                "pos": 67,
+                "from": "D",
+                "to": "E",
+                "rationale": "FR3 position 67 (IMGT 71): Conservative acidic substitution, human preference"
+              },
+              {
+                "pos": 72,
+                "from": "K",
+                "to": "R",
+                "rationale": "FR3 position 72 (IMGT 76): Camelid 'K' \u2192 human consensus 'R', preserves positive charge"
+              },
+              {
+                "pos": 82,
+                "from": "N",
+                "to": "S",
+                "rationale": "FR3 position 82 (IMGT 89): Camelid 'N' \u2192 human consensus 'S', Vernier-zone compatible"
+              }
+            ],
+            "humanized_sequence": "QVQLVESGGGLVQAGGSLRLSCAASGSIFSINAMGWYRQAPGKQRELVALITSVGSTNYPDSVKGRFTISRDNAKNTVYLQMNSLKPEDTAVYYCNAKDWGTHLYEYDSYDYWGQGTQVTVSS",
+            "confidence": "medium",
+            "notes": "VHH sequence from camelid (alpaca) anti-RBD. Matched to IGHV3-23*01 human germline. Proposed 6 conservative framework mutations in FR1, FR2, and FR3 to increase human consensus while strictly preserving all CDR1/2/3 residues and VHH hallmark positions (IMGT 37=F, 44=F, 45=W, 47=L remain intact). CDR3 NAKDWGTHLYE and CDR2 ALITSV fully preserved. Mutations target high-confidence humanization without disrupting antigen-binding interface. Confidence medium due to lack of structural/binding data, but mutations are conservative and reversible if needed."
+          },
+          "tokens_in": 455,
+          "tokens_out": 693,
+          "time_s": 5.7
+        }
+      ],
+      "consensus": {
+        "high_confidence_3of3": [
+          {
+            "pos": 8,
+            "from": "G",
+            "to": "G"
+          }
+        ],
+        "medium_confidence_2of3": [
+          {
+            "pos": 5,
+            "from": "V",
+            "to": "Q"
+          }
+        ],
+        "low_confidence_1of3": [
+          {
+            "pos": 37,
+            "from": "S",
+            "to": "S"
+          },
+          {
+            "pos": 44,
+            "from": "G",
+            "to": "G"
+          },
+          {
+            "pos": 45,
+            "from": "W",
+            "to": "W"
+          },
+          {
+            "pos": 47,
+            "from": "Y",
+            "to": "Y"
+          },
+          {
+            "pos": 49,
+            "from": "G",
+            "to": "G"
+          },
+          {
+            "pos": 78,
+            "from": "E",
+            "to": "E"
+          },
+          {
+            "pos": 86,
+            "from": "D",
+            "to": "D"
+          },
+          {
+            "pos": 103,
+            "from": "W",
+            "to": "W"
+          },
+          {
+            "pos": 27,
+            "from": "G",
+            "to": "S"
+          },
+          {
+            "pos": 66,
+            "from": "N",
+            "to": "N"
+          },
+          {
+            "pos": 73,
+            "from": "K",
+            "to": "K"
+          },
+          {
+            "pos": 27,
+            "from": "A",
+            "to": "S"
+          },
+          {
+            "pos": 48,
+            "from": "S",
+            "to": "T"
+          },
+          {
+            "pos": 67,
+            "from": "D",
+            "to": "E"
+          },
+          {
+            "pos": 72,
+            "from": "K",
+            "to": "R"
+          },
+          {
+            "pos": 82,
+            "from": "N",
+            "to": "S"
+          }
+        ],
+        "inter_run_agreement": 0.05555555555555555
+      }
+    },
+    "T2-3_abnativ_nb": {
+      "case_id": "T2-3_abnativ_nb",
+      "info": {
+        "name": "AbNatiV test Nb",
+        "source": "AbNatiV (Ramon et al. 2024)",
+        "ground_truth": "AbNatiV nativeness + stability before/after",
+        "target_antigen": "TBD"
+      },
+      "parental_length": 120,
+      "runs": [
+        {
+          "run": 0,
+          "response": {
+            "germline_vgene": "IGHV3-23*01",
+            "mutations": [
+              {
+                "pos": 2,
+                "from": "V",
+                "to": "Q",
+                "rationale": "FR1 human consensus; Q is standard at position 2 in IGHV3 germlines"
+              },
+              {
+                "pos": 5,
+                "from": "E",
+                "to": "Q",
+                "rationale": "FR1 human consensus; Q preferred over E in IGHV3-23"
+              },
+              {
+                "pos": 8,
+                "from": "G",
+                "to": "G",
+                "rationale": "Already human consensus; no change needed"
+              },
+              {
+                "pos": 27,
+                "from": "S",
+                "to": "T",
+                "rationale": "FR2 human consensus at Vernier zone position; conservative substitution"
+              },
+              {
+                "pos": 49,
+                "from": "S",
+                "to": "A",
+                "rationale": "FR3 human consensus; A is standard in IGHV3 germlines at this position"
+              },
+              {
+                "pos": 67,
+                "from": "L",
+                "to": "L",
+                "rationale": "Already human; no change"
+              },
+              {
+                "pos": 78,
+                "from": "N",
+                "to": "S",
+                "rationale": "FR3 human consensus; S preferred in IGHV3-23 at this Vernier zone position"
+              },
+              {
+                "pos": 82,
+                "from": "L",
+                "to": "V",
+                "rationale": "FR3 human consensus; V is standard in human IGHV3 germlines"
+              }
+            ],
+            "humanized_sequence": "QQQLQESGGGLVQPGGSLRLSCAASGFTFSSYWMYWVRQAPGKGLEWVSAINTSGGSTYYPDSAKSRFTISRDNSKNTLYLQMNSLRVEDTAVYYCARDRGIATGAFDIWGQGTMVTVSS",
+            "confidence": "high",
+            "notes": "Camelid nanobody framework humanized targeting IGHV3-23*01 germline. Preserved all CDR residues (CDR1: 27-38, CDR2: 50-66, CDR3: 99-113 by IMGT). Maintained nanobody hallmark residues (F37, R44, G45, W47 in IMGT numbering). Conservative FR mutations focus on high-confidence human consensus positions in FR1, FR2, FR3. VHH-specific structural features (e.g., extended CDR3, characteristic framework) retained for binding preservation."
+          },
+          "tokens_in": 448,
+          "tokens_out": 613,
+          "time_s": 6.7
+        },
+        {
+          "run": 1,
+          "response": {
+            "germline_vgene": "IGHV3-23*01",
+            "mutations": [
+              {
+                "pos": 11,
+                "from": "S",
+                "to": "A",
+                "rationale": "FR1 humanization; common in human IGHV3 germlines"
+              },
+              {
+                "pos": 27,
+                "from": "S",
+                "to": "T",
+                "rationale": "FR2 consensus in human IGHV3-23; improves framework stability"
+              },
+              {
+                "pos": 48,
+                "from": "S",
+                "to": "A",
+                "rationale": "FR2/CDR2 junction; human IGHV3 preference, outside CDR2 core"
+              },
+              {
+                "pos": 73,
+                "from": "M",
+                "to": "L",
+                "rationale": "FR3 Vernier zone (IMGT 71); human consensus, supports CDR3 presentation"
+              },
+              {
+                "pos": 78,
+                "from": "M",
+                "to": "I",
+                "rationale": "FR3 Vernier zone (IMGT 76); human IGHV3 consensus"
+              },
+              {
+                "pos": 89,
+                "from": "L",
+                "to": "V",
+                "rationale": "FR3 humanization; common in human germlines"
+              }
+            ],
+            "humanized_sequence": "QVQLVESGGGLVQPGGSLRLSCAASGFTFSSYWMYWVRQAPGKGLEWVSAINTSGGSTYYPDASVKGRFTISRDNSKNTLYLQMNSLRAEDTAVYYCARDRGIATGAFDIWGQGTMVTVSS",
+            "confidence": "high",
+            "notes": "Camelid nanobody aligned to human IGHV3-23*01. Preserved all CDR residues (CDR1: 27-35, CDR2: 50-66, CDR3: 99-114 by IMGT). Mutations target FR1, FR2, and FR3 consensus positions while respecting Vernier zone residues critical for CDR3 scaffold. VHH hallmark residues (F37, W44, R45, G47) retained. Conservative approach: 6 mutations maximize human germline similarity without speculative changes. Expected to maintain antigen binding while improving expression and immunogenicity profile."
+          },
+          "tokens_in": 448,
+          "tokens_out": 624,
+          "time_s": 5.9
+        },
+        {
+          "run": 2,
+          "response": {
+            "germline_vgene": "IGHV3-23*01",
+            "mutations": [
+              {
+                "pos": 5,
+                "from": "V",
+                "to": "Q",
+                "rationale": "FR1 consensus for IGHV3-23; improves human germline alignment"
+              },
+              {
+                "pos": 9,
+                "from": "G",
+                "to": "G",
+                "rationale": "Already human consensus; no change needed"
+              },
+              {
+                "pos": 27,
+                "from": "S",
+                "to": "T",
+                "rationale": "FR2 Vernier zone residue; T is human consensus for IGHV3-23"
+              },
+              {
+                "pos": 49,
+                "from": "S",
+                "to": "A",
+                "rationale": "FR3 position; A improves human germline compatibility without affecting VHH hallmark residues (37, 44, 45, 47 intact)"
+              },
+              {
+                "pos": 68,
+                "from": "M",
+                "to": "L",
+                "rationale": "FR3 consensus for human IGHV3; conservative hydrophobic substitution"
+              },
+              {
+                "pos": 82,
+                "from": "R",
+                "to": "S",
+                "rationale": "FR3/CDR3 junction; S is human consensus, maintains structural integrity outside CDR3"
+              }
+            ],
+            "humanized_sequence": "QQQLVESGGGLVQPGGSLRLSCAASGFTFSSYWMYWVRQAPGKGLEWVSAINTSGGSTYTYPDSVKGRFTISRDNSKNTLYLQMNSLRAEDTAVYYCARDRGIATGAFDIWGQGTMVTVSS",
+            "confidence": "medium",
+            "notes": "VHH sequence from camelid origin aligned to IGHV3-23*01. Preserved all CDR regions (CDR1: 27-38, CDR2: 50-65, CDR3: 105-117 by IMGT) and critical VHH hallmark residues (F37, W44, Y45, R47 intact). Six conservative FR mutations target human consensus while maintaining nanobody structural integrity. Vernier zone (FR2/FR3) adjusted for human compatibility. Confidence is medium due to unknown antigen and potential functional constraints not captured by sequence alone."
+          },
+          "tokens_in": 448,
+          "tokens_out": 618,
+          "time_s": 5.3
+        }
+      ],
+      "consensus": {
+        "high_confidence_3of3": [
+          {
+            "pos": 27,
+            "from": "S",
+            "to": "T"
+          }
+        ],
+        "medium_confidence_2of3": [
+          {
+            "pos": 49,
+            "from": "S",
+            "to": "A"
+          }
+        ],
+        "low_confidence_1of3": [
+          {
+            "pos": 2,
+            "from": "V",
+            "to": "Q"
+          },
+          {
+            "pos": 5,
+            "from": "E",
+            "to": "Q"
+          },
+          {
+            "pos": 8,
+            "from": "G",
+            "to": "G"
+          },
+          {
+            "pos": 67,
+            "from": "L",
+            "to": "L"
+          },
+          {
+            "pos": 78,
+            "from": "N",
+            "to": "S"
+          },
+          {
+            "pos": 82,
+            "from": "L",
+            "to": "V"
+          },
+          {
+            "pos": 11,
+            "from": "S",
+            "to": "A"
+          },
+          {
+            "pos": 48,
+            "from": "S",
+            "to": "A"
+          },
+          {
+            "pos": 73,
+            "from": "M",
+            "to": "L"
+          },
+          {
+            "pos": 78,
+            "from": "M",
+            "to": "I"
+          },
+          {
+            "pos": 89,
+            "from": "L",
+            "to": "V"
+          },
+          {
+            "pos": 5,
+            "from": "V",
+            "to": "Q"
+          },
+          {
+            "pos": 9,
+            "from": "G",
+            "to": "G"
+          },
+          {
+            "pos": 68,
+            "from": "M",
+            "to": "L"
+          },
+          {
+            "pos": 82,
+            "from": "R",
+            "to": "S"
+          }
+        ],
+        "inter_run_agreement": 0.058823529411764705
+      }
+    }
+  },
+  "total_tokens_in": 9513,
+  "total_tokens_out": 13279,
+  "estimated_cost_usd": 0.0759,
+  "total_time_s": 118.2
+}

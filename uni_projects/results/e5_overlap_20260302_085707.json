@@ -1,0 +1,451 @@
+{
+  "experiment": "E5_mutation_overlap",
+  "analysis": {
+    "T1-1_campath": {
+      "case_id": "T1-1_campath",
+      "n_experimental_mutations": 37,
+      "llm_only_r0": {
+        "n_proposed": 8,
+        "OR": 0.0,
+        "AOR": 0.125,
+        "mutations": [
+          [
+            3,
+            "K",
+            "V"
+          ],
+          [
+            4,
+            "L",
+            "V"
+          ],
+          [
+            5,
+            "L",
+            "D"
+          ],
+          [
+            6,
+            "E",
+            "V"
+          ],
+          [
+            9,
+            "G",
+            "V"
+          ],
+          [
+            54,
+            "K",
+            "R"
+          ],
+          [
+            57,
+            "G",
+            "R"
+          ],
+          [
+            78,
+            "Q",
+            "R"
+          ]
+        ]
+      },
+      "llm_only_r1": {
+        "n_proposed": 6,
+        "OR": 0.0,
+        "AOR": 0.0,
+        "mutations": [
+          [
+            3,
+            "K",
+            "V"
+          ],
+          [
+            5,
+            "L",
+            "V"
+          ],
+          [
+            19,
+            "R",
+            "K"
+          ],
+          [
+            50,
+            "F",
+            "Y"
+          ],
+          [
+            81,
+            "L",
+            "V"
+          ],
+          [
+            121,
+            "S",
+            "F"
+          ]
+        ]
+      },
+      "llm_only_r2": {
+        "n_proposed": 3,
+        "OR": 0.0,
+        "AOR": 0.0,
+        "mutations": [
+          [
+            3,
+            "K",
+            "V"
+          ],
+          [
+            5,
+            "L",
+            "V"
+          ],
+          [
+            9,
+            "G",
+            "S"
+          ]
+        ]
+      }
+    },
+    "T1-2_herceptin": {
+      "case_id": "T1-2_herceptin",
+      "n_experimental_mutations": 66,
+      "llm_only_r0": {
+        "n_proposed": 5,
+        "OR": 0.4,
+        "AOR": 0.4,
+        "mutations": [
+          [
+            3,
+            "Q",
+            "V"
+          ],
+          [
+            5,
+            "Q",
+            "T"
+          ],
+          [
+            38,
+            "K",
+            "R"
+          ],
+          [
+            43,
+            "K",
+            "R"
+          ],
+          [
+            67,
+            "K",
+            "R"
+          ]
+        ]
+      },
+      "llm_only_r1": {
+        "error": "length mismatch: 111 vs 120"
+      },
+      "llm_only_r2": {
+        "n_proposed": 7,
+        "OR": 0.4286,
+        "AOR": 0.5714,
+        "mutations": [
+          [
+            3,
+            "Q",
+            "V"
+          ],
+          [
+            5,
+            "Q",
+            "V"
+          ],
+          [
+            7,
+            "S",
+            "T"
+          ],
+          [
+            10,
+            "E",
+            "G"
+          ],
+          [
+            20,
+            "I",
+            "V"
+          ],
+          [
+            38,
+            "K",
+            "R"
+          ],
+          [
+            44,
+            "S",
+            "V"
+          ]
+        ]
+      }
+    },
+    "T1-3_mylotarg": {
+      "case_id": "T1-3_mylotarg",
+      "n_experimental_mutations": 10,
+      "llm_only_r0": {
+        "error": "length mismatch: 118 vs 119"
+      },
+      "llm_only_r1": {
+        "error": "length mismatch: 121 vs 119"
+      },
+      "llm_only_r2": {
+        "n_proposed": 8,
+        "OR": 0.0,
+        "AOR": 0.0,
+        "mutations": [
+          [
+            1,
+            "Q",
+            "E"
+          ],
+          [
+            3,
+            "Q",
+            "N"
+          ],
+          [
+            4,
+            "L",
+            "Q"
+          ],
+          [
+            13,
+            "K",
+            "R"
+          ],
+          [
+            19,
+            "K",
+            "R"
+          ],
+          [
+            37,
+            "V",
+            "F"
+          ],
+          [
+            50,
+            "W",
+            "F"
+          ],
+          [
+            119,
+            "S",
+            "R"
+          ]
+        ]
+      }
+    },
+    "T1-4_tysabri": {
+      "case_id": "T1-4_tysabri",
+      "n_experimental_mutations": 0,
+      "llm_only_r0": {
+        "n_proposed": 7,
+        "OR": 0.0,
+        "AOR": 0.0,
+        "mutations": [
+          [
+            2,
+            "V",
+            "E"
+          ],
+          [
+            3,
+            "Q",
+            "D"
+          ],
+          [
+            6,
+            "Q",
+            "T"
+          ],
+          [
+            7,
+            "S",
+            "N"
+          ],
+          [
+            19,
+            "K",
+            "N"
+          ],
+          [
+            36,
+            "W",
+            "F"
+          ],
+          [
+            119,
+            "S",
+            "I"
+          ]
+        ]
+      },
+      "llm_only_r1": {
+        "n_proposed": 3,
+        "OR": 0.0,
+        "AOR": 0.0,
+        "mutations": [
+          [
+            3,
+            "Q",
+            "T"
+          ],
+          [
+            7,
+            "S",
+            "T"
+          ],
+          [
+            16,
+            "S",
+            "T"
+          ]
+        ]
+      },
+      "llm_only_r2": {
+        "n_proposed": 10,
+        "OR": 0.0,
+        "AOR": 0.0,
+        "mutations": [
+          [
+            3,
+            "Q",
+            "V"
+          ],
+          [
+            6,
+            "Q",
+            "R"
+          ],
+          [
+            12,
+            "K",
+            "R"
+          ],
+          [
+            19,
+            "K",
+            "R"
+          ],
+          [
+            50,
+            "E",
+            "D"
+          ],
+          [
+            51,
+            "I",
+            "V"
+          ],
+          [
+            61,
+            "N",
+            "S"
+          ],
+          [
+            82,
+            "E",
+            "G"
+          ],
+          [
+            86,
+            "L",
+            "F"
+          ],
+          [
+            88,
+            "S",
+            "T"
+          ]
+        ]
+      }
+    },
+    "T2-1_nb21": {
+      "case_id": "T2-1_nb21",
+      "llm_only_r0": {
+        "n_mutations": 7,
+        "hallmark_mutations": [
+          [
+            44,
+            "E",
+            "D"
+          ],
+          [
+            46,
+            "E",
+            "R"
+          ]
+        ],
+        "hallmark_preserved": false,
+        "fr2_mutations": 2,
+        "fr2_hydro_to_hydrophilic": 0
+      },
+      "llm_only_r1": {
+        "error": "length mismatch"
+      },
+      "llm_only_r2": {
+        "error": "length mismatch"
+      }
+    },
+    "T2-2_hudiff_nb": {
+      "case_id": "T2-2_hudiff_nb",
+      "llm_only_r0": {
+        "error": "length mismatch"
+      },
+      "llm_only_r1": {
+        "n_mutations": 3,
+        "hallmark_mutations": [],
+        "hallmark_preserved": true,
+        "fr2_mutations": 0,
+        "fr2_hydro_to_hydrophilic": 0
+      },
+      "llm_only_r2": {
+        "n_mutations": 4,
+        "hallmark_mutations": [],
+        "hallmark_preserved": true,
+        "fr2_mutations": 0,
+        "fr2_hydro_to_hydrophilic": 0
+      }
+    },
+    "T2-3_abnativ_nb": {
+      "case_id": "T2-3_abnativ_nb",
+      "llm_only_r0": {
+        "n_mutations": 1,
+        "hallmark_mutations": [],
+        "hallmark_preserved": true,
+        "fr2_mutations": 0,
+        "fr2_hydro_to_hydrophilic": 0
+      },
+      "llm_only_r1": {
+        "error": "length mismatch"
+      },
+      "llm_only_r2": {
+        "n_mutations": 4,
+        "hallmark_mutations": [],
+        "hallmark_preserved": true,
+        "fr2_mutations": 0,
+        "fr2_hydro_to_hydrophilic": 0
+      }
+    }
+  },
+  "summary": {
+    "mean_OR": 0.0921,
+    "mean_AOR": 0.1218,
+    "random_baseline_OR": 0.02,
+    "random_baseline_AOR": 0.05
+  }
+}

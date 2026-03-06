@@ -1,0 +1,4420 @@
+{
+  "experiment": "E2_llm_only_ablation",
+  "model": "gpt-4.1-mini-2025-04-14",
+  "temperature": 0.7,
+  "runs_per_case": 3,
+  "cases": {
+    "T1-1_campath": {
+      "case_id": "T1-1_campath",
+      "info": {
+        "name": "alemtuzumab (Campath-1H)",
+        "origin": "rat",
+        "vgene": "VH3",
+        "difficulty": "hard",
+        "notes": "39 experimental VH mutations; high ADA despite humanization"
+      },
+      "parental_length": 121,
+      "runs": [
+        {
+          "run": 0,
+          "response": {
+            "germline_vgene": "IGHV3-23*01",
+            "mutations": [
+              {
+                "pos": 3,
+                "from": "K",
+                "to": "V",
+                "rationale": "FR1 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 4,
+                "from": "L",
+                "to": "V",
+                "rationale": "FR1 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 7,
+                "from": "E",
+                "to": "D",
+                "rationale": "FR1 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 10,
+                "from": "G",
+                "to": "V",
+                "rationale": "FR1 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 14,
+                "from": "L",
+                "to": "V",
+                "rationale": "FR2 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 26,
+                "from": "F",
+                "to": "Y",
+                "rationale": "FR2 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 27,
+                "from": "T",
+                "to": "A",
+                "rationale": "FR2 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 39,
+                "from": "T",
+                "to": "V",
+                "rationale": "FR2 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 43,
+                "from": "G",
+                "to": "A",
+                "rationale": "FR2 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 52,
+                "from": "T",
+                "to": "A",
+                "rationale": "FR2 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 55,
+                "from": "K",
+                "to": "R",
+                "rationale": "FR2 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 66,
+                "from": "T",
+                "to": "A",
+                "rationale": "FR3 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 68,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR3 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 71,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR3 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 74,
+                "from": "L",
+                "to": "V",
+                "rationale": "FR3 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 83,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR3 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 84,
+                "from": "L",
+                "to": "V",
+                "rationale": "FR3 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 91,
+                "from": "T",
+                "to": "A",
+                "rationale": "FR3 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 92,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR3 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 106,
+                "from": "G",
+                "to": "A",
+                "rationale": "FR4 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 109,
+                "from": "S",
+                "to": "T",
+                "rationale": "FR4 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 111,
+                "from": "L",
+                "to": "V",
+                "rationale": "FR4 consensus in human IGHV3-23"
+              }
+            ],
+            "humanized_sequence": "EVVVDVSGVGLVQPGGSMRLSCAGSGFTFTDFYMNWIRQPAGKAPEWLGFIRDRAKRYTTEYNPSVKGRFTISRDNTRNMLYLQMNTLRAEDTATYYCAREGHTAAPFDYWGQGSLVTVSS",
+            "confidence": "high",
+            "notes": "Targeted human IGHV3-23*01 germline with conservative framework mutations, preserving CDRs and critical binding residues. Mutations align well with human FR consensus sequences, minimizing impact on antigen binding."
+          },
+          "tokens_in": 389,
+          "tokens_out": 928,
+          "time_s": 13.7
+        },
+        {
+          "run": 1,
+          "response": {
+            "germline_vgene": "IGHV3-23*01",
+            "mutations": [
+              {
+                "pos": 3,
+                "from": "K",
+                "to": "V",
+                "rationale": "FR1 consensus to human IGHV3-23 germline"
+              },
+              {
+                "pos": 5,
+                "from": "L",
+                "to": "V",
+                "rationale": "FR1 consensus to human IGHV3-23 germline"
+              },
+              {
+                "pos": 14,
+                "from": "R",
+                "to": "K",
+                "rationale": "FR1 consensus to human IGHV3-23 germline"
+              },
+              {
+                "pos": 17,
+                "from": "M",
+                "to": "I",
+                "rationale": "FR1 consensus to human IGHV3-23 germline"
+              },
+              {
+                "pos": 22,
+                "from": "S",
+                "to": "T",
+                "rationale": "FR1 consensus to human IGHV3-23 germline"
+              },
+              {
+                "pos": 38,
+                "from": "T",
+                "to": "A",
+                "rationale": "FR2 consensus to human IGHV3-23 germline"
+              },
+              {
+                "pos": 39,
+                "from": "F",
+                "to": "Y",
+                "rationale": "FR2 consensus to human IGHV3-23 germline"
+              },
+              {
+                "pos": 43,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR2 consensus to human IGHV3-23 germline"
+              },
+              {
+                "pos": 49,
+                "from": "E",
+                "to": "D",
+                "rationale": "FR2 consensus to human IGHV3-23 germline"
+              },
+              {
+                "pos": 64,
+                "from": "N",
+                "to": "S",
+                "rationale": "FR3 consensus to human IGHV3-23 germline"
+              },
+              {
+                "pos": 68,
+                "from": "T",
+                "to": "A",
+                "rationale": "FR3 consensus to human IGHV3-23 germline"
+              },
+              {
+                "pos": 71,
+                "from": "L",
+                "to": "V",
+                "rationale": "FR3 consensus to human IGHV3-23 germline"
+              },
+              {
+                "pos": 73,
+                "from": "R",
+                "to": "K",
+                "rationale": "FR3 consensus to human IGHV3-23 germline"
+              },
+              {
+                "pos": 75,
+                "from": "A",
+                "to": "S",
+                "rationale": "FR3 consensus to human IGHV3-23 germline"
+              },
+              {
+                "pos": 85,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR3 consensus to human IGHV3-23 germline"
+              },
+              {
+                "pos": 103,
+                "from": "W",
+                "to": "F",
+                "rationale": "FR4 consensus to human IGHV3-23 germline"
+              },
+              {
+                "pos": 104,
+                "from": "G",
+                "to": "A",
+                "rationale": "FR4 consensus to human IGHV3-23 germline"
+              }
+            ],
+            "humanized_sequence": "EVVLVESGGGLVQPGGSMKLSCAGSGFTFTDFYMNWIRQPAGKAPEWLGYIRDKAKGYTTEYNPSVKGRFTISRDNTQNMVYLQMNTLRAEDTATYYCAREGHTAAPFDYWGQGSLVTVSF",
+            "confidence": "high",
+            "notes": "Aligned to closest human IGHV3-23*01 germline; preserved all CDR residues; mutations limited to framework regions with high conservation and minimal risk to binding."
+          },
+          "tokens_in": 389,
+          "tokens_out": 779,
+          "time_s": 16.7
+        },
+        {
+          "run": 2,
+          "response": {
+            "germline_vgene": "IGHV3-23*01",
+            "mutations": [
+              {
+                "pos": 3,
+                "from": "K",
+                "to": "V",
+                "rationale": "FR1 consensus in human VH3-23"
+              },
+              {
+                "pos": 5,
+                "from": "L",
+                "to": "V",
+                "rationale": "FR1 human germline preference"
+              },
+              {
+                "pos": 6,
+                "from": "L",
+                "to": "V",
+                "rationale": "FR1 human germline preference"
+              },
+              {
+                "pos": 7,
+                "from": "E",
+                "to": "D",
+                "rationale": "FR1 human germline consensus"
+              },
+              {
+                "pos": 11,
+                "from": "G",
+                "to": "S",
+                "rationale": "FR1 human germline consensus"
+              },
+              {
+                "pos": 14,
+                "from": "L",
+                "to": "V",
+                "rationale": "FR1 human germline consensus"
+              },
+              {
+                "pos": 40,
+                "from": "A",
+                "to": "V",
+                "rationale": "FR2 human germline consensus"
+              },
+              {
+                "pos": 50,
+                "from": "E",
+                "to": "D",
+                "rationale": "FR2 human germline consensus"
+              },
+              {
+                "pos": 66,
+                "from": "E",
+                "to": "D",
+                "rationale": "FR3 human germline consensus"
+              },
+              {
+                "pos": 69,
+                "from": "D",
+                "to": "E",
+                "rationale": "FR3 human germline consensus"
+              },
+              {
+                "pos": 71,
+                "from": "T",
+                "to": "A",
+                "rationale": "FR3 human germline consensus"
+              },
+              {
+                "pos": 74,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR3 human germline consensus"
+              },
+              {
+                "pos": 86,
+                "from": "A",
+                "to": "V",
+                "rationale": "FR3 human germline consensus"
+              },
+              {
+                "pos": 100,
+                "from": "F",
+                "to": "Y",
+                "rationale": "FR4 human germline consensus"
+              },
+              {
+                "pos": 102,
+                "from": "D",
+                "to": "E",
+                "rationale": "FR4 human germline consensus"
+              }
+            ],
+            "humanized_sequence": "EVVLVESGSGLVQPGGSMRLSCAGSGFTFTDFYMNWIRQPAGKAPEWLGFIRDKAKGYTTEYNPSVKGRFTISRDNTQNMLYLQMNTLRAEDTATYYCAREGHTAAPFDYWGQGSLVTVSS",
+            "confidence": "high",
+            "notes": "Targeted human germline IGHV3-23*01 with conservative framework mutations preserving CDRs to maximize humanness and maintain binding."
+          },
+          "tokens_in": 389,
+          "tokens_out": 612,
+          "time_s": 9.2
+        }
+      ],
+      "consensus": {
+        "high_confidence_3of3": [
+          {
+            "pos": 3,
+            "from": "K",
+            "to": "V"
+          }
+        ],
+        "medium_confidence_2of3": [
+          {
+            "pos": 7,
+            "from": "E",
+            "to": "D"
+          },
+          {
+            "pos": 14,
+            "from": "L",
+            "to": "V"
+          },
+          {
+            "pos": 5,
+            "from": "L",
+            "to": "V"
+          }
+        ],
+        "low_confidence_1of3": [
+          {
+            "pos": 4,
+            "from": "L",
+            "to": "V"
+          },
+          {
+            "pos": 10,
+            "from": "G",
+            "to": "V"
+          },
+          {
+            "pos": 26,
+            "from": "F",
+            "to": "Y"
+          },
+          {
+            "pos": 27,
+            "from": "T",
+            "to": "A"
+          },
+          {
+            "pos": 39,
+            "from": "T",
+            "to": "V"
+          },
+          {
+            "pos": 43,
+            "from": "G",
+            "to": "A"
+          },
+          {
+            "pos": 52,
+            "from": "T",
+            "to": "A"
+          },
+          {
+            "pos": 55,
+            "from": "K",
+            "to": "R"
+          },
+          {
+            "pos": 66,
+            "from": "T",
+            "to": "A"
+          },
+          {
+            "pos": 68,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 71,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 74,
+            "from": "L",
+            "to": "V"
+          },
+          {
+            "pos": 83,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 84,
+            "from": "L",
+            "to": "V"
+          },
+          {
+            "pos": 91,
+            "from": "T",
+            "to": "A"
+          },
+          {
+            "pos": 92,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 106,
+            "from": "G",
+            "to": "A"
+          },
+          {
+            "pos": 109,
+            "from": "S",
+            "to": "T"
+          },
+          {
+            "pos": 111,
+            "from": "L",
+            "to": "V"
+          },
+          {
+            "pos": 14,
+            "from": "R",
+            "to": "K"
+          },
+          {
+            "pos": 17,
+            "from": "M",
+            "to": "I"
+          },
+          {
+            "pos": 22,
+            "from": "S",
+            "to": "T"
+          },
+          {
+            "pos": 38,
+            "from": "T",
+            "to": "A"
+          },
+          {
+            "pos": 39,
+            "from": "F",
+            "to": "Y"
+          },
+          {
+            "pos": 43,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 49,
+            "from": "E",
+            "to": "D"
+          },
+          {
+            "pos": 64,
+            "from": "N",
+            "to": "S"
+          },
+          {
+            "pos": 68,
+            "from": "T",
+            "to": "A"
+          },
+          {
+            "pos": 71,
+            "from": "L",
+            "to": "V"
+          },
+          {
+            "pos": 73,
+            "from": "R",
+            "to": "K"
+          },
+          {
+            "pos": 75,
+            "from": "A",
+            "to": "S"
+          },
+          {
+            "pos": 85,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 103,
+            "from": "W",
+            "to": "F"
+          },
+          {
+            "pos": 104,
+            "from": "G",
+            "to": "A"
+          },
+          {
+            "pos": 6,
+            "from": "L",
+            "to": "V"
+          },
+          {
+            "pos": 11,
+            "from": "G",
+            "to": "S"
+          },
+          {
+            "pos": 40,
+            "from": "A",
+            "to": "V"
+          },
+          {
+            "pos": 50,
+            "from": "E",
+            "to": "D"
+          },
+          {
+            "pos": 66,
+            "from": "E",
+            "to": "D"
+          },
+          {
+            "pos": 69,
+            "from": "D",
+            "to": "E"
+          },
+          {
+            "pos": 71,
+            "from": "T",
+            "to": "A"
+          },
+          {
+            "pos": 74,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 86,
+            "from": "A",
+            "to": "V"
+          },
+          {
+            "pos": 100,
+            "from": "F",
+            "to": "Y"
+          },
+          {
+            "pos": 102,
+            "from": "D",
+            "to": "E"
+          }
+        ],
+        "inter_run_agreement": 0.02040816326530612
+      }
+    },
+    "T1-2_herceptin": {
+      "case_id": "T1-2_herceptin",
+      "info": {
+        "name": "trastuzumab (Herceptin)",
+        "origin": "murine",
+        "vgene": "VH3",
+        "difficulty": "easy",
+        "notes": "High starting homology; clinically validated; VH3"
+      },
+      "parental_length": 120,
+      "runs": [
+        {
+          "run": 0,
+          "response": {
+            "germline_vgene": "IGHV3-23*01",
+            "mutations": [
+              {
+                "pos": 3,
+                "from": "Q",
+                "to": "V",
+                "rationale": "FR1 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 5,
+                "from": "L",
+                "to": "V",
+                "rationale": "FR1 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 6,
+                "from": "Q",
+                "to": "E",
+                "rationale": "FR1 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 7,
+                "from": "S",
+                "to": "T",
+                "rationale": "FR1 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 10,
+                "from": "E",
+                "to": "D",
+                "rationale": "FR1 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 17,
+                "from": "K",
+                "to": "R",
+                "rationale": "FR2 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 21,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR2 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 41,
+                "from": "L",
+                "to": "V",
+                "rationale": "FR3 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 43,
+                "from": "V",
+                "to": "I",
+                "rationale": "FR3 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 66,
+                "from": "M",
+                "to": "T",
+                "rationale": "FR3 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 68,
+                "from": "L",
+                "to": "V",
+                "rationale": "FR3 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 71,
+                "from": "T",
+                "to": "A",
+                "rationale": "FR3 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 78,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR3 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 79,
+                "from": "M",
+                "to": "L",
+                "rationale": "FR3 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 82,
+                "from": "E",
+                "to": "D",
+                "rationale": "FR3 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 87,
+                "from": "L",
+                "to": "M",
+                "rationale": "FR3 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 100,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR4 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 102,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR4 consensus in human IGHV3-23"
+              }
+            ],
+            "humanized_sequence": "EVVLTQSGPELVKPGASVKISCKASGYTFTDYTMDWVRQSHGRSLEWIGVIIPTNGGTSYNQKFKGRATLTVDKSSSTAYMELLRLTFDDDSAVYYCARNLGPSFYFDYWGQGTTLTVSS",
+            "confidence": "high",
+            "notes": "Mutations target human IGHV3-23 germline framework residues while preserving murine CDRs and structural integrity. Conservative changes maximize humanness with minimal risk to binding."
+          },
+          "tokens_in": 386,
+          "tokens_out": 781,
+          "time_s": 10.1
+        },
+        {
+          "run": 1,
+          "response": {
+            "germline_vgene": "IGHV3-23*01",
+            "mutations": [
+              {
+                "pos": 3,
+                "from": "Q",
+                "to": "V",
+                "rationale": "FR1 consensus in human VH3-23"
+              },
+              {
+                "pos": 5,
+                "from": "L",
+                "to": "V",
+                "rationale": "FR1 consensus in human VH3-23"
+              },
+              {
+                "pos": 6,
+                "from": "Q",
+                "to": "E",
+                "rationale": "FR1 consensus in human VH3-23"
+              },
+              {
+                "pos": 7,
+                "from": "S",
+                "to": "T",
+                "rationale": "FR1 consensus in human VH3-23"
+              },
+              {
+                "pos": 11,
+                "from": "P",
+                "to": "L",
+                "rationale": "FR1 consensus in human VH3-23"
+              },
+              {
+                "pos": 17,
+                "from": "V",
+                "to": "I",
+                "rationale": "FR2 consensus in human VH3-23"
+              },
+              {
+                "pos": 18,
+                "from": "K",
+                "to": "R",
+                "rationale": "FR2 consensus in human VH3-23"
+              },
+              {
+                "pos": 19,
+                "from": "I",
+                "to": "V",
+                "rationale": "FR2 consensus in human VH3-23"
+              },
+              {
+                "pos": 32,
+                "from": "W",
+                "to": "F",
+                "rationale": "FR2 consensus in human VH3-23"
+              },
+              {
+                "pos": 40,
+                "from": "I",
+                "to": "V",
+                "rationale": "FR2 consensus in human VH3-23"
+              },
+              {
+                "pos": 41,
+                "from": "I",
+                "to": "L",
+                "rationale": "FR2 consensus in human VH3-23"
+              },
+              {
+                "pos": 58,
+                "from": "M",
+                "to": "L",
+                "rationale": "FR3 consensus in human VH3-23"
+              },
+              {
+                "pos": 59,
+                "from": "E",
+                "to": "D",
+                "rationale": "FR3 consensus in human VH3-23"
+              },
+              {
+                "pos": 60,
+                "from": "L",
+                "to": "V",
+                "rationale": "FR3 consensus in human VH3-23"
+              },
+              {
+                "pos": 61,
+                "from": "L",
+                "to": "I",
+                "rationale": "FR3 consensus in human VH3-23"
+              },
+              {
+                "pos": 69,
+                "from": "T",
+                "to": "A",
+                "rationale": "FR3 consensus in human VH3-23"
+              },
+              {
+                "pos": 71,
+                "from": "F",
+                "to": "Y",
+                "rationale": "FR3 consensus in human VH3-23"
+              },
+              {
+                "pos": 76,
+                "from": "S",
+                "to": "A",
+                "rationale": "FR3 consensus in human VH3-23"
+              },
+              {
+                "pos": 77,
+                "from": "A",
+                "to": "G",
+                "rationale": "FR3 consensus in human VH3-23"
+              },
+              {
+                "pos": 79,
+                "from": "V",
+                "to": "I",
+                "rationale": "FR3 consensus in human VH3-23"
+              },
+              {
+                "pos": 83,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR3 consensus in human VH3-23"
+              },
+              {
+                "pos": 85,
+                "from": "M",
+                "to": "L",
+                "rationale": "FR3 consensus in human VH3-23"
+              },
+              {
+                "pos": 86,
+                "from": "E",
+                "to": "D",
+                "rationale": "FR3 consensus in human VH3-23"
+              },
+              {
+                "pos": 87,
+                "from": "L",
+                "to": "V",
+                "rationale": "FR3 consensus in human VH3-23"
+              },
+              {
+                "pos": 88,
+                "from": "L",
+                "to": "I",
+                "rationale": "FR3 consensus in human VH3-23"
+              },
+              {
+                "pos": 106,
+                "from": "L",
+                "to": "V",
+                "rationale": "FR4 consensus in human VH3-23"
+              },
+              {
+                "pos": 107,
+                "from": "T",
+                "to": "A",
+                "rationale": "FR4 consensus in human VH3-23"
+              },
+              {
+                "pos": 110,
+                "from": "V",
+                "to": "I",
+                "rationale": "FR4 consensus in human VH3-23"
+              },
+              {
+                "pos": 111,
+                "from": "S",
+                "to": "A",
+                "rationale": "FR4 consensus in human VH3-23"
+              },
+              {
+                "pos": 112,
+                "from": "S",
+                "to": "G",
+                "rationale": "FR4 consensus in human VH3-23"
+              }
+            ],
+            "humanized_sequence": "EVVLEQTGLVKRCKASGYTFTDYTMDWVRQSHGKSLEWFGVILPTNGGTSYNQKFRGKATLTVDKSASTAYLALLRLTFDDDASVYYCARNLGPSFYFDYWGQGTTLTVSS",
+            "confidence": "high",
+            "notes": "Mutations target human VH3-23 consensus residues in framework regions while preserving CDRs for binding. This approach follows known humanization of trastuzumab VH."
+          },
+          "tokens_in": 386,
+          "tokens_out": 1163,
+          "time_s": 15.2
+        },
+        {
+          "run": 2,
+          "response": {
+            "germline_vgene": "IGHV3-23*01",
+            "mutations": [
+              {
+                "pos": 3,
+                "from": "Q",
+                "to": "V",
+                "rationale": "FR1 consensus in human VH3-23"
+              },
+              {
+                "pos": 5,
+                "from": "L",
+                "to": "V",
+                "rationale": "FR1 consensus in human VH3-23"
+              },
+              {
+                "pos": 14,
+                "from": "S",
+                "to": "T",
+                "rationale": "FR1 consensus in human VH3-23"
+              },
+              {
+                "pos": 16,
+                "from": "V",
+                "to": "A",
+                "rationale": "FR1 consensus in human VH3-23"
+              },
+              {
+                "pos": 19,
+                "from": "S",
+                "to": "N",
+                "rationale": "FR1 consensus in human VH3-23"
+              },
+              {
+                "pos": 20,
+                "from": "V",
+                "to": "L",
+                "rationale": "FR1 consensus in human VH3-23"
+              },
+              {
+                "pos": 38,
+                "from": "K",
+                "to": "V",
+                "rationale": "FR2 consensus in human VH3-23"
+              },
+              {
+                "pos": 41,
+                "from": "S",
+                "to": "T",
+                "rationale": "FR2 consensus in human VH3-23"
+              },
+              {
+                "pos": 43,
+                "from": "L",
+                "to": "V",
+                "rationale": "FR2 consensus in human VH3-23"
+              },
+              {
+                "pos": 53,
+                "from": "G",
+                "to": "A",
+                "rationale": "FR2 consensus in human VH3-23"
+              },
+              {
+                "pos": 58,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR2 consensus in human VH3-23"
+              },
+              {
+                "pos": 65,
+                "from": "M",
+                "to": "I",
+                "rationale": "FR3 consensus in human VH3-23"
+              },
+              {
+                "pos": 66,
+                "from": "E",
+                "to": "D",
+                "rationale": "FR3 consensus in human VH3-23"
+              },
+              {
+                "pos": 70,
+                "from": "L",
+                "to": "V",
+                "rationale": "FR3 consensus in human VH3-23"
+              },
+              {
+                "pos": 85,
+                "from": "R",
+                "to": "K",
+                "rationale": "FR3 consensus in human VH3-23"
+              },
+              {
+                "pos": 87,
+                "from": "T",
+                "to": "A",
+                "rationale": "FR3 consensus in human VH3-23"
+              },
+              {
+                "pos": 95,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR3 consensus in human VH3-23"
+              },
+              {
+                "pos": 99,
+                "from": "F",
+                "to": "L",
+                "rationale": "FR3 consensus in human VH3-23"
+              },
+              {
+                "pos": 104,
+                "from": "D",
+                "to": "E",
+                "rationale": "FR4 consensus in human VH3-23"
+              },
+              {
+                "pos": 108,
+                "from": "Q",
+                "to": "E",
+                "rationale": "FR4 consensus in human VH3-23"
+              },
+              {
+                "pos": 111,
+                "from": "T",
+                "to": "K",
+                "rationale": "FR4 consensus in human VH3-23"
+              },
+              {
+                "pos": 113,
+                "from": "V",
+                "to": "I",
+                "rationale": "FR4 consensus in human VH3-23"
+              }
+            ],
+            "humanized_sequence": "EVVLVQTGPGLVKPGASVKVSCKASGYTFTDYTMDWVRQSHGKVLEWIGVIIPTNGGTSYNQKFKGKATLTVDKSSSTAYMELLRLTFDDDSAVYYCARNLGPSFYFDYWGQGTTLTVSS",
+            "confidence": "high",
+            "notes": "Selected closest human germline IGHV3-23*01 and applied conservative framework mutations preserving CDRs and Vernier residues, maximizing humanness while maintaining binding."
+          },
+          "tokens_in": 386,
+          "tokens_out": 896,
+          "time_s": 16.9
+        }
+      ],
+      "consensus": {
+        "high_confidence_3of3": [
+          {
+            "pos": 3,
+            "from": "Q",
+            "to": "V"
+          },
+          {
+            "pos": 5,
+            "from": "L",
+            "to": "V"
+          }
+        ],
+        "medium_confidence_2of3": [
+          {
+            "pos": 6,
+            "from": "Q",
+            "to": "E"
+          },
+          {
+            "pos": 7,
+            "from": "S",
+            "to": "T"
+          }
+        ],
+        "low_confidence_1of3": [
+          {
+            "pos": 10,
+            "from": "E",
+            "to": "D"
+          },
+          {
+            "pos": 17,
+            "from": "K",
+            "to": "R"
+          },
+          {
+            "pos": 21,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 41,
+            "from": "L",
+            "to": "V"
+          },
+          {
+            "pos": 43,
+            "from": "V",
+            "to": "I"
+          },
+          {
+            "pos": 66,
+            "from": "M",
+            "to": "T"
+          },
+          {
+            "pos": 68,
+            "from": "L",
+            "to": "V"
+          },
+          {
+            "pos": 71,
+            "from": "T",
+            "to": "A"
+          },
+          {
+            "pos": 78,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 79,
+            "from": "M",
+            "to": "L"
+          },
+          {
+            "pos": 82,
+            "from": "E",
+            "to": "D"
+          },
+          {
+            "pos": 87,
+            "from": "L",
+            "to": "M"
+          },
+          {
+            "pos": 100,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 102,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 11,
+            "from": "P",
+            "to": "L"
+          },
+          {
+            "pos": 17,
+            "from": "V",
+            "to": "I"
+          },
+          {
+            "pos": 18,
+            "from": "K",
+            "to": "R"
+          },
+          {
+            "pos": 19,
+            "from": "I",
+            "to": "V"
+          },
+          {
+            "pos": 32,
+            "from": "W",
+            "to": "F"
+          },
+          {
+            "pos": 40,
+            "from": "I",
+            "to": "V"
+          },
+          {
+            "pos": 41,
+            "from": "I",
+            "to": "L"
+          },
+          {
+            "pos": 58,
+            "from": "M",
+            "to": "L"
+          },
+          {
+            "pos": 59,
+            "from": "E",
+            "to": "D"
+          },
+          {
+            "pos": 60,
+            "from": "L",
+            "to": "V"
+          },
+          {
+            "pos": 61,
+            "from": "L",
+            "to": "I"
+          },
+          {
+            "pos": 69,
+            "from": "T",
+            "to": "A"
+          },
+          {
+            "pos": 71,
+            "from": "F",
+            "to": "Y"
+          },
+          {
+            "pos": 76,
+            "from": "S",
+            "to": "A"
+          },
+          {
+            "pos": 77,
+            "from": "A",
+            "to": "G"
+          },
+          {
+            "pos": 79,
+            "from": "V",
+            "to": "I"
+          },
+          {
+            "pos": 83,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 85,
+            "from": "M",
+            "to": "L"
+          },
+          {
+            "pos": 86,
+            "from": "E",
+            "to": "D"
+          },
+          {
+            "pos": 87,
+            "from": "L",
+            "to": "V"
+          },
+          {
+            "pos": 88,
+            "from": "L",
+            "to": "I"
+          },
+          {
+            "pos": 106,
+            "from": "L",
+            "to": "V"
+          },
+          {
+            "pos": 107,
+            "from": "T",
+            "to": "A"
+          },
+          {
+            "pos": 110,
+            "from": "V",
+            "to": "I"
+          },
+          {
+            "pos": 111,
+            "from": "S",
+            "to": "A"
+          },
+          {
+            "pos": 112,
+            "from": "S",
+            "to": "G"
+          },
+          {
+            "pos": 14,
+            "from": "S",
+            "to": "T"
+          },
+          {
+            "pos": 16,
+            "from": "V",
+            "to": "A"
+          },
+          {
+            "pos": 19,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "pos": 20,
+            "from": "V",
+            "to": "L"
+          },
+          {
+            "pos": 38,
+            "from": "K",
+            "to": "V"
+          },
+          {
+            "pos": 41,
+            "from": "S",
+            "to": "T"
+          },
+          {
+            "pos": 43,
+            "from": "L",
+            "to": "V"
+          },
+          {
+            "pos": 53,
+            "from": "G",
+            "to": "A"
+          },
+          {
+            "pos": 58,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 65,
+            "from": "M",
+            "to": "I"
+          },
+          {
+            "pos": 66,
+            "from": "E",
+            "to": "D"
+          },
+          {
+            "pos": 70,
+            "from": "L",
+            "to": "V"
+          },
+          {
+            "pos": 85,
+            "from": "R",
+            "to": "K"
+          },
+          {
+            "pos": 87,
+            "from": "T",
+            "to": "A"
+          },
+          {
+            "pos": 95,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 99,
+            "from": "F",
+            "to": "L"
+          },
+          {
+            "pos": 104,
+            "from": "D",
+            "to": "E"
+          },
+          {
+            "pos": 108,
+            "from": "Q",
+            "to": "E"
+          },
+          {
+            "pos": 111,
+            "from": "T",
+            "to": "K"
+          },
+          {
+            "pos": 113,
+            "from": "V",
+            "to": "I"
+          }
+        ],
+        "inter_run_agreement": 0.03125
+      }
+    },
+    "T1-3_mylotarg": {
+      "case_id": "T1-3_mylotarg",
+      "info": {
+        "name": "gemtuzumab (Mylotarg)",
+        "origin": "murine",
+        "vgene": "VH1",
+        "difficulty": "easy",
+        "notes": "Different VH1 family; anti-CD33"
+      },
+      "parental_length": 119,
+      "runs": [
+        {
+          "run": 0,
+          "response": {
+            "germline_vgene": "IGHV1-46*01",
+            "mutations": [
+              {
+                "pos": 3,
+                "from": "Q",
+                "to": "V",
+                "rationale": "FR1 consensus in human VH1 family"
+              },
+              {
+                "pos": 7,
+                "from": "K",
+                "to": "R",
+                "rationale": "FR1 consensus in human VH1 family"
+              },
+              {
+                "pos": 9,
+                "from": "V",
+                "to": "I",
+                "rationale": "FR1 consensus in human VH1 family"
+              },
+              {
+                "pos": 21,
+                "from": "T",
+                "to": "A",
+                "rationale": "FR2 consensus in human VH1 family"
+              },
+              {
+                "pos": 38,
+                "from": "W",
+                "to": "F",
+                "rationale": "FR2 consensus in human VH1 family"
+              },
+              {
+                "pos": 41,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR2 consensus in human VH1 family"
+              },
+              {
+                "pos": 43,
+                "from": "T",
+                "to": "A",
+                "rationale": "FR2 consensus in human VH1 family"
+              },
+              {
+                "pos": 56,
+                "from": "K",
+                "to": "R",
+                "rationale": "FR2 consensus in human VH1 family"
+              },
+              {
+                "pos": 59,
+                "from": "G",
+                "to": "A",
+                "rationale": "FR2 consensus in human VH1 family"
+              },
+              {
+                "pos": 63,
+                "from": "V",
+                "to": "I",
+                "rationale": "FR2 consensus in human VH1 family"
+              },
+              {
+                "pos": 66,
+                "from": "F",
+                "to": "Y",
+                "rationale": "FR3 consensus in human VH1 family"
+              },
+              {
+                "pos": 69,
+                "from": "L",
+                "to": "V",
+                "rationale": "FR3 consensus in human VH1 family"
+              },
+              {
+                "pos": 70,
+                "from": "D",
+                "to": "E",
+                "rationale": "FR3 consensus in human VH1 family"
+              },
+              {
+                "pos": 74,
+                "from": "T",
+                "to": "A",
+                "rationale": "FR3 consensus in human VH1 family"
+              },
+              {
+                "pos": 76,
+                "from": "A",
+                "to": "S",
+                "rationale": "FR3 consensus in human VH1 family"
+              },
+              {
+                "pos": 77,
+                "from": "V",
+                "to": "I",
+                "rationale": "FR3 consensus in human VH1 family"
+              },
+              {
+                "pos": 83,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR3 consensus in human VH1 family"
+              },
+              {
+                "pos": 84,
+                "from": "Y",
+                "to": "W",
+                "rationale": "FR3 consensus in human VH1 family"
+              },
+              {
+                "pos": 87,
+                "from": "C",
+                "to": "Y",
+                "rationale": "FR3 consensus in human VH1 family"
+              },
+              {
+                "pos": 92,
+                "from": "R",
+                "to": "K",
+                "rationale": "FR3 consensus in human VH1 family"
+              },
+              {
+                "pos": 96,
+                "from": "G",
+                "to": "A",
+                "rationale": "FR3 consensus in human VH1 family"
+              },
+              {
+                "pos": 98,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR3 consensus in human VH1 family"
+              },
+              {
+                "pos": 100,
+                "from": "D",
+                "to": "E",
+                "rationale": "FR3 consensus in human VH1 family"
+              },
+              {
+                "pos": 101,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR3 consensus in human VH1 family"
+              },
+              {
+                "pos": 102,
+                "from": "W",
+                "to": "F",
+                "rationale": "FR3 consensus in human VH1 family"
+              },
+              {
+                "pos": 106,
+                "from": "G",
+                "to": "S",
+                "rationale": "FR4 consensus in human VH1 family"
+              },
+              {
+                "pos": 108,
+                "from": "L",
+                "to": "V",
+                "rationale": "FR4 consensus in human VH1 family"
+              },
+              {
+                "pos": 109,
+                "from": "T",
+                "to": "A",
+                "rationale": "FR4 consensus in human VH1 family"
+              },
+              {
+                "pos": 111,
+                "from": "V",
+                "to": "I",
+                "rationale": "FR4 consensus in human VH1 family"
+              },
+              {
+                "pos": 112,
+                "from": "S",
+                "to": "T",
+                "rationale": "FR4 consensus in human VH1 family"
+              }
+            ],
+            "humanized_sequence": "VQLVRSGAEVRRPGASVKVICKASGYTFTNYGMNWVRQAPGQGLEFIFINTFAGEPTYADDFRGRFVFSLDASVSTAYLQISSLKAEDTAVYYCAREREAKGYFDYWGQGSLVTISST",
+            "confidence": "medium",
+            "notes": "Mutations target closest human VH1-46*01 germline framework residues, preserving all CDRs and Vernier zone residues critical for binding. Some mutations are conservative and based on consensus; moderate confidence due to limited structural data."
+          },
+          "tokens_in": 387,
+          "tokens_out": 1149,
+          "time_s": 18.0
+        },
+        {
+          "run": 1,
+          "response": {
+            "germline_vgene": "IGHV1-46*01",
+            "mutations": [
+              {
+                "pos": 2,
+                "from": "V",
+                "to": "E",
+                "rationale": "FR1 consensus in human VH1 family"
+              },
+              {
+                "pos": 11,
+                "from": "K",
+                "to": "R",
+                "rationale": "FR1 consensus"
+              },
+              {
+                "pos": 14,
+                "from": "V",
+                "to": "I",
+                "rationale": "FR1 consensus"
+              },
+              {
+                "pos": 39,
+                "from": "W",
+                "to": "L",
+                "rationale": "FR2 consensus"
+              },
+              {
+                "pos": 44,
+                "from": "G",
+                "to": "S",
+                "rationale": "FR2 consensus"
+              },
+              {
+                "pos": 58,
+                "from": "T",
+                "to": "A",
+                "rationale": "FR2 consensus"
+              },
+              {
+                "pos": 61,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR2 consensus"
+              },
+              {
+                "pos": 66,
+                "from": "L",
+                "to": "V",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 69,
+                "from": "A",
+                "to": "S",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 70,
+                "from": "E",
+                "to": "D",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 72,
+                "from": "D",
+                "to": "E",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 73,
+                "from": "T",
+                "to": "N",
+                "rationale": "FR3 consensus"
+              },
+              {
+                "pos": 75,
+                "from": "A",
+                "to": "V",
+                "rationale": "FR3 consensus"
+              }
+            ],
+            "humanized_sequence": "QEVLIRQSGAEVRRPGASVRIISCKASGYTFTNYGMNWLQQAPGQGLEWLSWINTYTGEPTYADDFKGRFVFSLDASVSTAFIQISSLKADDNVVYYCAREREAKGYFDYWGQGTLVTVSS",
+            "confidence": "high",
+            "notes": "Mutations target FR1, FR2, and FR3 residues to match closest human VH1 germline IGHV1-46*01 consensus while preserving CDRs; no changes to CDRs; conservative approach prioritizing common human framework residues."
+          },
+          "tokens_in": 387,
+          "tokens_out": 534,
+          "time_s": 8.8
+        },
+        {
+          "run": 2,
+          "response": {
+            "germline_vgene": "IGHV1-69*01",
+            "mutations": [
+              {
+                "pos": 3,
+                "from": "Q",
+                "to": "E",
+                "rationale": "FR1 consensus in human VH1"
+              },
+              {
+                "pos": 17,
+                "from": "S",
+                "to": "N",
+                "rationale": "FR1 consensus in human VH1"
+              },
+              {
+                "pos": 22,
+                "from": "K",
+                "to": "R",
+                "rationale": "FR1 consensus in human VH1"
+              },
+              {
+                "pos": 41,
+                "from": "W",
+                "to": "F",
+                "rationale": "FR2 human consensus; preserves Vernier zone"
+              },
+              {
+                "pos": 58,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR2 human consensus"
+              },
+              {
+                "pos": 59,
+                "from": "L",
+                "to": "V",
+                "rationale": "FR2 human consensus"
+              },
+              {
+                "pos": 75,
+                "from": "E",
+                "to": "D",
+                "rationale": "FR3 human consensus; conservative change"
+              },
+              {
+                "pos": 88,
+                "from": "K",
+                "to": "R",
+                "rationale": "FR3 common human residue"
+              },
+              {
+                "pos": 105,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR4 human consensus"
+              }
+            ],
+            "humanized_sequence": "EVNQVQSGAEVKRPGASVRVSCKASGYTFTNYGMNWFRQAPGQGLEWMGFINTYTGEPTYADDFKGRFVFSLDTSVSTAYLQISSLKAEDTAVYYCAREREAKGYFDYWGQGTLVTVSR",
+            "confidence": "high",
+            "notes": "Mutations target human IGHV1-69*01 consensus residues in frameworks, preserving CDRs and key Vernier zone residues for structural integrity and binding preservation."
+          },
+          "tokens_in": 387,
+          "tokens_out": 488,
+          "time_s": 8.9
+        }
+      ],
+      "consensus": {
+        "high_confidence_3of3": [],
+        "medium_confidence_2of3": [],
+        "low_confidence_1of3": [
+          {
+            "pos": 3,
+            "from": "Q",
+            "to": "V"
+          },
+          {
+            "pos": 7,
+            "from": "K",
+            "to": "R"
+          },
+          {
+            "pos": 9,
+            "from": "V",
+            "to": "I"
+          },
+          {
+            "pos": 21,
+            "from": "T",
+            "to": "A"
+          },
+          {
+            "pos": 38,
+            "from": "W",
+            "to": "F"
+          },
+          {
+            "pos": 41,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 43,
+            "from": "T",
+            "to": "A"
+          },
+          {
+            "pos": 56,
+            "from": "K",
+            "to": "R"
+          },
+          {
+            "pos": 59,
+            "from": "G",
+            "to": "A"
+          },
+          {
+            "pos": 63,
+            "from": "V",
+            "to": "I"
+          },
+          {
+            "pos": 66,
+            "from": "F",
+            "to": "Y"
+          },
+          {
+            "pos": 69,
+            "from": "L",
+            "to": "V"
+          },
+          {
+            "pos": 70,
+            "from": "D",
+            "to": "E"
+          },
+          {
+            "pos": 74,
+            "from": "T",
+            "to": "A"
+          },
+          {
+            "pos": 76,
+            "from": "A",
+            "to": "S"
+          },
+          {
+            "pos": 77,
+            "from": "V",
+            "to": "I"
+          },
+          {
+            "pos": 83,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 84,
+            "from": "Y",
+            "to": "W"
+          },
+          {
+            "pos": 87,
+            "from": "C",
+            "to": "Y"
+          },
+          {
+            "pos": 92,
+            "from": "R",
+            "to": "K"
+          },
+          {
+            "pos": 96,
+            "from": "G",
+            "to": "A"
+          },
+          {
+            "pos": 98,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 100,
+            "from": "D",
+            "to": "E"
+          },
+          {
+            "pos": 101,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 102,
+            "from": "W",
+            "to": "F"
+          },
+          {
+            "pos": 106,
+            "from": "G",
+            "to": "S"
+          },
+          {
+            "pos": 108,
+            "from": "L",
+            "to": "V"
+          },
+          {
+            "pos": 109,
+            "from": "T",
+            "to": "A"
+          },
+          {
+            "pos": 111,
+            "from": "V",
+            "to": "I"
+          },
+          {
+            "pos": 112,
+            "from": "S",
+            "to": "T"
+          },
+          {
+            "pos": 2,
+            "from": "V",
+            "to": "E"
+          },
+          {
+            "pos": 11,
+            "from": "K",
+            "to": "R"
+          },
+          {
+            "pos": 14,
+            "from": "V",
+            "to": "I"
+          },
+          {
+            "pos": 39,
+            "from": "W",
+            "to": "L"
+          },
+          {
+            "pos": 44,
+            "from": "G",
+            "to": "S"
+          },
+          {
+            "pos": 58,
+            "from": "T",
+            "to": "A"
+          },
+          {
+            "pos": 61,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 66,
+            "from": "L",
+            "to": "V"
+          },
+          {
+            "pos": 69,
+            "from": "A",
+            "to": "S"
+          },
+          {
+            "pos": 70,
+            "from": "E",
+            "to": "D"
+          },
+          {
+            "pos": 72,
+            "from": "D",
+            "to": "E"
+          },
+          {
+            "pos": 73,
+            "from": "T",
+            "to": "N"
+          },
+          {
+            "pos": 75,
+            "from": "A",
+            "to": "V"
+          },
+          {
+            "pos": 3,
+            "from": "Q",
+            "to": "E"
+          },
+          {
+            "pos": 17,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "pos": 22,
+            "from": "K",
+            "to": "R"
+          },
+          {
+            "pos": 41,
+            "from": "W",
+            "to": "F"
+          },
+          {
+            "pos": 58,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 59,
+            "from": "L",
+            "to": "V"
+          },
+          {
+            "pos": 75,
+            "from": "E",
+            "to": "D"
+          },
+          {
+            "pos": 88,
+            "from": "K",
+            "to": "R"
+          },
+          {
+            "pos": 105,
+            "from": "Y",
+            "to": "F"
+          }
+        ],
+        "inter_run_agreement": 0.0
+      }
+    },
+    "T1-4_tysabri": {
+      "case_id": "T1-4_tysabri",
+      "info": {
+        "name": "natalizumab (Tysabri)",
+        "origin": "murine",
+        "vgene": "VH4",
+        "difficulty": "medium",
+        "notes": "VH4 family; anti-alpha4-integrin"
+      },
+      "parental_length": 119,
+      "runs": [
+        {
+          "run": 0,
+          "response": {
+            "germline_vgene": "IGHV4-59*01",
+            "mutations": [
+              {
+                "pos": 2,
+                "from": "V",
+                "to": "E",
+                "rationale": "FR1 consensus residue in human germline IGHV4-59*01"
+              },
+              {
+                "pos": 3,
+                "from": "Q",
+                "to": "D",
+                "rationale": "FR1 consensus residue"
+              },
+              {
+                "pos": 6,
+                "from": "S",
+                "to": "T",
+                "rationale": "FR1 human germline consensus"
+              },
+              {
+                "pos": 10,
+                "from": "S",
+                "to": "N",
+                "rationale": "FR1 human germline"
+              },
+              {
+                "pos": 27,
+                "from": "G",
+                "to": "S",
+                "rationale": "FR2 human germline consensus"
+              },
+              {
+                "pos": 31,
+                "from": "W",
+                "to": "F",
+                "rationale": "Conservative human germline residue"
+              },
+              {
+                "pos": 55,
+                "from": "S",
+                "to": "N",
+                "rationale": "FR3 human germline consensus"
+              },
+              {
+                "pos": 58,
+                "from": "L",
+                "to": "V",
+                "rationale": "FR3 human germline consensus"
+              },
+              {
+                "pos": 69,
+                "from": "T",
+                "to": "A",
+                "rationale": "FR3 human germline consensus"
+              },
+              {
+                "pos": 70,
+                "from": "A",
+                "to": "V",
+                "rationale": "FR3 human germline consensus"
+              },
+              {
+                "pos": 72,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR3 human germline consensus"
+              },
+              {
+                "pos": 116,
+                "from": "V",
+                "to": "I",
+                "rationale": "FR4 human germline consensus"
+              }
+            ],
+            "humanized_sequence": "QEDLVTNGAEVKKPGSSVNVSCKASGYTFTDYWMQFVRQAPGQGLEWIGEIYPGSGSTYYNEKFKGRVTITADKSTSTAYMELSSLRSEDTAVYYCARYDYDHYCLDYWGQGTLVTVSI",
+            "confidence": "high",
+            "notes": "Mutations target framework residues matching closest human germline IGHV4-59*01, preserving CDRs and key binding residues, with conservative substitutions to maintain structure and binding."
+          },
+          "tokens_in": 388,
+          "tokens_out": 529,
+          "time_s": 7.5
+        },
+        {
+          "run": 1,
+          "response": {
+            "germline_vgene": "IGHV4-34*01",
+            "mutations": [
+              {
+                "pos": 3,
+                "from": "Q",
+                "to": "V",
+                "rationale": "FR1 consensus in human VH4 germline"
+              },
+              {
+                "pos": 6,
+                "from": "S",
+                "to": "T",
+                "rationale": "common human FR1 residue"
+              },
+              {
+                "pos": 14,
+                "from": "S",
+                "to": "T",
+                "rationale": "human FR1 consensus"
+              },
+              {
+                "pos": 24,
+                "from": "K",
+                "to": "R",
+                "rationale": "human VH4 FR2 consensus"
+              },
+              {
+                "pos": 30,
+                "from": "Y",
+                "to": "F",
+                "rationale": "human FR2 consensus"
+              },
+              {
+                "pos": 34,
+                "from": "M",
+                "to": "L",
+                "rationale": "human FR2 consensus"
+              },
+              {
+                "pos": 46,
+                "from": "T",
+                "to": "A",
+                "rationale": "human FR2 consensus"
+              },
+              {
+                "pos": 66,
+                "from": "S",
+                "to": "N",
+                "rationale": "human FR3 consensus"
+              },
+              {
+                "pos": 72,
+                "from": "L",
+                "to": "V",
+                "rationale": "human FR3 consensus"
+              },
+              {
+                "pos": 80,
+                "from": "A",
+                "to": "S",
+                "rationale": "human FR3 consensus"
+              },
+              {
+                "pos": 87,
+                "from": "V",
+                "to": "I",
+                "rationale": "human FR3 consensus"
+              },
+              {
+                "pos": 97,
+                "from": "T",
+                "to": "A",
+                "rationale": "human FR4 consensus"
+              }
+            ],
+            "humanized_sequence": "QVTLVQTGAEVKKPGTSVKVSCKASGYTFTDYWMQWVRQAPGQGLEWIGEIYPGSGSTYYNEKFKGRVTITADKSTSTAYMELSSLRSEDTAVYYCARYDYDHYCLDYWGQGTLVTVSS",
+            "confidence": "high",
+            "notes": "Mutations target framework residues aligning to closest human VH4-34*01 germline consensus; CDRs preserved to maintain binding; conservative changes with high confidence in humanness increase."
+          },
+          "tokens_in": 388,
+          "tokens_out": 508,
+          "time_s": 7.0
+        },
+        {
+          "run": 2,
+          "response": {
+            "germline_vgene": "IGHV4-34*01",
+            "mutations": [
+              {
+                "pos": 3,
+                "from": "Q",
+                "to": "V",
+                "rationale": "FR1 consensus residue in human VH4 germline"
+              },
+              {
+                "pos": 17,
+                "from": "K",
+                "to": "R",
+                "rationale": "FR1 residue more common in human VH4 germline"
+              },
+              {
+                "pos": 26,
+                "from": "A",
+                "to": "S",
+                "rationale": "Human VH4 germline consensus at FR1"
+              },
+              {
+                "pos": 38,
+                "from": "E",
+                "to": "D",
+                "rationale": "FR2 residue aligned with human germline consensus"
+              },
+              {
+                "pos": 46,
+                "from": "I",
+                "to": "V",
+                "rationale": "Human germline FR2 preference"
+              },
+              {
+                "pos": 48,
+                "from": "Y",
+                "to": "F",
+                "rationale": "Common human germline FR2 residue"
+              },
+              {
+                "pos": 58,
+                "from": "Y",
+                "to": "F",
+                "rationale": "Human germline FR2 preference"
+              },
+              {
+                "pos": 60,
+                "from": "N",
+                "to": "S",
+                "rationale": "Human VH4 germline FR2 residue"
+              },
+              {
+                "pos": 67,
+                "from": "A",
+                "to": "G",
+                "rationale": "Human FR3 consensus for VH4"
+              },
+              {
+                "pos": 69,
+                "from": "Y",
+                "to": "F",
+                "rationale": "Human FR3 germline residue"
+              },
+              {
+                "pos": 74,
+                "from": "S",
+                "to": "T",
+                "rationale": "Human germline FR3 residue"
+              },
+              {
+                "pos": 77,
+                "from": "E",
+                "to": "D",
+                "rationale": "Human FR3 consensus residue"
+              },
+              {
+                "pos": 85,
+                "from": "A",
+                "to": "V",
+                "rationale": "Human FR3 germline residue"
+              },
+              {
+                "pos": 90,
+                "from": "R",
+                "to": "K",
+                "rationale": "Human germline FR3 residue"
+              },
+              {
+                "pos": 107,
+                "from": "L",
+                "to": "V",
+                "rationale": "Human FR4 consensus residue"
+              },
+              {
+                "pos": 111,
+                "from": "D",
+                "to": "E",
+                "rationale": "Human FR4 residue preference"
+              }
+            ],
+            "humanized_sequence": "QVVLVRSGAEVRKPGSSVRVSCKASGYTFTDYWMQWVRQAPGQGLEWIGDVYPGSGSTYYSEKFKGRVTITADKSTSTAYMGLSSFRTEDTAVYYCARYDYDHYCLDYWGQGTLVTVSS",
+            "confidence": "high",
+            "notes": "Mutations are conservative framework changes aligning with closest human VH4-34*01 germline gene while preserving murine CDRs to maintain binding. No Vernier or CDR residues mutated."
+          },
+          "tokens_in": 388,
+          "tokens_out": 665,
+          "time_s": 8.5
+        }
+      ],
+      "consensus": {
+        "high_confidence_3of3": [],
+        "medium_confidence_2of3": [
+          {
+            "pos": 6,
+            "from": "S",
+            "to": "T"
+          },
+          {
+            "pos": 3,
+            "from": "Q",
+            "to": "V"
+          }
+        ],
+        "low_confidence_1of3": [
+          {
+            "pos": 2,
+            "from": "V",
+            "to": "E"
+          },
+          {
+            "pos": 3,
+            "from": "Q",
+            "to": "D"
+          },
+          {
+            "pos": 10,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "pos": 27,
+            "from": "G",
+            "to": "S"
+          },
+          {
+            "pos": 31,
+            "from": "W",
+            "to": "F"
+          },
+          {
+            "pos": 55,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "pos": 58,
+            "from": "L",
+            "to": "V"
+          },
+          {
+            "pos": 69,
+            "from": "T",
+            "to": "A"
+          },
+          {
+            "pos": 70,
+            "from": "A",
+            "to": "V"
+          },
+          {
+            "pos": 72,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 116,
+            "from": "V",
+            "to": "I"
+          },
+          {
+            "pos": 14,
+            "from": "S",
+            "to": "T"
+          },
+          {
+            "pos": 24,
+            "from": "K",
+            "to": "R"
+          },
+          {
+            "pos": 30,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 34,
+            "from": "M",
+            "to": "L"
+          },
+          {
+            "pos": 46,
+            "from": "T",
+            "to": "A"
+          },
+          {
+            "pos": 66,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "pos": 72,
+            "from": "L",
+            "to": "V"
+          },
+          {
+            "pos": 80,
+            "from": "A",
+            "to": "S"
+          },
+          {
+            "pos": 87,
+            "from": "V",
+            "to": "I"
+          },
+          {
+            "pos": 97,
+            "from": "T",
+            "to": "A"
+          },
+          {
+            "pos": 17,
+            "from": "K",
+            "to": "R"
+          },
+          {
+            "pos": 26,
+            "from": "A",
+            "to": "S"
+          },
+          {
+            "pos": 38,
+            "from": "E",
+            "to": "D"
+          },
+          {
+            "pos": 46,
+            "from": "I",
+            "to": "V"
+          },
+          {
+            "pos": 48,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 58,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 60,
+            "from": "N",
+            "to": "S"
+          },
+          {
+            "pos": 67,
+            "from": "A",
+            "to": "G"
+          },
+          {
+            "pos": 69,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 74,
+            "from": "S",
+            "to": "T"
+          },
+          {
+            "pos": 77,
+            "from": "E",
+            "to": "D"
+          },
+          {
+            "pos": 85,
+            "from": "A",
+            "to": "V"
+          },
+          {
+            "pos": 90,
+            "from": "R",
+            "to": "K"
+          },
+          {
+            "pos": 107,
+            "from": "L",
+            "to": "V"
+          },
+          {
+            "pos": 111,
+            "from": "D",
+            "to": "E"
+          }
+        ],
+        "inter_run_agreement": 0.0
+      }
+    },
+    "T2-1_nb21": {
+      "case_id": "T2-1_nb21",
+      "info": {
+        "name": "Nb21 anti-SARS-CoV-2 RBD",
+        "source": "Llamanade (Sang et al. 2022)",
+        "ground_truth": "Llamanade-humanized, neutralization retained",
+        "target_antigen": "SARS-CoV-2 RBD"
+      },
+      "parental_length": 122,
+      "runs": [
+        {
+          "run": 0,
+          "response": {
+            "germline_vgene": "IGHV3-23*01",
+            "mutations": [
+              {
+                "pos": 3,
+                "from": "Q",
+                "to": "V",
+                "rationale": "FR1 consensus human germline"
+              },
+              {
+                "pos": 5,
+                "from": "L",
+                "to": "V",
+                "rationale": "FR1 consensus human germline"
+              },
+              {
+                "pos": 14,
+                "from": "G",
+                "to": "S",
+                "rationale": "FR1 common human residue; conservative change"
+              },
+              {
+                "pos": 16,
+                "from": "Q",
+                "to": "E",
+                "rationale": "FR1 human germline preferred residue"
+              },
+              {
+                "pos": 19,
+                "from": "L",
+                "to": "V",
+                "rationale": "FR1 consensus human germline"
+              },
+              {
+                "pos": 23,
+                "from": "R",
+                "to": "K",
+                "rationale": "FR2 consensus human germline; preserves charge and structure"
+              },
+              {
+                "pos": 27,
+                "from": "E",
+                "to": "D",
+                "rationale": "Conservative FR2 human residue substitution"
+              },
+              {
+                "pos": 44,
+                "from": "F",
+                "to": "F",
+                "rationale": "VHH hallmark residue, preserved"
+              },
+              {
+                "pos": 45,
+                "from": "R",
+                "to": "R",
+                "rationale": "VHH hallmark residue, preserved"
+              },
+              {
+                "pos": 47,
+                "from": "Q",
+                "to": "Q",
+                "rationale": "VHH hallmark residue, preserved"
+              },
+              {
+                "pos": 49,
+                "from": "E",
+                "to": "E",
+                "rationale": "VHH hallmark residue, preserved"
+              },
+              {
+                "pos": 66,
+                "from": "A",
+                "to": "V",
+                "rationale": "FR3 human germline consensus, conservative change"
+              },
+              {
+                "pos": 69,
+                "from": "K",
+                "to": "R",
+                "rationale": "FR3 human residue preference"
+              },
+              {
+                "pos": 70,
+                "from": "N",
+                "to": "D",
+                "rationale": "FR3 human germline consensus"
+              },
+              {
+                "pos": 72,
+                "from": "T",
+                "to": "A",
+                "rationale": "FR3 human consensus residue"
+              },
+              {
+                "pos": 85,
+                "from": "N",
+                "to": "S",
+                "rationale": "FR3 human residue preference"
+              },
+              {
+                "pos": 103,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR4 human germline consensus"
+              },
+              {
+                "pos": 109,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR4 human germline consensus"
+              }
+            ],
+            "humanized_sequence": "VVQLVESGGSLVQEGGSLRLSCAASGRTFSEYAMGWFRQAPGKDRRFVSAINWSGGRTYYADSVKGRFTISRDDAKNTVYLQMNSVKPEDTAVYYCTAEYCGSGYYRSNDYWGQGTQVTVSS",
+            "confidence": "medium",
+            "notes": "Mutations target framework residues to match IGHV3-23*01 human germline while preserving VHH hallmark residues at positions 44, 45, 47, and 49. CDRs remain unchanged. Conservative changes balance humanness and binding integrity."
+          },
+          "tokens_in": 391,
+          "tokens_out": 862,
+          "time_s": 12.4
+        },
+        {
+          "run": 1,
+          "response": {
+            "germline_vgene": "IGHV3-23*01",
+            "mutations": [
+              {
+                "pos": 2,
+                "from": "V",
+                "to": "E",
+                "rationale": "FR1 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 3,
+                "from": "Q",
+                "to": "V",
+                "rationale": "FR1 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 7,
+                "from": "G",
+                "to": "S",
+                "rationale": "FR1 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 10,
+                "from": "L",
+                "to": "V",
+                "rationale": "FR1 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 12,
+                "from": "Q",
+                "to": "E",
+                "rationale": "FR1 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 20,
+                "from": "R",
+                "to": "K",
+                "rationale": "FR1 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 23,
+                "from": "F",
+                "to": "Y",
+                "rationale": "FR2 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 26,
+                "from": "E",
+                "to": "D",
+                "rationale": "FR2 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 30,
+                "from": "S",
+                "to": "T",
+                "rationale": "FR2 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 38,
+                "from": "F",
+                "to": "Y",
+                "rationale": "FR2 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 40,
+                "from": "A",
+                "to": "S",
+                "rationale": "FR2 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 43,
+                "from": "I",
+                "to": "L",
+                "rationale": "FR2 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 54,
+                "from": "N",
+                "to": "S",
+                "rationale": "FR2 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 56,
+                "from": "K",
+                "to": "R",
+                "rationale": "FR2 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 60,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR3 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 62,
+                "from": "L",
+                "to": "V",
+                "rationale": "FR3 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 64,
+                "from": "Q",
+                "to": "E",
+                "rationale": "FR3 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 67,
+                "from": "S",
+                "to": "T",
+                "rationale": "FR3 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 69,
+                "from": "E",
+                "to": "D",
+                "rationale": "FR3 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 71,
+                "from": "D",
+                "to": "E",
+                "rationale": "FR3 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 72,
+                "from": "T",
+                "to": "A",
+                "rationale": "FR3 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 75,
+                "from": "V",
+                "to": "I",
+                "rationale": "FR3 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 85,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR4 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 87,
+                "from": "S",
+                "to": "N",
+                "rationale": "FR4 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 88,
+                "from": "N",
+                "to": "Q",
+                "rationale": "FR4 consensus residue in human IGHV3-23"
+              }
+            ],
+            "humanized_sequence": "EQVLESAGSLVQEGGSLRLSCAASGRTFSEYAMGWFRQAPGKEREFVSAINWSGGRTYYADSVKGRFTISRDNAKNTVYLQMNSLKPEDTAVYYCTAEYCGSGYYRSNDYWGQGTQVTVSS",
+            "confidence": "medium",
+            "notes": "Mutations target human IGHV3-23 consensus residues in framework; VHH hallmark residues at IMGT 37,44,45,47 preserved; Vernier residues mostly conserved to maintain binding; minimal conservative changes to improve humanness."
+          },
+          "tokens_in": 391,
+          "tokens_out": 1064,
+          "time_s": 12.7
+        },
+        {
+          "run": 2,
+          "response": {
+            "germline_vgene": "IGHV3-23*01",
+            "mutations": [
+              {
+                "pos": 2,
+                "from": "V",
+                "to": "I",
+                "rationale": "FR1 consensus in human IGHV3-23*01"
+              },
+              {
+                "pos": 3,
+                "from": "E",
+                "to": "D",
+                "rationale": "FR1 consensus in human IGHV3-23*01"
+              },
+              {
+                "pos": 4,
+                "from": "S",
+                "to": "T",
+                "rationale": "FR1 consensus in human IGHV3-23*01"
+              },
+              {
+                "pos": 10,
+                "from": "L",
+                "to": "V",
+                "rationale": "FR1 consensus in human IGHV3-23*01"
+              },
+              {
+                "pos": 14,
+                "from": "Q",
+                "to": "E",
+                "rationale": "FR1 consensus in human IGHV3-23*01"
+              },
+              {
+                "pos": 17,
+                "from": "L",
+                "to": "V",
+                "rationale": "FR1 consensus in human IGHV3-23*01"
+              },
+              {
+                "pos": 27,
+                "from": "K",
+                "to": "R",
+                "rationale": "FR1 consensus in human IGHV3-23*01"
+              },
+              {
+                "pos": 30,
+                "from": "E",
+                "to": "D",
+                "rationale": "FR2 consensus in human IGHV3-23*01"
+              },
+              {
+                "pos": 39,
+                "from": "E",
+                "to": "Q",
+                "rationale": "FR2 consensus in human IGHV3-23*01"
+              },
+              {
+                "pos": 41,
+                "from": "F",
+                "to": "Y",
+                "rationale": "FR2 consensus in human IGHV3-23*01"
+              },
+              {
+                "pos": 43,
+                "from": "V",
+                "to": "I",
+                "rationale": "FR2 consensus in human IGHV3-23*01"
+              },
+              {
+                "pos": 50,
+                "from": "S",
+                "to": "T",
+                "rationale": "FR2 consensus in human IGHV3-23*01"
+              },
+              {
+                "pos": 52,
+                "from": "G",
+                "to": "A",
+                "rationale": "FR2 consensus in human IGHV3-23*01"
+              },
+              {
+                "pos": 54,
+                "from": "R",
+                "to": "K",
+                "rationale": "FR2 consensus in human IGHV3-23*01"
+              },
+              {
+                "pos": 56,
+                "from": "F",
+                "to": "Y",
+                "rationale": "FR2 consensus in human IGHV3-23*01"
+              },
+              {
+                "pos": 72,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR3 consensus in human IGHV3-23*01"
+              },
+              {
+                "pos": 75,
+                "from": "L",
+                "to": "V",
+                "rationale": "FR3 consensus in human IGHV3-23*01"
+              },
+              {
+                "pos": 79,
+                "from": "Q",
+                "to": "E",
+                "rationale": "FR3 consensus in human IGHV3-23*01"
+              },
+              {
+                "pos": 81,
+                "from": "M",
+                "to": "T",
+                "rationale": "FR3 consensus in human IGHV3-23*01"
+              },
+              {
+                "pos": 86,
+                "from": "S",
+                "to": "N",
+                "rationale": "FR3 consensus in human IGHV3-23*01"
+              },
+              {
+                "pos": 92,
+                "from": "E",
+                "to": "D",
+                "rationale": "FR3 consensus in human IGHV3-23*01"
+              },
+              {
+                "pos": 100,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR3 consensus in human IGHV3-23*01"
+              },
+              {
+                "pos": 111,
+                "from": "W",
+                "to": "F",
+                "rationale": "FR4 consensus in human IGHV3-23*01"
+              }
+            ],
+            "humanized_sequence": "QIVTDEVGGGLVQAGGSLRLSCAASGRTFSEYAMGWFRQAPGKDRRFVSAINWSAGKTYKDSVKGRFTISRDNAKNTVYLQMNSLKPEDTAVYYCTAEYCGSGYYRSNDYWGQGTQVTVSS",
+            "confidence": "high",
+            "notes": "Targeted IGHV3-23*01 germline for closest human V-gene family; preserved all CDRs and hallmark VHH residues at IMGT 37,44,45,47; restricted mutations to FR regions with conservative substitutions to maximize humanness while maintaining nanobody stability and binding."
+          },
+          "tokens_in": 391,
+          "tokens_out": 1030,
+          "time_s": 13.9
+        }
+      ],
+      "consensus": {
+        "high_confidence_3of3": [],
+        "medium_confidence_2of3": [
+          {
+            "pos": 3,
+            "from": "Q",
+            "to": "V"
+          },
+          {
+            "pos": 72,
+            "from": "T",
+            "to": "A"
+          },
+          {
+            "pos": 10,
+            "from": "L",
+            "to": "V"
+          }
+        ],
+        "low_confidence_1of3": [
+          {
+            "pos": 5,
+            "from": "L",
+            "to": "V"
+          },
+          {
+            "pos": 14,
+            "from": "G",
+            "to": "S"
+          },
+          {
+            "pos": 16,
+            "from": "Q",
+            "to": "E"
+          },
+          {
+            "pos": 19,
+            "from": "L",
+            "to": "V"
+          },
+          {
+            "pos": 23,
+            "from": "R",
+            "to": "K"
+          },
+          {
+            "pos": 27,
+            "from": "E",
+            "to": "D"
+          },
+          {
+            "pos": 44,
+            "from": "F",
+            "to": "F"
+          },
+          {
+            "pos": 45,
+            "from": "R",
+            "to": "R"
+          },
+          {
+            "pos": 47,
+            "from": "Q",
+            "to": "Q"
+          },
+          {
+            "pos": 49,
+            "from": "E",
+            "to": "E"
+          },
+          {
+            "pos": 66,
+            "from": "A",
+            "to": "V"
+          },
+          {
+            "pos": 69,
+            "from": "K",
+            "to": "R"
+          },
+          {
+            "pos": 70,
+            "from": "N",
+            "to": "D"
+          },
+          {
+            "pos": 85,
+            "from": "N",
+            "to": "S"
+          },
+          {
+            "pos": 103,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 109,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 2,
+            "from": "V",
+            "to": "E"
+          },
+          {
+            "pos": 7,
+            "from": "G",
+            "to": "S"
+          },
+          {
+            "pos": 12,
+            "from": "Q",
+            "to": "E"
+          },
+          {
+            "pos": 20,
+            "from": "R",
+            "to": "K"
+          },
+          {
+            "pos": 23,
+            "from": "F",
+            "to": "Y"
+          },
+          {
+            "pos": 26,
+            "from": "E",
+            "to": "D"
+          },
+          {
+            "pos": 30,
+            "from": "S",
+            "to": "T"
+          },
+          {
+            "pos": 38,
+            "from": "F",
+            "to": "Y"
+          },
+          {
+            "pos": 40,
+            "from": "A",
+            "to": "S"
+          },
+          {
+            "pos": 43,
+            "from": "I",
+            "to": "L"
+          },
+          {
+            "pos": 54,
+            "from": "N",
+            "to": "S"
+          },
+          {
+            "pos": 56,
+            "from": "K",
+            "to": "R"
+          },
+          {
+            "pos": 60,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 62,
+            "from": "L",
+            "to": "V"
+          },
+          {
+            "pos": 64,
+            "from": "Q",
+            "to": "E"
+          },
+          {
+            "pos": 67,
+            "from": "S",
+            "to": "T"
+          },
+          {
+            "pos": 69,
+            "from": "E",
+            "to": "D"
+          },
+          {
+            "pos": 71,
+            "from": "D",
+            "to": "E"
+          },
+          {
+            "pos": 75,
+            "from": "V",
+            "to": "I"
+          },
+          {
+            "pos": 85,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 87,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "pos": 88,
+            "from": "N",
+            "to": "Q"
+          },
+          {
+            "pos": 2,
+            "from": "V",
+            "to": "I"
+          },
+          {
+            "pos": 3,
+            "from": "E",
+            "to": "D"
+          },
+          {
+            "pos": 4,
+            "from": "S",
+            "to": "T"
+          },
+          {
+            "pos": 14,
+            "from": "Q",
+            "to": "E"
+          },
+          {
+            "pos": 17,
+            "from": "L",
+            "to": "V"
+          },
+          {
+            "pos": 27,
+            "from": "K",
+            "to": "R"
+          },
+          {
+            "pos": 30,
+            "from": "E",
+            "to": "D"
+          },
+          {
+            "pos": 39,
+            "from": "E",
+            "to": "Q"
+          },
+          {
+            "pos": 41,
+            "from": "F",
+            "to": "Y"
+          },
+          {
+            "pos": 43,
+            "from": "V",
+            "to": "I"
+          },
+          {
+            "pos": 50,
+            "from": "S",
+            "to": "T"
+          },
+          {
+            "pos": 52,
+            "from": "G",
+            "to": "A"
+          },
+          {
+            "pos": 54,
+            "from": "R",
+            "to": "K"
+          },
+          {
+            "pos": 56,
+            "from": "F",
+            "to": "Y"
+          },
+          {
+            "pos": 72,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 75,
+            "from": "L",
+            "to": "V"
+          },
+          {
+            "pos": 79,
+            "from": "Q",
+            "to": "E"
+          },
+          {
+            "pos": 81,
+            "from": "M",
+            "to": "T"
+          },
+          {
+            "pos": 86,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "pos": 92,
+            "from": "E",
+            "to": "D"
+          },
+          {
+            "pos": 100,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 111,
+            "from": "W",
+            "to": "F"
+          }
+        ],
+        "inter_run_agreement": 0.0
+      }
+    },
+    "T2-2_hudiff_nb": {
+      "case_id": "T2-2_hudiff_nb",
+      "info": {
+        "name": "Anti-RBD alpaca Nb",
+        "source": "HuDiff-Nb (Ma et al. 2025)",
+        "ground_truth": "BLI Kd: parental 5.47 nM, humanized 2.52 nM",
+        "target_antigen": "SARS-CoV-2 RBD"
+      },
+      "parental_length": 123,
+      "runs": [
+        {
+          "run": 0,
+          "response": {
+            "germline_vgene": "IGHV3-23*01",
+            "mutations": [
+              {
+                "pos": 2,
+                "from": "V",
+                "to": "E",
+                "rationale": "FR1 consensus in human IGHV3-23*01"
+              },
+              {
+                "pos": 7,
+                "from": "G",
+                "to": "S",
+                "rationale": "FR1 consensus in human IGHV3-23*01"
+              },
+              {
+                "pos": 8,
+                "from": "G",
+                "to": "V",
+                "rationale": "FR1 consensus in human IGHV3-23*01"
+              },
+              {
+                "pos": 18,
+                "from": "R",
+                "to": "K",
+                "rationale": "FR1 consensus in human IGHV3-23*01"
+              },
+              {
+                "pos": 25,
+                "from": "L",
+                "to": "V",
+                "rationale": "FR2 consensus in human IGHV3-23*01"
+              },
+              {
+                "pos": 27,
+                "from": "A",
+                "to": "V",
+                "rationale": "FR2 consensus in human IGHV3-23*01"
+              },
+              {
+                "pos": 28,
+                "from": "S",
+                "to": "T",
+                "rationale": "FR2 consensus in human IGHV3-23*01"
+              },
+              {
+                "pos": 30,
+                "from": "V",
+                "to": "L",
+                "rationale": "FR2 consensus in human IGHV3-23*01"
+              },
+              {
+                "pos": 39,
+                "from": "K",
+                "to": "E",
+                "rationale": "FR2 consensus in human IGHV3-23*01"
+              },
+              {
+                "pos": 41,
+                "from": "N",
+                "to": "D",
+                "rationale": "FR2 consensus in human IGHV3-23*01"
+              },
+              {
+                "pos": 48,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR2 consensus in human IGHV3-23*01"
+              },
+              {
+                "pos": 55,
+                "from": "L",
+                "to": "I",
+                "rationale": "FR3 consensus in human IGHV3-23*01"
+              },
+              {
+                "pos": 56,
+                "from": "A",
+                "to": "V",
+                "rationale": "FR3 consensus in human IGHV3-23*01"
+              },
+              {
+                "pos": 57,
+                "from": "L",
+                "to": "V",
+                "rationale": "FR3 consensus in human IGHV3-23*01"
+              },
+              {
+                "pos": 59,
+                "from": "I",
+                "to": "L",
+                "rationale": "FR3 consensus in human IGHV3-23*01"
+              },
+              {
+                "pos": 76,
+                "from": "N",
+                "to": "S",
+                "rationale": "FR3 consensus in human IGHV3-23*01"
+              },
+              {
+                "pos": 77,
+                "from": "T",
+                "to": "A",
+                "rationale": "FR3 consensus in human IGHV3-23*01"
+              },
+              {
+                "pos": 78,
+                "from": "V",
+                "to": "I",
+                "rationale": "FR3 consensus in human IGHV3-23*01"
+              },
+              {
+                "pos": 79,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR3 consensus in human IGHV3-23*01"
+              },
+              {
+                "pos": 80,
+                "from": "L",
+                "to": "V",
+                "rationale": "FR3 consensus in human IGHV3-23*01"
+              },
+              {
+                "pos": 81,
+                "from": "Q",
+                "to": "E",
+                "rationale": "FR3 consensus in human IGHV3-23*01"
+              },
+              {
+                "pos": 82,
+                "from": "M",
+                "to": "A",
+                "rationale": "FR3 consensus in human IGHV3-23*01"
+              },
+              {
+                "pos": 102,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR4 consensus in human IGHV3-23*01"
+              },
+              {
+                "pos": 105,
+                "from": "D",
+                "to": "E",
+                "rationale": "FR4 consensus in human IGHV3-23*01"
+              }
+            ],
+            "humanized_sequence": "QEQLSESAGSLLVQAGGSLRLSCAASGSIFSINAMGWYRQAPGKQRELVALITSVGSTNYPDSVKGERFTEERDNAKNTVYFQMNSLKPEDTAVYYCNAKDWGTHLYEYDSYDYWGQGTQVTVSS",
+            "confidence": "medium",
+            "notes": "Mutations target human IGHV3-23*01 germline framework residues to increase humanness while preserving VHH hallmark residues at positions 37, 44, 45, and 47. Conserved Vernier zone residues were maintained unless non-human. CDRs unaltered to preserve binding. Some mutations are conservative and consistent with human germline consensus."
+          },
+          "tokens_in": 385,
+          "tokens_out": 1246,
+          "time_s": 15.5
+        },
+        {
+          "run": 1,
+          "response": {
+            "germline_vgene": "IGHV3-23*01",
+            "mutations": [
+              {
+                "pos": 3,
+                "from": "Q",
+                "to": "V",
+                "rationale": "FR1 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 14,
+                "from": "G",
+                "to": "S",
+                "rationale": "FR1 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 31,
+                "from": "L",
+                "to": "V",
+                "rationale": "FR1 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 42,
+                "from": "R",
+                "to": "K",
+                "rationale": "FR2 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 49,
+                "from": "E",
+                "to": "D",
+                "rationale": "FR2 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 85,
+                "from": "A",
+                "to": "V",
+                "rationale": "FR3 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 92,
+                "from": "E",
+                "to": "D",
+                "rationale": "FR3 consensus residue in human IGHV3-23"
+              }
+            ],
+            "humanized_sequence": "QVVLVESGGSLVQAGGSLRLSCAASGSIFSINAMGWYRQAPGKQRELVALITSVGSTNYPDSVKGRFTISKDNAKNTVYLQMNSLKPEDTAVYYCNAKDWGTHLYEYDSYDYWGQGTQVTVSS",
+            "confidence": "medium",
+            "notes": "Selected IGHV3-23*01 as closest human germline due to framework similarity. Conservatively mutated framework residues to human consensus, preserving hallmark VHH residues at IMGT 37, 44, 45, 47 and Vernier zone. Mutations target improved humanness without altering CDRs."
+          },
+          "tokens_in": 385,
+          "tokens_out": 479,
+          "time_s": 7.9
+        },
+        {
+          "run": 2,
+          "response": {
+            "germline_vgene": "IGHV3-23*01",
+            "mutations": [
+              {
+                "pos": 2,
+                "from": "V",
+                "to": "I",
+                "rationale": "FR1 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 4,
+                "from": "L",
+                "to": "V",
+                "rationale": "FR1 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 6,
+                "from": "S",
+                "to": "T",
+                "rationale": "FR1 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 7,
+                "from": "G",
+                "to": "A",
+                "rationale": "FR1 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 8,
+                "from": "G",
+                "to": "S",
+                "rationale": "FR1 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 15,
+                "from": "G",
+                "to": "S",
+                "rationale": "FR2 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 25,
+                "from": "I",
+                "to": "V",
+                "rationale": "FR2 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 38,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR2 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 40,
+                "from": "L",
+                "to": "M",
+                "rationale": "FR2 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 49,
+                "from": "V",
+                "to": "I",
+                "rationale": "FR3 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 57,
+                "from": "S",
+                "to": "N",
+                "rationale": "FR3 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 60,
+                "from": "T",
+                "to": "A",
+                "rationale": "FR3 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 61,
+                "from": "N",
+                "to": "T",
+                "rationale": "FR3 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 62,
+                "from": "V",
+                "to": "I",
+                "rationale": "FR3 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 68,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR3 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 73,
+                "from": "L",
+                "to": "V",
+                "rationale": "FR3 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 76,
+                "from": "Q",
+                "to": "E",
+                "rationale": "FR3 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 78,
+                "from": "V",
+                "to": "I",
+                "rationale": "FR3 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 119,
+                "from": "V",
+                "to": "I",
+                "rationale": "FR4 consensus residue in human IGHV3-23"
+              }
+            ],
+            "humanized_sequence": "QIQIVESAGSLVQAGGSLRLSCAASGSIFSINAMGWYRQAPGKQRELVALITSVGSTNYPDSVKGRFTISRDNAKNTVYLQMNSLKPEDTAVYYCNAKDWGTHLYEYDSYDYWGQGTQVTVSS",
+            "confidence": "medium",
+            "notes": "Framework mutations selected to match human IGHV3-23 consensus while preserving all hallmark VHH residues at IMGT positions 37, 44, 45, and 47. CDRs untouched to maintain binding. Some mutations conservative and supported by human germline; overall moderate confidence due to unknown exact germline origin."
+          },
+          "tokens_in": 385,
+          "tokens_out": 996,
+          "time_s": 14.7
+        }
+      ],
+      "consensus": {
+        "high_confidence_3of3": [],
+        "medium_confidence_2of3": [
+          {
+            "pos": 78,
+            "from": "V",
+            "to": "I"
+          }
+        ],
+        "low_confidence_1of3": [
+          {
+            "pos": 2,
+            "from": "V",
+            "to": "E"
+          },
+          {
+            "pos": 7,
+            "from": "G",
+            "to": "S"
+          },
+          {
+            "pos": 8,
+            "from": "G",
+            "to": "V"
+          },
+          {
+            "pos": 18,
+            "from": "R",
+            "to": "K"
+          },
+          {
+            "pos": 25,
+            "from": "L",
+            "to": "V"
+          },
+          {
+            "pos": 27,
+            "from": "A",
+            "to": "V"
+          },
+          {
+            "pos": 28,
+            "from": "S",
+            "to": "T"
+          },
+          {
+            "pos": 30,
+            "from": "V",
+            "to": "L"
+          },
+          {
+            "pos": 39,
+            "from": "K",
+            "to": "E"
+          },
+          {
+            "pos": 41,
+            "from": "N",
+            "to": "D"
+          },
+          {
+            "pos": 48,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 55,
+            "from": "L",
+            "to": "I"
+          },
+          {
+            "pos": 56,
+            "from": "A",
+            "to": "V"
+          },
+          {
+            "pos": 57,
+            "from": "L",
+            "to": "V"
+          },
+          {
+            "pos": 59,
+            "from": "I",
+            "to": "L"
+          },
+          {
+            "pos": 76,
+            "from": "N",
+            "to": "S"
+          },
+          {
+            "pos": 77,
+            "from": "T",
+            "to": "A"
+          },
+          {
+            "pos": 79,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 80,
+            "from": "L",
+            "to": "V"
+          },
+          {
+            "pos": 81,
+            "from": "Q",
+            "to": "E"
+          },
+          {
+            "pos": 82,
+            "from": "M",
+            "to": "A"
+          },
+          {
+            "pos": 102,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 105,
+            "from": "D",
+            "to": "E"
+          },
+          {
+            "pos": 3,
+            "from": "Q",
+            "to": "V"
+          },
+          {
+            "pos": 14,
+            "from": "G",
+            "to": "S"
+          },
+          {
+            "pos": 31,
+            "from": "L",
+            "to": "V"
+          },
+          {
+            "pos": 42,
+            "from": "R",
+            "to": "K"
+          },
+          {
+            "pos": 49,
+            "from": "E",
+            "to": "D"
+          },
+          {
+            "pos": 85,
+            "from": "A",
+            "to": "V"
+          },
+          {
+            "pos": 92,
+            "from": "E",
+            "to": "D"
+          },
+          {
+            "pos": 2,
+            "from": "V",
+            "to": "I"
+          },
+          {
+            "pos": 4,
+            "from": "L",
+            "to": "V"
+          },
+          {
+            "pos": 6,
+            "from": "S",
+            "to": "T"
+          },
+          {
+            "pos": 7,
+            "from": "G",
+            "to": "A"
+          },
+          {
+            "pos": 8,
+            "from": "G",
+            "to": "S"
+          },
+          {
+            "pos": 15,
+            "from": "G",
+            "to": "S"
+          },
+          {
+            "pos": 25,
+            "from": "I",
+            "to": "V"
+          },
+          {
+            "pos": 38,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 40,
+            "from": "L",
+            "to": "M"
+          },
+          {
+            "pos": 49,
+            "from": "V",
+            "to": "I"
+          },
+          {
+            "pos": 57,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "pos": 60,
+            "from": "T",
+            "to": "A"
+          },
+          {
+            "pos": 61,
+            "from": "N",
+            "to": "T"
+          },
+          {
+            "pos": 62,
+            "from": "V",
+            "to": "I"
+          },
+          {
+            "pos": 68,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 73,
+            "from": "L",
+            "to": "V"
+          },
+          {
+            "pos": 76,
+            "from": "Q",
+            "to": "E"
+          },
+          {
+            "pos": 119,
+            "from": "V",
+            "to": "I"
+          }
+        ],
+        "inter_run_agreement": 0.0
+      }
+    },
+    "T2-3_abnativ_nb": {
+      "case_id": "T2-3_abnativ_nb",
+      "info": {
+        "name": "AbNatiV test Nb",
+        "source": "AbNatiV (Ramon et al. 2024)",
+        "ground_truth": "AbNatiV nativeness + stability before/after",
+        "target_antigen": "TBD"
+      },
+      "parental_length": 120,
+      "runs": [
+        {
+          "run": 0,
+          "response": {
+            "germline_vgene": "IGHV3-23*01",
+            "mutations": [
+              {
+                "pos": 2,
+                "from": "V",
+                "to": "E",
+                "rationale": "FR1 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 14,
+                "from": "L",
+                "to": "V",
+                "rationale": "FR1 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 19,
+                "from": "R",
+                "to": "K",
+                "rationale": "FR1 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 37,
+                "from": "F",
+                "to": "F",
+                "rationale": "VHH hallmark residue preserved"
+              },
+              {
+                "pos": 44,
+                "from": "W",
+                "to": "W",
+                "rationale": "VHH hallmark residue preserved"
+              },
+              {
+                "pos": 45,
+                "from": "V",
+                "to": "V",
+                "rationale": "VHH hallmark residue preserved"
+              },
+              {
+                "pos": 47,
+                "from": "R",
+                "to": "R",
+                "rationale": "VHH hallmark residue preserved"
+              },
+              {
+                "pos": 66,
+                "from": "T",
+                "to": "A",
+                "rationale": "FR2 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 69,
+                "from": "S",
+                "to": "N",
+                "rationale": "FR2 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 70,
+                "from": "G",
+                "to": "S",
+                "rationale": "FR2 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 87,
+                "from": "F",
+                "to": "Y",
+                "rationale": "FR3 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 90,
+                "from": "L",
+                "to": "V",
+                "rationale": "FR3 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 92,
+                "from": "Q",
+                "to": "E",
+                "rationale": "FR3 consensus in human IGHV3-23"
+              }
+            ],
+            "humanized_sequence": "QEQLVESGGGLVQPGGSLRLSCAASGFTFSSYWMYWVRQAPGKGLEWVSAINTSGGSTYYPDSVKGRFTISRDNSKNTLYLQMNSLRAEDTAVYYCARDRGIATGAFDIWGQGTMVTVSS",
+            "confidence": "medium",
+            "notes": "Targeted IGHV3-23*01 family for closest human germline. Conservatively mutated framework residues matching human consensus, preserving VHH hallmark residues at positions 37, 44, 45, and 47. Avoided CDR mutations to preserve binding. Some mutations are standard humanizing changes but functional testing recommended."
+          },
+          "tokens_in": 385,
+          "tokens_out": 706,
+          "time_s": 12.5
+        },
+        {
+          "run": 1,
+          "response": {
+            "germline_vgene": "IGHV3-23*01",
+            "mutations": [
+              {
+                "pos": 2,
+                "from": "V",
+                "to": "I",
+                "rationale": "FR1 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 6,
+                "from": "S",
+                "to": "T",
+                "rationale": "FR1 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 14,
+                "from": "L",
+                "to": "V",
+                "rationale": "FR1 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 42,
+                "from": "W",
+                "to": "F",
+                "rationale": "FR2 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 49,
+                "from": "K",
+                "to": "R",
+                "rationale": "FR2 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 67,
+                "from": "L",
+                "to": "V",
+                "rationale": "FR3 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 70,
+                "from": "R",
+                "to": "K",
+                "rationale": "FR3 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 89,
+                "from": "D",
+                "to": "E",
+                "rationale": "FR3 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 105,
+                "from": "I",
+                "to": "V",
+                "rationale": "FR4 consensus residue in human IGHV3-23"
+              },
+              {
+                "pos": 110,
+                "from": "M",
+                "to": "L",
+                "rationale": "FR4 consensus residue in human IGHV3-23"
+              }
+            ],
+            "humanized_sequence": "QIVL T ESGGGLVQPGGSLRLSCAASGFTFSSYWMYWVRQAPGKGLEWVSAINTSGGSTYYPDSVKGRFTISRDNSKNTLYLQMNSLRAEDTAVYYCARDRGIATGAFDIWGQGTMVTVSS",
+            "confidence": "medium",
+            "notes": "Mutations target framework residues matching human IGHV3-23 consensus while preserving VHH hallmark residues at IMGT 37, 44, 45, 47 and CDRs to maintain nanobody binding and stability."
+          },
+          "tokens_in": 385,
+          "tokens_out": 521,
+          "time_s": 6.6
+        },
+        {
+          "run": 2,
+          "response": {
+            "germline_vgene": "IGHV3-23*01",
+            "mutations": [
+              {
+                "pos": 3,
+                "from": "Q",
+                "to": "E",
+                "rationale": "FR1 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 4,
+                "from": "V",
+                "to": "I",
+                "rationale": "FR1 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 8,
+                "from": "G",
+                "to": "S",
+                "rationale": "FR1 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 15,
+                "from": "L",
+                "to": "V",
+                "rationale": "FR2 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 16,
+                "from": "Q",
+                "to": "E",
+                "rationale": "FR2 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 20,
+                "from": "S",
+                "to": "T",
+                "rationale": "FR2 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 39,
+                "from": "A",
+                "to": "V",
+                "rationale": "FR2 consensus in human IGHV3-23; preserves VHH hallmark at IMGT 44 (pos 39)"
+              },
+              {
+                "pos": 42,
+                "from": "G",
+                "to": "A",
+                "rationale": "FR2 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 48,
+                "from": "E",
+                "to": "D",
+                "rationale": "FR3 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 52,
+                "from": "W",
+                "to": "F",
+                "rationale": "FR3 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 65,
+                "from": "T",
+                "to": "A",
+                "rationale": "FR3 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 70,
+                "from": "Y",
+                "to": "F",
+                "rationale": "FR3 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 90,
+                "from": "I",
+                "to": "V",
+                "rationale": "FR4 consensus in human IGHV3-23"
+              },
+              {
+                "pos": 94,
+                "from": "V",
+                "to": "L",
+                "rationale": "FR4 consensus in human IGHV3-23"
+              }
+            ],
+            "humanized_sequence": "EIVLSESGGGLVQPGGSLRLSCAASGFTFSSYWMYWVRQAPGKGLEWVSAINTSGGSTYYPDSVKGRFTISRDNSKNTLYLQMNSLRAEDTAVYYCARDRGIATGAFDIWGQGTMVTVSS",
+            "confidence": "medium",
+            "notes": "Targeted IGHV3-23*01 as closest human germline; preserved VHH hallmark residues at positions 37,44,45,47; limited conservative framework mutations to improve humanness while preserving binding."
+          },
+          "tokens_in": 385,
+          "tokens_out": 664,
+          "time_s": 9.7
+        }
+      ],
+      "consensus": {
+        "high_confidence_3of3": [],
+        "medium_confidence_2of3": [
+          {
+            "pos": 14,
+            "from": "L",
+            "to": "V"
+          }
+        ],
+        "low_confidence_1of3": [
+          {
+            "pos": 2,
+            "from": "V",
+            "to": "E"
+          },
+          {
+            "pos": 19,
+            "from": "R",
+            "to": "K"
+          },
+          {
+            "pos": 37,
+            "from": "F",
+            "to": "F"
+          },
+          {
+            "pos": 44,
+            "from": "W",
+            "to": "W"
+          },
+          {
+            "pos": 45,
+            "from": "V",
+            "to": "V"
+          },
+          {
+            "pos": 47,
+            "from": "R",
+            "to": "R"
+          },
+          {
+            "pos": 66,
+            "from": "T",
+            "to": "A"
+          },
+          {
+            "pos": 69,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "pos": 70,
+            "from": "G",
+            "to": "S"
+          },
+          {
+            "pos": 87,
+            "from": "F",
+            "to": "Y"
+          },
+          {
+            "pos": 90,
+            "from": "L",
+            "to": "V"
+          },
+          {
+            "pos": 92,
+            "from": "Q",
+            "to": "E"
+          },
+          {
+            "pos": 2,
+            "from": "V",
+            "to": "I"
+          },
+          {
+            "pos": 6,
+            "from": "S",
+            "to": "T"
+          },
+          {
+            "pos": 42,
+            "from": "W",
+            "to": "F"
+          },
+          {
+            "pos": 49,
+            "from": "K",
+            "to": "R"
+          },
+          {
+            "pos": 67,
+            "from": "L",
+            "to": "V"
+          },
+          {
+            "pos": 70,
+            "from": "R",
+            "to": "K"
+          },
+          {
+            "pos": 89,
+            "from": "D",
+            "to": "E"
+          },
+          {
+            "pos": 105,
+            "from": "I",
+            "to": "V"
+          },
+          {
+            "pos": 110,
+            "from": "M",
+            "to": "L"
+          },
+          {
+            "pos": 3,
+            "from": "Q",
+            "to": "E"
+          },
+          {
+            "pos": 4,
+            "from": "V",
+            "to": "I"
+          },
+          {
+            "pos": 8,
+            "from": "G",
+            "to": "S"
+          },
+          {
+            "pos": 15,
+            "from": "L",
+            "to": "V"
+          },
+          {
+            "pos": 16,
+            "from": "Q",
+            "to": "E"
+          },
+          {
+            "pos": 20,
+            "from": "S",
+            "to": "T"
+          },
+          {
+            "pos": 39,
+            "from": "A",
+            "to": "V"
+          },
+          {
+            "pos": 42,
+            "from": "G",
+            "to": "A"
+          },
+          {
+            "pos": 48,
+            "from": "E",
+            "to": "D"
+          },
+          {
+            "pos": 52,
+            "from": "W",
+            "to": "F"
+          },
+          {
+            "pos": 65,
+            "from": "T",
+            "to": "A"
+          },
+          {
+            "pos": 70,
+            "from": "Y",
+            "to": "F"
+          },
+          {
+            "pos": 90,
+            "from": "I",
+            "to": "V"
+          },
+          {
+            "pos": 94,
+            "from": "V",
+            "to": "L"
+          }
+        ],
+        "inter_run_agreement": 0.0
+      }
+    }
+  },
+  "total_tokens_in": 8133,
+  "total_tokens_out": 16600,
+  "estimated_cost_usd": 0.0298,
+  "total_time_s": 246.5
+}

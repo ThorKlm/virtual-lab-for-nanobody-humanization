@@ -1,0 +1,1123 @@
+{
+  "experiment": "E4_proxy_concordance",
+  "n_sequences": 126,
+  "scores": [
+    {
+      "label": "T1-1_campath_parental",
+      "sample_id": "NB001",
+      "humanness": {
+        "sample_id": "NB001",
+        "vhh_score": 0.5839,
+        "cdr1_vhh_score": 0.6011,
+        "cdr2_vhh_score": 0.178,
+        "cdr3_vhh_score": 0.5346,
+        "fr_vhh_score": 0.6441,
+        "vhh_nativeness": 0.4895,
+        "humanness_score": 0.5105
+      },
+      "stability": {
+        "sample_id": "NB001",
+        "melting_temp": 62.58,
+        "instability_index": 37.21
+      },
+      "properties": {
+        "sample_id": "NB001",
+        "molecular_weight": 13438.93,
+        "isoelectric_point": 8.04,
+        "instability_index": 37.21,
+        "gravy": -0.4438,
+        "aromaticity": 0.1322,
+        "sequence_length": 121
+      },
+      "solubility": {
+        "sample_id": "NB001",
+        "error": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "embedding": {
+        "sample_id": "NB001",
+        "embedding_type": "esm2",
+        "dim": 1280
+      }
+    },
+    {
+      "label": "T1-1_campath_experimental",
+      "sample_id": "NB002",
+      "humanness": {
+        "sample_id": "NB002",
+        "vhh_score": 0.4141,
+        "cdr1_vhh_score": 0.5622,
+        "cdr2_vhh_score": -0.0212,
+        "cdr3_vhh_score": 0.4236,
+        "fr_vhh_score": 0.4562,
+        "vhh_nativeness": 0.3552,
+        "humanness_score": 0.6448
+      },
+      "stability": {
+        "sample_id": "NB002",
+        "melting_temp": 63.5,
+        "instability_index": 29.09
+      },
+      "properties": {
+        "sample_id": "NB002",
+        "molecular_weight": 13383.89,
+        "isoelectric_point": 8.66,
+        "instability_index": 29.09,
+        "gravy": -0.2678,
+        "aromaticity": 0.124,
+        "sequence_length": 121
+      },
+      "solubility": {
+        "sample_id": "NB002",
+        "error": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "embedding": {
+        "sample_id": "NB002",
+        "embedding_type": "esm2",
+        "dim": 1280
+      }
+    },
+    {
+      "label": "T1-2_herceptin_parental",
+      "sample_id": "NB003",
+      "humanness": {
+        "sample_id": "NB003"
+      },
+      "stability": {
+        "sample_id": "NB003",
+        "error": "            ^^^^^^^^^^^^^^^^^^^^\n  File \"/venv/main/lib/python3.12/site-packages/nanomelt/model/embedding/fasta_embed.py\", line 101, in embed_esm_batch\n    batch_labels, batch_strs, batch_tokens = batch_converter(\n                                             ^^^^^^^^^^^^^^^^\n  File \"/venv/main/lib/python3.12/site-packages/esm/data.py\", line 265, in __call__\n    batch_labels, seq_str_list = zip(*raw_batch)\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: not enough values to unpack (expected 2, got 0)\n"
+      },
+      "properties": {
+        "sample_id": "NB003",
+        "molecular_weight": 13261.71,
+        "isoelectric_point": 6.84,
+        "instability_index": 30.71,
+        "gravy": -0.345,
+        "aromaticity": 0.1333,
+        "sequence_length": 120
+      },
+      "solubility": {
+        "sample_id": "NB003",
+        "error": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "embedding": {
+        "sample_id": "NB003",
+        "embedding_type": "esm2",
+        "dim": 1280
+      }
+    },
+    {
+      "label": "T1-2_herceptin_experimental",
+      "sample_id": "NB004",
+      "humanness": {
+        "sample_id": "NB004",
+        "vhh_score": 0.739,
+        "cdr1_vhh_score": 0.0319,
+        "cdr2_vhh_score": 0.422,
+        "cdr3_vhh_score": 0.557,
+        "fr_vhh_score": 0.8824,
+        "vhh_nativeness": 0.4733,
+        "humanness_score": 0.5267
+      },
+      "stability": {
+        "sample_id": "NB004",
+        "melting_temp": 66.74,
+        "instability_index": 32.66
+      },
+      "properties": {
+        "sample_id": "NB004",
+        "molecular_weight": 13164.53,
+        "isoelectric_point": 8.03,
+        "instability_index": 32.66,
+        "gravy": -0.305,
+        "aromaticity": 0.1333,
+        "sequence_length": 120
+      },
+      "solubility": {
+        "sample_id": "NB004",
+        "error": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "embedding": {
+        "sample_id": "NB004",
+        "embedding_type": "esm2",
+        "dim": 1280
+      }
+    },
+    {
+      "label": "T1-3_mylotarg_parental",
+      "sample_id": "NB005",
+      "humanness": {
+        "sample_id": "NB005",
+        "vhh_score": 0.5027,
+        "cdr1_vhh_score": 0.6984,
+        "cdr2_vhh_score": 0.3868,
+        "cdr3_vhh_score": 0.4809,
+        "fr_vhh_score": 0.4966,
+        "vhh_nativeness": 0.5157,
+        "humanness_score": 0.4843
+      },
+      "stability": {
+        "sample_id": "NB005",
+        "melting_temp": 62.58,
+        "instability_index": 12.22
+      },
+      "properties": {
+        "sample_id": "NB005",
+        "molecular_weight": 13198.57,
+        "isoelectric_point": 6.42,
+        "instability_index": 12.22,
+        "gravy": -0.342,
+        "aromaticity": 0.1513,
+        "sequence_length": 119
+      },
+      "solubility": {
+        "sample_id": "NB005",
+        "error": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "embedding": {
+        "sample_id": "NB005",
+        "embedding_type": "esm2",
+        "dim": 1280
+      }
+    },
+    {
+      "label": "T1-3_mylotarg_experimental",
+      "sample_id": "NB006",
+      "humanness": {
+        "sample_id": "NB006",
+        "vhh_score": 0.459,
+        "cdr1_vhh_score": 0.6468,
+        "cdr2_vhh_score": 0.3664,
+        "cdr3_vhh_score": 0.4203,
+        "fr_vhh_score": 0.4531,
+        "vhh_nativeness": 0.4717,
+        "humanness_score": 0.5283
+      },
+      "stability": {
+        "sample_id": "NB006",
+        "melting_temp": 62.36,
+        "instability_index": 16.16
+      },
+      "properties": {
+        "sample_id": "NB006",
+        "molecular_weight": 13185.47,
+        "isoelectric_point": 5.36,
+        "instability_index": 16.16,
+        "gravy": -0.4899,
+        "aromaticity": 0.1345,
+        "sequence_length": 119
+      },
+      "solubility": {
+        "sample_id": "NB006",
+        "error": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "embedding": {
+        "sample_id": "NB006",
+        "embedding_type": "esm2",
+        "dim": 1280
+      }
+    },
+    {
+      "label": "T1-4_tysabri_parental",
+      "sample_id": "NB007",
+      "humanness": {
+        "sample_id": "NB007",
+        "vhh_score": 0.4982,
+        "cdr1_vhh_score": 0.5968,
+        "cdr2_vhh_score": 0.6443,
+        "cdr3_vhh_score": 0.3992,
+        "fr_vhh_score": 0.4829,
+        "vhh_nativeness": 0.5308,
+        "humanness_score": 0.4692
+      },
+      "stability": {
+        "sample_id": "NB007",
+        "melting_temp": 65.26,
+        "instability_index": 35.19
+      },
+      "properties": {
+        "sample_id": "NB007",
+        "molecular_weight": 13378.71,
+        "isoelectric_point": 5.76,
+        "instability_index": 35.19,
+        "gravy": -0.4815,
+        "aromaticity": 0.1513,
+        "sequence_length": 119
+      },
+      "solubility": {
+        "sample_id": "NB007",
+        "error": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "embedding": {
+        "sample_id": "NB007",
+        "embedding_type": "esm2",
+        "dim": 1280
+      }
+    },
+    {
+      "label": "T1-4_tysabri_experimental",
+      "sample_id": "NB008",
+      "humanness": {
+        "sample_id": "NB008",
+        "vhh_score": 0.4982,
+        "cdr1_vhh_score": 0.5968,
+        "cdr2_vhh_score": 0.6443,
+        "cdr3_vhh_score": 0.3992,
+        "fr_vhh_score": 0.4829,
+        "vhh_nativeness": 0.5308,
+        "humanness_score": 0.4692
+      },
+      "stability": {
+        "sample_id": "NB008",
+        "melting_temp": 65.26,
+        "instability_index": 35.19
+      },
+      "properties": {
+        "sample_id": "NB008",
+        "molecular_weight": 13378.71,
+        "isoelectric_point": 5.76,
+        "instability_index": 35.19,
+        "gravy": -0.4815,
+        "aromaticity": 0.1513,
+        "sequence_length": 119
+      },
+      "solubility": {
+        "sample_id": "NB008",
+        "error": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "embedding": {
+        "sample_id": "NB008",
+        "embedding_type": "esm2",
+        "dim": 1280
+      }
+    },
+    {
+      "label": "T2-1_nb21_parental",
+      "sample_id": "NB009",
+      "humanness": {
+        "sample_id": "NB009",
+        "vhh_score": 0.9256,
+        "cdr1_vhh_score": 0.8244,
+        "cdr2_vhh_score": 0.9976,
+        "cdr3_vhh_score": 0.6299,
+        "fr_vhh_score": 0.9764,
+        "vhh_nativeness": 0.8571,
+        "humanness_score": 0.1429
+      },
+      "stability": {
+        "sample_id": "NB009",
+        "melting_temp": 75.89,
+        "instability_index": 35.47
+      },
+      "properties": {
+        "sample_id": "NB009",
+        "molecular_weight": 13419.65,
+        "isoelectric_point": 8.47,
+        "instability_index": 35.47,
+        "gravy": -0.4934,
+        "aromaticity": 0.1393,
+        "sequence_length": 122
+      },
+      "solubility": {
+        "sample_id": "NB009",
+        "error": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "embedding": {
+        "sample_id": "NB009",
+        "embedding_type": "esm2",
+        "dim": 1280
+      }
+    },
+    {
+      "label": "T2-2_hudiff_nb_parental",
+      "sample_id": "NB010",
+      "humanness": {
+        "sample_id": "NB010",
+        "vhh_score": 0.8866,
+        "cdr1_vhh_score": 0.9996,
+        "cdr2_vhh_score": 0.8094,
+        "cdr3_vhh_score": 0.5014,
+        "fr_vhh_score": 0.9525,
+        "vhh_nativeness": 0.8157,
+        "humanness_score": 0.1843
+      },
+      "stability": {
+        "sample_id": "NB010",
+        "melting_temp": 69.55,
+        "instability_index": 25.51
+      },
+      "properties": {
+        "sample_id": "NB010",
+        "molecular_weight": 13446.77,
+        "isoelectric_point": 6.76,
+        "instability_index": 25.51,
+        "gravy": -0.3707,
+        "aromaticity": 0.1138,
+        "sequence_length": 123
+      },
+      "solubility": {
+        "sample_id": "NB010",
+        "error": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "embedding": {
+        "sample_id": "NB010",
+        "embedding_type": "esm2",
+        "dim": 1280
+      }
+    },
+    {
+      "label": "T2-3_abnativ_nb_parental",
+      "sample_id": "NB011",
+      "humanness": {
+        "sample_id": "NB011",
+        "vhh_score": 0.8899,
+        "cdr1_vhh_score": 0.9999,
+        "cdr2_vhh_score": 0.9305,
+        "cdr3_vhh_score": 0.661,
+        "fr_vhh_score": 0.9042,
+        "vhh_nativeness": 0.8739,
+        "humanness_score": 0.1261
+      },
+      "stability": {
+        "sample_id": "NB011",
+        "melting_temp": 64.95,
+        "instability_index": 29.16
+      },
+      "properties": {
+        "sample_id": "NB011",
+        "molecular_weight": 13012.4,
+        "isoelectric_point": 8.66,
+        "instability_index": 29.16,
+        "gravy": -0.1975,
+        "aromaticity": 0.125,
+        "sequence_length": 120
+      },
+      "solubility": {
+        "sample_id": "NB011",
+        "error": "Expecting value: line 1 column 1 (char 0)"
+      },
+      "embedding": {
+        "sample_id": "NB011",
+        "embedding_type": "esm2",
+        "dim": 1280
+      }
+    },
+    {
+      "label": "T1-1_campath_sapiens_NB001.1",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-1_campath_sapiens_NB001.2",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-1_campath_sapiens_NB001.3",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-1_campath_sapiens_NB001.4",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-1_campath_sapiens_NB001.5",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-1_campath_abnativ_NB001.6",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-1_campath_abnativ_NB001.7",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-1_campath_abnativ_NB001.8",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-1_campath_abnativ_NB001.9",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-1_campath_abnativ_NB001.10",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-1_campath_hudiff_NB001.11",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-1_campath_hudiff_NB001.12",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-1_campath_hudiff_NB001.13",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-1_campath_hudiff_NB001.14",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-1_campath_hudiff_NB001.15",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-1_campath_hudiff_NB001.16",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-1_campath_hudiff_NB001.17",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-1_campath_hudiff_NB001.18",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-1_campath_hudiff_NB001.19",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-1_campath_hudiff_NB001.20",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-2_herceptin_sapiens_NB002.1",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-2_herceptin_sapiens_NB002.2",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-2_herceptin_sapiens_NB002.3",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-2_herceptin_sapiens_NB002.4",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-2_herceptin_sapiens_NB002.5",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-2_herceptin_abnativ_NB002.6",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-2_herceptin_abnativ_NB002.7",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-2_herceptin_abnativ_NB002.8",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-2_herceptin_abnativ_NB002.9",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-2_herceptin_abnativ_NB002.10",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-2_herceptin_hudiff_NB002.11",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-2_herceptin_hudiff_NB002.12",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-2_herceptin_hudiff_NB002.13",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-2_herceptin_hudiff_NB002.14",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-2_herceptin_hudiff_NB002.15",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-3_mylotarg_sapiens_NB003.1",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-3_mylotarg_sapiens_NB003.2",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-3_mylotarg_sapiens_NB003.3",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-3_mylotarg_sapiens_NB003.4",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-3_mylotarg_sapiens_NB003.5",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-3_mylotarg_abnativ_NB003.6",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-3_mylotarg_abnativ_NB003.7",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-3_mylotarg_abnativ_NB003.8",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-3_mylotarg_abnativ_NB003.9",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-3_mylotarg_abnativ_NB003.10",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-3_mylotarg_hudiff_NB003.11",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-3_mylotarg_hudiff_NB003.12",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-3_mylotarg_hudiff_NB003.13",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-3_mylotarg_hudiff_NB003.14",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-3_mylotarg_hudiff_NB003.15",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-4_tysabri_sapiens_NB004.1",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-4_tysabri_sapiens_NB004.2",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-4_tysabri_sapiens_NB004.3",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-4_tysabri_sapiens_NB004.4",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-4_tysabri_sapiens_NB004.5",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-4_tysabri_abnativ_NB004.6",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-4_tysabri_abnativ_NB004.7",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-4_tysabri_abnativ_NB004.8",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-4_tysabri_abnativ_NB004.9",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-4_tysabri_abnativ_NB004.10",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-4_tysabri_hudiff_NB004.11",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-4_tysabri_hudiff_NB004.12",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-4_tysabri_hudiff_NB004.13",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-4_tysabri_hudiff_NB004.14",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T1-4_tysabri_hudiff_NB004.15",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T2-1_nb21_sapiens_NB005.1",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T2-1_nb21_sapiens_NB005.2",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T2-1_nb21_sapiens_NB005.3",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T2-1_nb21_sapiens_NB005.4",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T2-1_nb21_sapiens_NB005.5",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T2-1_nb21_abnativ_NB005.6",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T2-1_nb21_abnativ_NB005.7",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T2-1_nb21_abnativ_NB005.8",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T2-1_nb21_abnativ_NB005.9",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T2-1_nb21_abnativ_NB005.10",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T2-1_nb21_hudiff_NB005.11",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T2-1_nb21_hudiff_NB005.12",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T2-1_nb21_hudiff_NB005.13",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T2-1_nb21_hudiff_NB005.14",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T2-1_nb21_hudiff_NB005.15",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T2-2_hudiff_nb_sapiens_NB006.1",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T2-2_hudiff_nb_sapiens_NB006.2",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T2-2_hudiff_nb_sapiens_NB006.3",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T2-2_hudiff_nb_sapiens_NB006.4",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T2-2_hudiff_nb_sapiens_NB006.5",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T2-2_hudiff_nb_abnativ_NB006.6",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T2-2_hudiff_nb_abnativ_NB006.7",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T2-2_hudiff_nb_abnativ_NB006.8",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T2-2_hudiff_nb_abnativ_NB006.9",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T2-2_hudiff_nb_abnativ_NB006.10",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T2-2_hudiff_nb_hudiff_NB006.11",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T2-2_hudiff_nb_hudiff_NB006.12",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T2-2_hudiff_nb_hudiff_NB006.13",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T2-2_hudiff_nb_hudiff_NB006.14",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T2-2_hudiff_nb_hudiff_NB006.15",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T2-3_abnativ_nb_sapiens_NB007.1",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T2-3_abnativ_nb_sapiens_NB007.2",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T2-3_abnativ_nb_sapiens_NB007.3",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T2-3_abnativ_nb_sapiens_NB007.4",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T2-3_abnativ_nb_sapiens_NB007.5",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T2-3_abnativ_nb_abnativ_NB007.6",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T2-3_abnativ_nb_abnativ_NB007.7",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T2-3_abnativ_nb_abnativ_NB007.8",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T2-3_abnativ_nb_abnativ_NB007.9",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T2-3_abnativ_nb_abnativ_NB007.10",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T2-3_abnativ_nb_hudiff_NB007.11",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T2-3_abnativ_nb_hudiff_NB007.12",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T2-3_abnativ_nb_hudiff_NB007.13",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T2-3_abnativ_nb_hudiff_NB007.14",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T2-3_abnativ_nb_hudiff_NB007.15",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T2-3_abnativ_nb_hudiff_NB007.16",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T2-3_abnativ_nb_hudiff_NB007.17",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T2-3_abnativ_nb_hudiff_NB007.18",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T2-3_abnativ_nb_hudiff_NB007.19",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    },
+    {
+      "label": "T2-3_abnativ_nb_hudiff_NB007.20",
+      "error": "sample not found on server",
+      "note": "Re-register from E1/E3 results first"
+    }
+  ],
+  "by_case": {
+    "T1-1_campath": [
+      "T1-1_campath_parental",
+      "T1-1_campath_experimental",
+      "T1-1_campath_sapiens_NB001.1",
+      "T1-1_campath_sapiens_NB001.2",
+      "T1-1_campath_sapiens_NB001.3",
+      "T1-1_campath_sapiens_NB001.4",
+      "T1-1_campath_sapiens_NB001.5",
+      "T1-1_campath_abnativ_NB001.6",
+      "T1-1_campath_abnativ_NB001.7",
+      "T1-1_campath_abnativ_NB001.8",
+      "T1-1_campath_abnativ_NB001.9",
+      "T1-1_campath_abnativ_NB001.10",
+      "T1-1_campath_hudiff_NB001.11",
+      "T1-1_campath_hudiff_NB001.12",
+      "T1-1_campath_hudiff_NB001.13",
+      "T1-1_campath_hudiff_NB001.14",
+      "T1-1_campath_hudiff_NB001.15",
+      "T1-1_campath_hudiff_NB001.16",
+      "T1-1_campath_hudiff_NB001.17",
+      "T1-1_campath_hudiff_NB001.18",
+      "T1-1_campath_hudiff_NB001.19",
+      "T1-1_campath_hudiff_NB001.20"
+    ],
+    "T1-2_herceptin": [
+      "T1-2_herceptin_parental",
+      "T1-2_herceptin_experimental",
+      "T1-2_herceptin_sapiens_NB002.1",
+      "T1-2_herceptin_sapiens_NB002.2",
+      "T1-2_herceptin_sapiens_NB002.3",
+      "T1-2_herceptin_sapiens_NB002.4",
+      "T1-2_herceptin_sapiens_NB002.5",
+      "T1-2_herceptin_abnativ_NB002.6",
+      "T1-2_herceptin_abnativ_NB002.7",
+      "T1-2_herceptin_abnativ_NB002.8",
+      "T1-2_herceptin_abnativ_NB002.9",
+      "T1-2_herceptin_abnativ_NB002.10",
+      "T1-2_herceptin_hudiff_NB002.11",
+      "T1-2_herceptin_hudiff_NB002.12",
+      "T1-2_herceptin_hudiff_NB002.13",
+      "T1-2_herceptin_hudiff_NB002.14",
+      "T1-2_herceptin_hudiff_NB002.15"
+    ],
+    "T1-3_mylotarg": [
+      "T1-3_mylotarg_parental",
+      "T1-3_mylotarg_experimental",
+      "T1-3_mylotarg_sapiens_NB003.1",
+      "T1-3_mylotarg_sapiens_NB003.2",
+      "T1-3_mylotarg_sapiens_NB003.3",
+      "T1-3_mylotarg_sapiens_NB003.4",
+      "T1-3_mylotarg_sapiens_NB003.5",
+      "T1-3_mylotarg_abnativ_NB003.6",
+      "T1-3_mylotarg_abnativ_NB003.7",
+      "T1-3_mylotarg_abnativ_NB003.8",
+      "T1-3_mylotarg_abnativ_NB003.9",
+      "T1-3_mylotarg_abnativ_NB003.10",
+      "T1-3_mylotarg_hudiff_NB003.11",
+      "T1-3_mylotarg_hudiff_NB003.12",
+      "T1-3_mylotarg_hudiff_NB003.13",
+      "T1-3_mylotarg_hudiff_NB003.14",
+      "T1-3_mylotarg_hudiff_NB003.15"
+    ],
+    "T1-4_tysabri": [
+      "T1-4_tysabri_parental",
+      "T1-4_tysabri_experimental",
+      "T1-4_tysabri_sapiens_NB004.1",
+      "T1-4_tysabri_sapiens_NB004.2",
+      "T1-4_tysabri_sapiens_NB004.3",
+      "T1-4_tysabri_sapiens_NB004.4",
+      "T1-4_tysabri_sapiens_NB004.5",
+      "T1-4_tysabri_abnativ_NB004.6",
+      "T1-4_tysabri_abnativ_NB004.7",
+      "T1-4_tysabri_abnativ_NB004.8",
+      "T1-4_tysabri_abnativ_NB004.9",
+      "T1-4_tysabri_abnativ_NB004.10",
+      "T1-4_tysabri_hudiff_NB004.11",
+      "T1-4_tysabri_hudiff_NB004.12",
+      "T1-4_tysabri_hudiff_NB004.13",
+      "T1-4_tysabri_hudiff_NB004.14",
+      "T1-4_tysabri_hudiff_NB004.15"
+    ],
+    "T2-1_nb21": [
+      "T2-1_nb21_parental",
+      "T2-1_nb21_sapiens_NB005.1",
+      "T2-1_nb21_sapiens_NB005.2",
+      "T2-1_nb21_sapiens_NB005.3",
+      "T2-1_nb21_sapiens_NB005.4",
+      "T2-1_nb21_sapiens_NB005.5",
+      "T2-1_nb21_abnativ_NB005.6",
+      "T2-1_nb21_abnativ_NB005.7",
+      "T2-1_nb21_abnativ_NB005.8",
+      "T2-1_nb21_abnativ_NB005.9",
+      "T2-1_nb21_abnativ_NB005.10",
+      "T2-1_nb21_hudiff_NB005.11",
+      "T2-1_nb21_hudiff_NB005.12",
+      "T2-1_nb21_hudiff_NB005.13",
+      "T2-1_nb21_hudiff_NB005.14",
+      "T2-1_nb21_hudiff_NB005.15"
+    ],
+    "T2-2_hudiff": [
+      "T2-2_hudiff_nb_parental",
+      "T2-2_hudiff_nb_sapiens_NB006.1",
+      "T2-2_hudiff_nb_sapiens_NB006.2",
+      "T2-2_hudiff_nb_sapiens_NB006.3",
+      "T2-2_hudiff_nb_sapiens_NB006.4",
+      "T2-2_hudiff_nb_sapiens_NB006.5",
+      "T2-2_hudiff_nb_abnativ_NB006.6",
+      "T2-2_hudiff_nb_abnativ_NB006.7",
+      "T2-2_hudiff_nb_abnativ_NB006.8",
+      "T2-2_hudiff_nb_abnativ_NB006.9",
+      "T2-2_hudiff_nb_abnativ_NB006.10",
+      "T2-2_hudiff_nb_hudiff_NB006.11",
+      "T2-2_hudiff_nb_hudiff_NB006.12",
+      "T2-2_hudiff_nb_hudiff_NB006.13",
+      "T2-2_hudiff_nb_hudiff_NB006.14",
+      "T2-2_hudiff_nb_hudiff_NB006.15"
+    ],
+    "T2-3_abnativ": [
+      "T2-3_abnativ_nb_parental",
+      "T2-3_abnativ_nb_sapiens_NB007.1",
+      "T2-3_abnativ_nb_sapiens_NB007.2",
+      "T2-3_abnativ_nb_sapiens_NB007.3",
+      "T2-3_abnativ_nb_sapiens_NB007.4",
+      "T2-3_abnativ_nb_sapiens_NB007.5",
+      "T2-3_abnativ_nb_abnativ_NB007.6",
+      "T2-3_abnativ_nb_abnativ_NB007.7",
+      "T2-3_abnativ_nb_abnativ_NB007.8",
+      "T2-3_abnativ_nb_abnativ_NB007.9",
+      "T2-3_abnativ_nb_abnativ_NB007.10",
+      "T2-3_abnativ_nb_hudiff_NB007.11",
+      "T2-3_abnativ_nb_hudiff_NB007.12",
+      "T2-3_abnativ_nb_hudiff_NB007.13",
+      "T2-3_abnativ_nb_hudiff_NB007.14",
+      "T2-3_abnativ_nb_hudiff_NB007.15",
+      "T2-3_abnativ_nb_hudiff_NB007.16",
+      "T2-3_abnativ_nb_hudiff_NB007.17",
+      "T2-3_abnativ_nb_hudiff_NB007.18",
+      "T2-3_abnativ_nb_hudiff_NB007.19",
+      "T2-3_abnativ_nb_hudiff_NB007.20"
+    ]
+  },
+  "total_time_s": 322.9
+}
